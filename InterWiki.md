@@ -1,43 +1,42 @@
-= Support for [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) links
-[[PageOutline(2-5,Contents,pullout)]]
+# Support for [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) links
 
-== Definition
+*(since [milestone:0.10])*
 
-An [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) link can be used for referring to a Wiki page located in another Wiki system, and by extension, to any object located in any other Web application, provided a simple URL mapping can be done.
+## Definition
 
-[InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) prefixes can even be used to introduce links to new protocols, such as `tsvn:` used by [trac:TortoiseSvn TortoiseSvn].
+An [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) link can be used for referring to a Wiki page
+located in another Wiki system, and by extension, to any object
+located in any other Web application, provided a simple URL 
+mapping can be done.
 
-== Link Syntax
+At the extreme, [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) prefixes can even be used to simply introduce
+links to new protocols, such as `tsvn:` used by TortoiseSvn.
+
+## Link Syntax
 
 ```
 <target_wiki>(:<identifier>)+
 ```
 
-The link is composed by the targeted Wiki (or system) name, followed by a colon, eg `MeatBall:`, followed by a page specification in the target.
+The link is composed by the targeted Wiki (or system) name,
+followed by a colon (e.g. `MeatBall:`),
+followed by a page specification in the target.
 Note that, as for [InterTrac](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterTrac) prefixes, **InterWiki prefixes are case insensitive**.
 
-The target Wiki URL is looked up in the [TracIni#interwiki-section "[interwiki]"] section of [TracIni](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TracIni) and in the [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt) wiki page, modeled after MeatBall:InterMapTxt. If a prefix is defined in both the `[interwiki]` section and [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt), the `[interwiki]` section takes precedence.
+The target Wiki URL is looked up in the [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt) wiki page, 
+modelled after MeatBall:InterMapTxt.
 
-In addition to traditional InterWiki links, where the target is simply *appended* to the URL, Trac supports parametric InterWiki URLs:
-identifiers `$1`, `$2`, ... in the URL will be replaced by corresponding arguments.
-The argument list is formed by splitting the page identifier using the ":" separator.
+In addition to traditional [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) links, where the target
+is simply *appended* to the URL, 
+Trac supports parametric [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) URLs:
+identifiers `$1`, `$2`, ... in the URL
+will be replaced by corresponding arguments.
+The argument list is formed by splitting the page identifier
+using the ":" separator.
 
-== [TracIni#interwiki-section "[interwiki]"]
+## Examples
 
-Every option in the `[interwiki]` section in [TracIni](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TracIni) defines one [InterWiki](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterWiki) prefix. The option name defines the prefix. The option value defines the URL, optionally followed by a description separated from the URL by whitespace. Parametric URLs are supported as well.
-
-**Example:**
-```ini
-[interwiki]
-MeatBall = http://www.usemod.com/cgi-bin/mb.pl?
-PEP = http://www.python.org/peps/pep-$1.html Python Enhancement Proposal $1
-tsvn = tsvn: Interact with TortoiseSvn
-
-```
-
-== Examples
-
-For the following excerpt of the [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt) page:
+If the following is an excerpt of the [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt) page:
 
 ```
 # [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt)
@@ -63,12 +62,10 @@ MoinMoin http://moinmoin.wikiwikiweb.de/
 ]}
 
 Then, 
- * `MoinMoin:InterWikiMap` will be rendered as MoinMoin:InterWikiMap and the *title* for that link will be "InterWikiMap in MoinMoin".
- * `Trac-ML:4346` will be rendered as Trac-ML:4346 and the *title* for that link will be "Message 4346 in Trac Mailing List".
-
-== List of Active Prefixes
-
-[[InterWiki]]
+ * `MoinMoin:InterWikiMap` should be rendered as MoinMoin:InterWikiMap
+   and the *title* for that link would be "InterWikiMap in MoinMoin"
+ * `Trac-ML:4346` should be rendered as Trac-ML:4346
+   and the *title* for that link would be "Message 4346 in Trac Mailing List"
 
 ----
 See also: [InterTrac](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterTrac), [InterMapTxt](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/InterMapTxt)
