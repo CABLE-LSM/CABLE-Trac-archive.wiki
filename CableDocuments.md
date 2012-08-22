@@ -1,4 +1,18 @@
-# CABLE documentation# Attachments
+# CABLE documentation
+
+It is intended that this page will provide the most recent versions of all CABLE documentation including the
+
+ * User guide
+ * Coding standard and code template
+ * Guidelines for the use and development of CABLE
+
+Links are also provided to relevant scientific literature
+
+ * [Kowalczyk et al., CMAR tech report, 2006.](http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf)
+ * [Wang et al., JGR, 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml), Appendix describes CABLE
+ * [Wang et al., BG, 2010](http://www.biogeosciences.net/7/2261/2010/) describes the biogeochemical module, CASA-CNP.
+
+# Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
 - [Harman_2016_CoE_progress_report_accepted.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/Harman_2016_CoE_progress_report_accepted.pdf)
