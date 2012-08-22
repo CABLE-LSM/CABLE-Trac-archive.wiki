@@ -1,6 +1,6 @@
 # CABLE News
 
-This is the most recent monthly message sent to the CABLE email list. To see older messages, subscribe to the CABLE email list and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
+This is the most recent monthly message sent to the CABLE email list. To see older messages, [subscribe to the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
 
 ## CABLE news: July 2012
 
