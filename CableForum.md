@@ -1,3 +1,8 @@
-A page for people to post general information or discussion of CABLE issues
+## A page for people to post general information or discussion of CABLE issues
 
-Set up an example post.
+Please consider using the following formatting:
+
+ * [Rachel Law, 11/09/12] For short messages, give name and date, then your message. Add new messages to top of list.
+ * [Rachel Law, 11/09/12] For longer messages, link to a [NewPage](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/NewPage). Any word that starts with a capital and has a capital somewhere in the middle will become a link to a new wiki page. Click on the link (initially in grey) to create the link.
+
+----
