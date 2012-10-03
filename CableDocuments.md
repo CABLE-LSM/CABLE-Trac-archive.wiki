@@ -6,6 +6,8 @@ It is intended that this page will provide the most recent versions of all CABLE
  * Coding standard and code template
  * Guidelines for the use and development of CABLE
 
+If you have any comments on these documents, especially any ideas for improving the user guide, please add your comments to [UserGuideFeedback](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/UserGuideFeedback).
+
 Links are also provided to relevant scientific literature
 
  * [Kowalczyk et al., CMAR tech report, 2006.](http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf)
