@@ -1,24 +1,9 @@
-## CABLE publications and presentations
+## CABLE publications
 
-These lists of publications were originally taken from Appendix 3 of the CABLE Roadmap 2012-2017. 
+Attached below is a list of publications that use CABLE. This list is taken from Appendix 3 of the CABLE Roadmap 2012-2017.
 
-Please help to keep them up to date. Add papers, technical reports and conference proceedings to the lists.
-When the status of a paper changes, please move it from 'In preparation / Submitted' to 'Discussions' (if applicable) and 'Published' for the appropriate year. Please remember to  
-update any 'in press' to give the full citation and provide active links if possible.
+If you have authored a paper that uses CABLE and it is not on this list, please add it to the appropriate page:
 
- * Published journal papers split by year
-  * 2017: [Published2017](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2017#)
-  * 2016: [Published2016](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2016#)
-  * 2015: [Published2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2015#)
-  * 2014: [Published2014](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2014#)
-  * 2013: [Published2013](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2013#)
-  * 2012: [Published2012](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2012#)
-  * 2011: [Published2011](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2011#)
-  * 2003-2010: [Published2003-2010](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2003-2010#)
- * Papers under review in Discussion journals (publically available): [CableDiscussions](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDiscussions)
- * Technical reports: [CableTechnicalReports](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableTechnicalReports)
- * Conference proceedings: [CableProceedings](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableProceedings)
- * Submitted  and in preparation papers (not publically available): [CableInPrepPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableInPrepPapers)
-
- * [Presentations from CABLE related meetings](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/WorkshopVideo#)
- * Posters about CABLE: [CablePosters](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePosters)
+ * Published papers: [CablePublishedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublishedPapers)
+ * Submitted papers: [CableSubmittedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSubmittedPapers)
+ * In preparation papers: [CableInPrepPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableInPrepPapers)
