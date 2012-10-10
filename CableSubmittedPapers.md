@@ -1,5 +1,7 @@
 ## Submitted papers using CABLE
 
+Include in this list papers that are in the Discussion section of journals e.g. Atmos. Chem. Phys. Discuss., Biogeosciences Discuss.
+
  * Exbrayat, J. Abramowitz, G, Pitman, AJ,  and Wang YP. Sensitivity of net ecosystem exchange and heterotrophic respiration to parameterization uncertainty. Journal of Geophysical Research (submitted)
  * Haverd, V. , Raupach, M.R., Briggs, P.R., Canadell., J.G., Isaac, P., Pickett-Heaps, C., Roxburgh, S.H., van Gorsel, E., Viscarra Rossel, R.A. and Wang, Z., (2012a) Multiple observation types reduce uncertainty in Australia’s terrestrial carbon and water cycles, Biogeosciences Discuss., 9, 12181-12258.
  * Haverd, V., Raupach, M.R.R., Canadell., J.G., Briggs, P.R., Law, R., Meyer, M., Pickett-Heaps, C., Peters,G., The Australian Terrestrial Carbon Budget, Biogeosciences, (submitted).
