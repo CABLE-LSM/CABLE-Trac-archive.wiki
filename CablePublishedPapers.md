@@ -23,6 +23,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * Houlton, BZ, Wang, YP, Vitousek, PM and Field, CB, 2008. A unifying framework for di-nitrogen (N2) fixation in the terrestrial biosphere. Nature, 454: 327-330, doi:10.1038/nature07028.
  * Kowalczyk, E, Wang, YP, Law, R, Pak, B and Harman, I, 2009, Nutrient constraints on carbon-climate feedback in an Earth System model. iLEAPS Newsletter, 7, 28-29.
  * Law, R.M., Kowalczyk, E.A. and Wang, Y.P., 2006. Using atmospheric CO2 data to assess a simplified carbon-climate simulation for the 20th century. Tellus, 58B(5): 427-437.
+ * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D and van Gorsel, E (2012). Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research (biogeosciences), (in press).
  * Mao, J., S. J. Phipps, A. J. Pitman, Y. P. Wang, G. Abramowitz and B. Pak, 2011, The CSIRO Mk3L climate system model v1.0 coupled to the CABLE land surface scheme v1.4b: evaluation of the control climatology, Geoscientific Model Development, 4, 1115-1131, doi:10.5194/gmd-4-1115-2011.
  * Mao, J., A.J. Pitman, S.J. Phipps, G. Abramowitz and Y-P Wang, 2011, Global and regional coupled climate sensitivity to the parameterization of rainfall interception, Climate Dynamics, 37, 171-186, 10.1007/s00382-010-0862-7.
  * Pitman, A. J. and Abramowitz, G., 2005, What are the limits to statistical error correction in land surface schemes when projecting the future? Geophys. Res. Lett., 32, L14403, doi:10.1029/2005GL023158.
