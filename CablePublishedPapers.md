@@ -45,6 +45,8 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * Zhang, HQ, Zhang L and Pak, B (2011). Comparing surface energy, water and carbon cycle in dry and wet regions simulated by a land-surface model. Theoretical and Applied Climatology, 104,511-527, doi:10.1007/s00704-010-0364-x.
  * Zhang, L.A., Zhang, H.Q. and Li, Y.H., 2009. Surface energy, water and carbon cycle in China simulated by the Australian community land surface model (CABLE). Theoretical and Applied Climatology, 96(3-4): 375-394.
  * Zhang, Q., Wang, Y-P., Pitman, A.J., Dai, Y.J., 2011, Limitations of nitrogen and phosphorous on the terrestrial carbon uptake in the 20th century, Geophysical Research Letters, 38, L22701, doi:10.1029/2011GL049244.
+ * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC (2012) Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology (in press).
+
 
 ### Technical reports
 
