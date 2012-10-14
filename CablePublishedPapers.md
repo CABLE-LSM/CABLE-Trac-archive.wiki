@@ -6,7 +6,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 
- * Abramowitz, G., 2005, Towards a benchmark for land surface models. Geophys. Res. Lett., 32, L22702, doi:10.1029/2005GL024419.
+ * [Abramowitz, G., 2005, Towards a benchmark for land surface models. Geophys. Res. Lett., 32, L22702, doi:10.1029/2005GL024419.](http://www.agu.org/pubs/crossref/2005/2005GL024419.shtml)
  * Abramowitz, G., Gupta, H, Pitman, A., Wang, YP, Leuning, R., Cleugh, H., Hsu, KL (2006). Neural Error Regression Diagnosis (NERD): a tool for model bias identification and prognostic data assimilation. Journal of Hydrometeorology, 7:160-177. 
  * Abramowitz, G., Pitman, A.J., Gupta, H., Kowalczyk, E. and Wang, Y., 2007, Systematic bias in land surface models, J. Hydrometeor., 8, 989-1001, doi: 10.1175/JHM628.1
  * Abramowitz G., and Gupta, H., 2008, Towards a model space and model independence metric. Geophys. Res. Lett., 35, L05705, doi:10.1029/2007GL032834.
@@ -64,4 +64,3 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 ----
 
 Back to [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications)
-
