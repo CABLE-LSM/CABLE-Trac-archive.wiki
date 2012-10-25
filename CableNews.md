@@ -13,7 +13,7 @@ Information about CABLE-2.0 will be provided at the workshop, covering the CABLE
 ### CABLE publications
 Publications using CABLE are now listed on the CABLE trac site using three lists, published, submitted and in preparation (CablePublications). These lists were taken from the CABLE roadmap. If you have publications that use CABLE which are not listed, please let me know. The following papers have recently been accepted (apologies if I have missed any).
 
- * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D and van Gorsel, E (2012). Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research (biogeosciences), (in press). http://www.agu.org/pubs/crossref/pip/2012JG002038.shtml 
+ * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D and van Gorsel, E (2012). Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research (biogeosciences), (in press). http://www.agu.org/pubs/crossref/2012/2012JG002038.shtml 
  * Wang, YP, Lu, XJ, Wright, IJ, Reich, PB and Dai, YJ. (2012), Correlations among three leaf traits provide a significant constraint on the estimate of global gross primary production. Geophys. Res. Letts., 39, L19405, doi:10.1029/2012GL053461. http://www.agu.org/pubs/crossref/2012/2012GL053461.shtml
  * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC (2012) Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology (in press).
 
