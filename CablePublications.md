@@ -1,4 +1,4 @@
-## CABLE publications
+## CABLE publications and presentations
 
 These lists of publications are taken from Appendix 3 of the CABLE Roadmap 2012-2017. 
 
@@ -9,3 +9,5 @@ update any 'in press' to give the full citation.
  * Published papers: [CablePublishedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublishedPapers)
  * Submitted papers: [CableSubmittedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSubmittedPapers)
  * In preparation papers: [CableInPrepPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableInPrepPapers)
+
+ * Presentations from CABLE related meetings: [CablePresentations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations)
