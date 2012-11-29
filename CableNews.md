@@ -2,20 +2,25 @@
 
 This is the most recent monthly message sent to the CABLE email list. To see older messages, [subscribe to the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
 
-## CABLE news: October 2012
+## CABLE news: November 2012
 
 ### CABLE workshop
-A CABLE workshop will be held next week on Thursday 25th October at the University of New South Wales. A workshop program has been distributed to those who had indicated that they planned to attend the workshop. If you have not received a copy of the program and expect to attend the workshop, please contact me.
+Around 40 people gathered at the University of New South Wales in late October for a CABLE workshop. The program comprised a number of science presentations and an update on the use and performance of CABLE-2.0. Two of the presentations are now available at [CablePresentations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations) . Others will be posted once we solve a file size limit issue. A mapping of CABLE research areas was also attempted at the workshop. The result is available at [CableCommunity](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCommunity) .
+
+### CABLE trac page
+There have been a number of updates to the CABLE trac page over the last month. The CABLE User Guide is now available and the Guidelines for developers and users has been revised (both in [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) ). There is a new page introducing the CABLE committee. We are also starting to make use of the ticketing system to log any issues with CABLE and as a method to notify the committee of code being submitted to go into the CABLE trunk. See https://trac.nci.org.au/trac/cable/ticket/5 for an example.
 
 ### CABLE-2.0
-Information about CABLE-2.0 will be provided at the workshop, covering the CABLE repository, standard test runs, benchmarking and documentation. With the imminent availability of CABLE-2.0, we would like to take this opportunity to update our CABLE registration records and update the CABLE license to reflect the new mechanisms for distributing and updating CABLE code. Initially all registered CABLE users will be emailed to confirm whether they are still using CABLE and whether they wish to upgrade to CABLE-2.0.
+CABLE-2.0 encompasses the standalone and ACCESS versions of CABLE. Benchmarking results from CABLE2.0 are available at [CableBenchmarking](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableBenchmarking) .
+CABLE-2.0 is being distributed through a svn code repository at NCI. If you would like to use CABLE-2.0 and do not already have a NCI identity, please apply for one (overseas collaborators are eligible). You will then need to be added to the CABLE software group in order to access the repository. Licensing arrangements for this step are still being finalized.
 
-### CABLE publications
-Publications using CABLE are now listed on the CABLE trac site using three lists, published, submitted and in preparation (CablePublications). These lists were taken from the CABLE roadmap. If you have publications that use CABLE which are not listed, please let me know. The following papers have recently been accepted (apologies if I have missed any).
+### CABLE papers
+The following paper has been added to the CABLE publications trac page
 
- * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D and van Gorsel, E (2012). Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research (biogeosciences). http://www.agu.org/pubs/crossref/2012/2012JG002038.shtml 
- * Wang, YP, Lu, XJ, Wright, IJ, Reich, PB and Dai, YJ. (2012), Correlations among three leaf traits provide a significant constraint on the estimate of global gross primary production. Geophys. Res. Letts., 39, L19405, doi:10.1029/2012GL053461. http://www.agu.org/pubs/crossref/2012/2012GL053461.shtml
- * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC (2012) Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology (in press).
+Boisier, J-P., de Noblet-Ducoudré, N., A.J. Pitman, F. Cruz, C. Delire, B.J.J.M. van den Hurk, M.K. van der Molen, C. Müller, and A. Voldoire, 2012, Attributing the biogeophysical impacts of Land-Use induced Land-Cover Changes on surface climate to specific causes. Results from the first LUCID set of simulations, J. Geophysical Research, 117, D12116, doi:10.1029/ 2011JD017106.
+
+### CABLE roadmap
+The CABLE roadmap will be published as CAWCR Technical Report No 57. Once available, a link will be added from the CABLE trac page.
 
 ----
 
