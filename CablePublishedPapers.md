@@ -1,65 +1,84 @@
 ## Published papers, technical reports and conference proceedings
 
-If you have authored a paper that uses CABLE and it is not on the list below, please add it (alphabetically by first author). If you would like to
-add a hyperlink for any of your papers, follow the example for Wang et al., 2011. NB. If you have an author with a capital within the 
+If you have authored a paper that uses CABLE and it is not on the list below, please add it (alphabetically by first author and please include publication month). If you would like to
+add a hyperlink for any of your papers, follow the example of those that already are. NB. If you have an author with a capital within the 
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
 ### Journal papers
 
- * [Abramowitz, G., 2005, Towards a benchmark for land surface models. Geophys. Res. Lett., 32, L22702, doi:10.1029/2005GL024419.](http://www.agu.org/pubs/crossref/2005/2005GL024419.shtml)
- * [Abramowitz, G., Gupta, H, Pitman, A., Wang, YP, Leuning, R., Cleugh, H., Hsu, KL (2006). Neural Error Regression Diagnosis (NERD): a tool for model bias identification and prognostic data assimilation. Journal of Hydrometeorology, 7:160-177. ](http://journals.ametsoc.org/doi/abs/10.1175/JHM479.1)
- * [Abramowitz, G., Pitman, A.J., Gupta, H., Kowalczyk, E. and Wang, Y., 2007, Systematic bias in land surface models, J. Hydrometeor., 8, 989-1001, doi: 10.1175/JHM628.1](http://journals.ametsoc.org/doi/abs/10.1175/JHM628.1)
- * [Abramowitz G., and Gupta, H., 2008, Towards a model space and model independence metric. Geophys. Res. Lett., 35, L05705, doi:10.1029/2007GL032834.](http://www.agu.org/journals/ABS/2008/2007GL032834.shtml)
- * [Abramowitz, G., Leuning, R., Clark, M. and Pitman, A., 2008. Evaluating the Performance of Land Surface Models. Journal of Climate, 21(21): 5468-5481.](http://journals.ametsoc.org/doi/abs/10.1175/2008JCLI2378.1)
- * [Avila, F., A.J. Pitman, M. Donat, L. Alexander, G. Abramowitz, 2012, Climate model simulated changes in temperature extremes due to land cover change, J. Geophysical Research, Atmospheres, 117, D04108, doi:10.1029/2011JD016382.](http://www.agu.org/pubs/crossref/2012/2011JD016382.shtml)
- * Boisier, J-P., de Noblet-Ducoudré, N., A.J. Pitman, F. Cruz, C. Delire, B.J.J.M. van den Hurk, M.K. van der Molen, C. Müller, and A. Voldoire, 2012, Attributing the biogeophysical impacts of Land-Use induced Land-Cover Changes on surface climate to specific causes. Results from the first LUCID set of simulations, J. Geophysical Research, 117, D12116, doi:10.1029/ 2011JD017106.
+2012
+ * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC, November 2012, Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology, Vol 470/1, 269–279.
+ * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D. and van Gorsel, E., October 2012, Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research Biogeosciences, VOL. 117, G04002.
+ * [Wang, YP, Lu, XJ, Wright, IJ, Reich, PB and Dai, YJ., October 2012, Correlations among three leaf traits provide a significant constraint on the estimate of global gross primary production. Geophys. Res. Letts., 39, L19405, doi:10.1029/2012GL053461.](http://www.agu.org/pubs/crossref/2012/2012GL053461.shtml)
+ * Xia, JY, Luo, YQ, Wang, YP, Weng, ES, and Hararuk, O., October 2012, A semi-analytic solution to accelerate spin-up of a coupled carbon and nitrogen land model to steady state. Geosciences Model Development, 5:1259-1271.
+ * [Abramowitz, G., June 2012, Towards a public, standardized, diagnostic benchmarking system for land surface models, Geoscientific Model Development, 5, 819-827, doi:10.5194/gmd-5-819-2012.](http://www.geosci-model-dev.net/5/819/2012/gmd-5-819-2012.html)
+ * Boisier, J-P., de Noblet-Ducoudré, N., A.J. Pitman, F. Cruz, C. Delire, B.J.J.M. van den Hurk, M.K. van der Molen, C. Müller, and A. Voldoire, June 2012, Attributing the biogeophysical impacts of Land-Use induced Land-Cover Changes on surface climate to specific causes. Results from the first LUCID set of simulations, J. Geophysical Research, 117, D12116, doi:10.1029/ 2011JD017106.
+ * de Noblet-Ducoudré, N., J-P. Boisier, A.J. Pitman, G.B. Bonan, V. Brovkin, F. Cruz, C. Delire, V. Gayler, B.J.J.M. van den Hurk, P.J. Lawrence, M.K. van der Molen, C. Müller, C.H. Reick, B.J. Strengers, and A. Voldoire, May 2012, Determining robust impacts of land-use induced land-cover changes on surface climate over North America and Eurasia; Results from the first set of LUCID experiments, J. Climate, 25, 3261-3281.
+ * [Avila, F., A.J. Pitman, M. Donat, L. Alexander, G. Abramowitz, February 2012, Climate model simulated changes in temperature extremes due to land cover change, J. Geophysical Research, Atmospheres, 117, D04108, doi:10.1029/2011JD016382.](http://www.agu.org/pubs/crossref/2012/2011JD016382.shtml)
+
+2011
+ * [Mao, J., S. J. Phipps, A. J. Pitman, Y. P. Wang, G. Abramowitz and B. Pak, 2011, The CSIRO Mk3L climate system model v1.0 coupled to the CABLE land surface scheme v1.4b: evaluation of the control climatology, Geoscientific Model Development, 4, 1115-1131, doi:10.5194/gmd-4-1115-2011.](http://www.geosci-model-dev.net/4/1115/2011/gmd-4-1115-2011.html)
+ * [Mao, J., A.J. Pitman, S.J. Phipps, G. Abramowitz and Y-P Wang, 2011, Global and regional coupled climate sensitivity to the parameterization of rainfall interception, Climate Dynamics, 37, 171-186, 10.1007/s00382-010-0862-7.](http://link.springer.com/article/10.1007%2Fs00382-010-0862-7)
+ * [Pitman, A.J., Avila, F.B., Abramowitz, G., Wang, Y.P., Phipps, S.J. and de Noblet-Ducoudre, N., 2011. Importance of background climate in determining impact of land-cover change on regional climate. Nature Climate Change, 1(9): 472-475, doi:10.1038/nclimate1294.](http://www.nature.com/nclimate/journal/v1/n9/full/nclimate1294.html)
+ * Shi, XY, Mao, JF, Wang, YP, Dai YJ and Tang XL 2011. Coupling a Terrestrial Biogeochemical Model to the Common Land Model. Advances in Atmospheric Sciences, 28, 1129-1142, DOI: 10.1007/s00376-010-0131-z
+ * Tang, XL,  Wang, YP, Zhou, GY, Zhang, DQ, Liu, S., Liu, SH, Zhang, QM, Liu, JX and Yan, JH 2011. Different patterns of ecosystem carbon accumulation between a young and an old-growth subtropical forest in Southern China. Plant Ecology, DOI 10.1007/s11258-011-9914-2.
+ * [Wang, Y.P., Kowalczyk, E., Leuning, R., Abramowitz, G., Raupach, M.R., Pak, B., van Gorsel, E. and Luhar, A., 2011. Diagnosing errors in a land surface model (CABLE) in the time and frequency domains. Journal of Geophysical Research-Biogeosciences, 116.](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml)
+ * Zhang, HQ, Zhang L and Pak, B (2011). Comparing surface energy, water and carbon cycle in dry and wet regions simulated by a land-surface model. Theoretical and Applied Climatology, 104,511-527, doi:10.1007/s00704-010-0364-x.
+ * Zhang, Q., Wang, Y-P., Pitman, A.J., Dai, Y.J., 2011, Limitations of nitrogen and phosphorous on the terrestrial carbon uptake in the 20th century, Geophysical Research Letters, 38, L22701, doi:10.1029/2011GL049244.
+
+2010
  * Cleveland, C. C., B. Z. Houlton, C. Neill, S. C. Reed, A. R. Townsend and Y. P. Wang. 2010. Using indirect methods to estimate symbiotic nitrogen fixation: A case study from an Amazonian rain forest. Biogeochemistry, DOI 10.1007/s10533-009-9392-2010.
  * Cruz, F.T., A.J. Pitman, and Y. Wang, 2010, Can the stomatal response to higher atmospheric carbon dioxide explain the unusual temperatures during the 2002 Murray-Darling Basin drought?, J. Geophys. Res., 115, D02101, doi:10.1029/2009JD012767.
  * Cruz, F., Pitman, A.J. and McGregor, J., 2010, Probabilistic simulations of the impact of increasing leaf-level atmospheric carbon dioxide on the global land surface, Climate Dynamics, 34, 361-379, 10.1007/s00382-008-0497-0.
  * Cruz, F.T., A. J. Pitman, J.L. McGregor and J.P. Evans, 2010, Contrasting regional responses to increasing leaf-level atmospheric carbon dioxide over Australia, J. Hydrometeorology, 11, 296-314, doi: 10.1175/2009JHM1175.1.
- * Dai, YJ, Dickinson, RE, Wang, YP, 2004, A two-big-leaf model for canopy temperature, photosynthesis and stomatal conductance. Journal of Climate, 17(12), 2281–2299.
- * de Noblet-Ducoudré, N., J-P. Boisier, A.J. Pitman, G.B. Bonan, V. Brovkin, F. Cruz, C. Delire, V. Gayler, B.J.J.M. van den Hurk, P.J. Lawrence, M.K. van der Molen, C. Müller, C.H. Reick, B.J. Strengers, and A. Voldoire, 2012, Determining robust impacts of land-use induced land-cover changes on surface climate over North America and Eurasia; Results from the first set of LUCID experiments, J. Climate, 25, 3261-3281.
- * Finkele, K., Katzfey, J.J., Kowalczyk, E.A., McGregor, J.L., Zhang, L., and Raupach, M.R., 2003, Modelling of the OASIS energy flux measurements using two canopy concepts. Boundary-Layer Meteorology, 107 (1): 49-79.
  * Haverd, V. and Cuntz, M., 2010. Soil-Litter-Iso: A one-dimensional model for coupled transport of heat, water and stable isotopes in soil with a litter layer and root extraction. Journal of Hydrology, 388(3-4): 438-455.
- * Houlton, BZ, Wang, YP, Vitousek, PM and Field, CB, 2008. A unifying framework for di-nitrogen (N2) fixation in the terrestrial biosphere. Nature, 454: 327-330, doi:10.1038/nature07028.
+ * Wang, Y. P., Law, R. M., and Pak, B.2010: A global model of carbon, nitrogen and phosphorus cycles for the terrestrial biosphere, Biogeosciences, 7, 2261-2282, doi:10.5194/bg-7-2261-2010, 2010. 
+
+2009
  * Kowalczyk, E, Wang, YP, Law, R, Pak, B and Harman, I, 2009, Nutrient constraints on carbon-climate feedback in an Earth System model. iLEAPS Newsletter, 7, 28-29.
- * Law, R.M., Kowalczyk, E.A. and Wang, Y.P., 2006. Using atmospheric CO2 data to assess a simplified carbon-climate simulation for the 20th century. Tellus, 58B(5): 427-437.
- * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D and van Gorsel, E (2012). Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research (biogeosciences), (in press).
- * [Mao, J., S. J. Phipps, A. J. Pitman, Y. P. Wang, G. Abramowitz and B. Pak, 2011, The CSIRO Mk3L climate system model v1.0 coupled to the CABLE land surface scheme v1.4b: evaluation of the control climatology, Geoscientific Model Development, 4, 1115-1131, doi:10.5194/gmd-4-1115-2011.](http://www.geosci-model-dev.net/4/1115/2011/gmd-4-1115-2011.html)
- * [Mao, J., A.J. Pitman, S.J. Phipps, G. Abramowitz and Y-P Wang, 2011, Global and regional coupled climate sensitivity to the parameterization of rainfall interception, Climate Dynamics, 37, 171-186, 10.1007/s00382-010-0862-7.](http://link.springer.com/article/10.1007%2Fs00382-010-0862-7)
- * [Pitman, A. J. and Abramowitz, G., 2005, What are the limits to statistical error correction in land surface schemes when projecting the future? Geophys. Res. Lett., 32, L14403, doi:10.1029/2005GL023158.](http://www.agu.org/pubs/crossref/2005/2005GL023158.shtml)
- * [Pitman, A.J., Avila, F.B., Abramowitz, G., Wang, Y.P., Phipps, S.J. and de Noblet-Ducoudre, N., 2011. Importance of background climate in determining impact of land-cover change on regional climate. Nature Climate Change, 1(9): 472-475, doi:10.1038/nclimate1294.](http://www.nature.com/nclimate/journal/v1/n9/full/nclimate1294.html)
  * Pitman, A.J., N. de Noblet-Ducoudré, F.T. Cruz, E.L. Davin, G.B. Bonan, V. Brovkin, M. Claussen, C. Delire, L. Ganzeveld, V. Gayler, B.J.J.M. van den Hurk, P.J. Lawrence, M.K. van der Molen, C. Müller, C.H. Reick, S.I. Seneviratne, B. J. Strengers, A. Voldoire, (2009), Uncertainties in climate responses to past land cover change: First results from the LUCID intercomparison study, Geophys. Res. Lett., 36, L14814, doi:10.1029/2009GL039076.
- * Shi, XY, Mao, JF, Wang, YP, Dai YJ and Tang XL 2011. Coupling a Terrestrial Biogeochemical Model to the Common Land Model. Advances in Atmospheric Sciences, 28, 1129-1142, DOI: 10.1007/s00376-010-0131-z
- * Tang, XL,  Wang, YP, Zhou, GY, Zhang, DQ, Liu, S., Liu, SH, Zhang, QM, Liu, JX and Yan, JH 2011. Different patterns of ecosystem carbon accumulation between a young and an old-growth subtropical forest in Southern China. Plant Ecology, DOI 10.1007/s11258-011-9914-2.
+ * Wang, Y.P., and B. Z. Houlton (2009), Nitrogen constraints on terrestrial carbon uptake: Implications for the global carbon-climate feedback, Geophys. Res. Lett., 36, L24403, doi:10.1029/2009GL041009. 
+ * Zhang, L.A., Zhang, H.Q. and Li, Y.H., 2009. Surface energy, water and carbon cycle in China simulated by the Australian community land surface model (CABLE). Theoretical and Applied Climatology, 96(3-4): 375-394.
+
+2008
+ * [Abramowitz, G., Leuning, R., Clark, M. and Pitman, A., 2008. Evaluating the Performance of Land Surface Models. Journal of Climate, 21(21): 5468-5481.](http://journals.ametsoc.org/doi/abs/10.1175/2008JCLI2378.1)
+ * [Abramowitz G., and Gupta, H., 2008, Towards a model space and model independence metric. Geophys. Res. Lett., 35, L05705, doi:10.1029/2007GL032834.](http://www.agu.org/journals/ABS/2008/2007GL032834.shtml)
+ * Houlton, BZ, Wang, YP, Vitousek, PM and Field, CB, 2008. A unifying framework for di-nitrogen (N2) fixation in the terrestrial biosphere. Nature, 454: 327-330, doi:10.1038/nature07028.
+
+2007
+ * [Abramowitz, G., Pitman, A.J., Gupta, H., Kowalczyk, E. and Wang, Y., 2007, Systematic bias in land surface models, J. Hydrometeor., 8, 989-1001, doi: 10.1175/JHM628.1](http://journals.ametsoc.org/doi/abs/10.1175/JHM628.1)
  * Trudinger, CT, Raupach, MR, Rayner, PJ, Kattge, J., Liu, Q, Pak, B, Reichstein, M, Renzullo, L, Richardson, AD, Roxburgh, SH, Styles, J, Wang, YP, Briggs, P, Barrett, D and Nikolova, S. (2007) The Optic project: An intercomparison of optimization techniques for parameter estimation in terrestrial biogeochemical models. Journal of Geophysical Research (biogeosciences), Vol. 112, No. G2, G0202710.1029/2006JG000367.
+ * Wang, YP, Houlton, B. and Field, CB., 2007, A model of biogeochemical cycles of carbon, nitrogen and phosphorus including symbiotic nitrogen fixation and phosphatase production. Global Biogeochemical Cycles, 21, GB1018, doi:10.1029/2006GB002797.
+ * Wang, Y.P., Baldocchi, D., Leuning, R., Falge, E. and Vesala, T., 2007. Estimating parameters in a land-surface model by applying nonlinear inversion to eddy covariance flux measurements from eight FLUXNET sites. Global Change Biology, 13(3): 652-670.
+
+2006
+ * [Abramowitz, G., Gupta, H, Pitman, A., Wang, YP, Leuning, R., Cleugh, H., Hsu, KL (2006). Neural Error Regression Diagnosis (NERD): a tool for model bias identification and prognostic data assimilation. Journal of Hydrometeorology, 7:160-177. ](http://journals.ametsoc.org/doi/abs/10.1175/JHM479.1)
+ * Law, R.M., Kowalczyk, E.A. and Wang, Y.P., 2006. Using atmospheric CO2 data to assess a simplified carbon-climate simulation for the 20th century. Tellus, 58B(5): 427-437.
+ * Wang, YP, McMurtrie, RE, Medlyn, BE and Pepper, D., 2006, Modelling plant ecosystem responses to elevated CO2 at decadal to century timescales. Pp 165-186. In “Plant Growth and Climate Change” Eds by JIL Morison and MD Morecroft. Blackwell Publishing.
+ * Yan, JH, Wang, YP, Zhou, GY, and Zhang, DQ. (2006) Estimates of soil respiration and net primary production of three forests at different succession stages in South China. Global Change Biology, 12:810-821. 
+
+2005
+ * [Abramowitz, G., 2005, Towards a benchmark for land surface models. Geophys. Res. Lett., 32, L22702, doi:10.1029/2005GL024419.](http://www.agu.org/pubs/crossref/2005/2005GL024419.shtml)
+ * [Pitman, A. J. and Abramowitz, G., 2005, What are the limits to statistical error correction in land surface schemes when projecting the future? Geophys. Res. Lett., 32, L14403, doi:10.1029/2005GL023158.](http://www.agu.org/pubs/crossref/2005/2005GL023158.shtml)
+
+2004
+ * Dai, YJ, Dickinson, RE, Wang, YP, 2004, A two-big-leaf model for canopy temperature, photosynthesis and stomatal conductance. Journal of Climate, 17(12), 2281–2299.
+
+2003
+ * Finkele, K., Katzfey, J.J., Kowalczyk, E.A., McGregor, J.L., Zhang, L., and Raupach, M.R., 2003, Modelling of the OASIS energy flux measurements using two canopy concepts. Boundary-Layer Meteorology, 107 (1): 49-79.
  * Wang, YP, 2003, A comparison of three different canopy radiation models commonly used in plant modelling. Functional Plant Biology, 30:143-152.
  * Wang, YP and Barrett, DJ., 2003, Estimating regional terrestrial carbon fluxes for the Australian continent using a multiple-constraint approach: I. parameter estimation using remotely sensed data and ecological observations of net primary production. Tellus, 55B:270-289.
  * Wang, YP and McGregor, JL., 2003, Estimating regional terrestrial carbon fluxes for the Australian continent using a multiple-constraint approach: II. Atmospheric inversion and parameter estimation. Tellus, 55B:290-304.
- * Wang, YP, McMurtrie, RE, Medlyn, BE and Pepper, D., 2006, Modelling plant ecosystem responses to elevated CO2 at decadal to century timescales. Pp 165-186. In “Plant Growth and Climate Change” Eds by JIL Morison and MD Morecroft. Blackwell Publishing.
- * Wang, YP, Houlton, B. and Field, CB., 2007, A model of biogeochemical cycles of carbon, nitrogen and phosphorus including symbiotic nitrogen fixation and phosphatase production. Global Biogeochemical Cycles, 21, GB1018, doi:10.1029/2006GB002797.
- * Wang, Y.P., Baldocchi, D., Leuning, R., Falge, E. and Vesala, T., 2007. Estimating parameters in a land-surface model by applying nonlinear inversion to eddy covariance flux measurements from eight FLUXNET sites. Global Change Biology, 13(3): 652-670.
- * Wang, Y.P., and B. Z. Houlton (2009), Nitrogen constraints on terrestrial carbon uptake: Implications for the global carbon-climate feedback, Geophys. Res. Lett., 36, L24403, doi:10.1029/2009GL041009. 
- * Wang, Y. P., Law, R. M., and Pak, B.2010: A global model of carbon, nitrogen and phosphorus cycles for the terrestrial biosphere, Biogeosciences, 7, 2261-2282, doi:10.5194/bg-7-2261-2010, 2010. 
- * [Wang, Y.P., Kowalczyk, E., Leuning, R., Abramowitz, G., Raupach, M.R., Pak, B., van Gorsel, E. and Luhar, A., 2011. Diagnosing errors in a land surface model (CABLE) in the time and frequency domains. Journal of Geophysical Research-Biogeosciences, 116.](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml)
- * [Wang, YP, Lu, XJ, Wright, IJ, Reich, PB and Dai, YJ. (2012), Correlations among three leaf traits provide a significant constraint on the estimate of global gross primary production. Geophys. Res. Letts., 39, L19405, doi:10.1029/2012GL053461.](http://www.agu.org/pubs/crossref/2012/2012GL053461.shtml)
- * Xia, JY, Luo, YQ, Wang, YP, Weng, ES, and Hararuk, O. (2012). A semi-analytic solution to accelerate spin-up of a coupled carbon and nitrogen land model to steady state. Geosciences Model Development Discuss. 5:803-836.
- * Yan, JH, Wang, YP, Zhou, GY, and Zhang, DQ. (2006) Estimates of soil respiration and net primary production of three forests at different succession stages in South China. Global Change Biology, 12:810-821. 
- * Zhang, HQ, Zhang L and Pak, B (2011). Comparing surface energy, water and carbon cycle in dry and wet regions simulated by a land-surface model. Theoretical and Applied Climatology, 104,511-527, doi:10.1007/s00704-010-0364-x.
- * Zhang, L.A., Zhang, H.Q. and Li, Y.H., 2009. Surface energy, water and carbon cycle in China simulated by the Australian community land surface model (CABLE). Theoretical and Applied Climatology, 96(3-4): 375-394.
- * Zhang, Q., Wang, Y-P., Pitman, A.J., Dai, Y.J., 2011, Limitations of nitrogen and phosphorous on the terrestrial carbon uptake in the 20th century, Geophysical Research Letters, 38, L22701, doi:10.1029/2011GL049244.
- * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC (2012) Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology (in press).
-
 
 ### Technical reports
 
  * Kowalczyk, EA, Wang, YP, Law, RM, Davies, HL, McGregor, JL, and Abramowitz, GS (2006). The CSIRO Atmosphere Biosphere Land Exchange (CABLE) model for use in climate models and as an offline model. (CSIRO Marine and Atmospheric Research Paper; 013) Aspendale, Vic.: CSIRO Marine and Atmospheric Research. 43 p.
 
 ### Conference proceedings
-
+ * Zhang, L., Li, Y.H., Zhang, H.Q., Wang, J.S., 2010. Using a land surface model to simulate net primary productivity in China comparing with the process model derived by remote sensing. 2010 IEEE International Geoscience and Remote Sensing Symposium, 3291-3294 pp.
  * Luhar, A., Etheridge, D., Leuning, R., Steele, P., Spencer, D., Hurley, P., Allison, C., Loh, Z., Zegelin, S. and Meyer, M., 2009. Modelling Carbon Dioxide fluxes and concentrations around the CO2CRC Otway Geological Storage Site, Proceedings of the 19th International Clean Air and Environment Conference, Clean Air Society of Australia and New Zealand, Perth.
  * Pipunic, R.C., Walker, J.P., Trudinger, C. and Western, A.W., 2007. Effect of One-Dimensional Field Data Assimilation on Land Surface Model Flux Estimates with Implications for Improved Numerical Weather Prediction. Modsim 2007: International Congress on Modelling and Simulation: Land, Water and Environmental Management: Integrated Systems for Sustainability, 1736-1742 pp.
- * Zhang, L., Li, Y.H., Zhang, H.Q., Wang, J.S., 2010. Using a land surface model to simulate net primary productivity in China comparing with the process model derived by remote sensing. 2010 IEEE International Geoscience and Remote Sensing Symposium, 3291-3294 pp.
+
 
 
 ----
