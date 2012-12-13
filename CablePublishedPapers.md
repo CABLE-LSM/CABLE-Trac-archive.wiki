@@ -53,7 +53,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 2006
  * [Abramowitz, G., Gupta, H, Pitman, A., Wang, YP, Leuning, R., Cleugh, H., Hsu, KL (2006). Neural Error Regression Diagnosis (NERD): a tool for model bias identification and prognostic data assimilation. Journal of Hydrometeorology, 7:160-177. ](http://journals.ametsoc.org/doi/abs/10.1175/JHM479.1)
- * Law, R.M., Kowalczyk, E.A. and Wang, Y.P., 2006. Using atmospheric CO2 data to assess a simplified carbon-climate simulation for the 20th century. Tellus, 58B(5): 427-437.
+ * [Law, R.M., Kowalczyk, E.A. and Wang, Y.P., 2006. Using atmospheric CO2 data to assess a simplified carbon-climate simulation for the 20th century. Tellus, 58B(5): 427-437.](http://journals.sfu.ca/coaction/index.php/tellusb/article/view/16893)
  * Wang, YP, McMurtrie, RE, Medlyn, BE and Pepper, D., 2006, Modelling plant ecosystem responses to elevated CO2 at decadal to century timescales. Pp 165-186. In “Plant Growth and Climate Change” Eds by JIL Morison and MD Morecroft. Blackwell Publishing.
  * Yan, JH, Wang, YP, Zhou, GY, and Zhang, DQ. (2006) Estimates of soil respiration and net primary production of three forests at different succession stages in South China. Global Change Biology, 12:810-821. 
 
