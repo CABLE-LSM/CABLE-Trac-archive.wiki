@@ -14,6 +14,10 @@ Links are also provided to relevant scientific literature
  * [Wang et al., JGR, 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml), Appendix describes CABLE
  * [Wang et al., BG, 2010](http://www.biogeosciences.net/7/2261/2010/) describes the biogeochemical module, CASA-CNP.
 
+and other documents
+
+ * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf)
+
 # Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
