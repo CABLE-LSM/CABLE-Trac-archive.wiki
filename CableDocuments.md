@@ -8,6 +8,7 @@ It is intended that this page will provide the most recent versions of all CABLE
 
 If you have any comments on these documents, especially any ideas for improving the user guide, please add your comments to [UserGuideFeedback](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/UserGuideFeedback).
 
+Realistically there will be a delay between initial identification of an issue (potentially) requiring further documentation, and that documentation being appropriately edited. For up to the minute, proposed edits to the User Guide, Developers Guide, or some other documentation please see [BleedingEdgeNews](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BleedingEdgeNews).
 Links are also provided to relevant scientific literature
 
  * [Kowalczyk et al., CMAR tech report, 2006.](http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf)
@@ -17,7 +18,6 @@ Links are also provided to relevant scientific literature
 and other documents
 
  * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf)
-
 # Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
