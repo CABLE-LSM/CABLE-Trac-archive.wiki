@@ -1,20 +1,26 @@
-## CABLE news: October 2012
+## CABLE news: December 2012
 
-### CABLE workshop
-A CABLE workshop will be held next week on Thursday 25th October at the University of New South Wales. A workshop program has been distributed to those who had indicated that they planned to attend the workshop. If you have not received a copy of the program and expect to attend the workshop, please contact me.
-
-### CABLE-2.0
-Information about CABLE-2.0 will be provided at the workshop, covering the CABLE repository, standard test runs, benchmarking and documentation. With the imminent availability of CABLE-2.0, we would like to take this opportunity to update our CABLE registration records and update the CABLE license to reflect the new mechanisms for distributing and updating CABLE code. Initially all registered CABLE users will be emailed to confirm whether they are still using CABLE and whether they wish to upgrade to CABLE-2.0.
+### CABLE Roadmap
+The [CABLE Roadmap](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf) is now online.
+Please have a look at it sometime, and see how your CABLE work fits into the larger picture for CABLE development. Discussion arising from the Roadmap could be posted to [CableForum](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableForum).
 
 ### CABLE publications
-Publications using CABLE are now listed on the CABLE trac site using three lists, published, submitted and in preparation (CablePublications). These lists were taken from the CABLE roadmap. If you have publications that use CABLE which are not listed, please let me know. The following papers have recently been accepted (apologies if I have missed any).
+The published papers (CablePublishedPapers) list on the CABLE trac site has been rearranged. 
+Rather than a long alphabetical listing, it is now divided by publication year (Thanks to Gab for doing this). For the current year, we have tried to list publication month as well as year. This is useful for reporting publications that use CABLE, where reporting requirements might be for the financial rather than calendar year. Please add any CABLE related papers to the list, and move papers from the 'In preparation' and 'Submitted' lists to 'Published' when appropriate.
 
- * Li, L.H., Wang, Y.P., Yu, Q., Pak, B., Eamus, D and van Gorsel, E (2012). Improving the response of the Australian community land surface model to seasonal drought. Journal of Geophysical Research (biogeosciences). http://www.agu.org/pubs/crossref/2012/2012JG002038.shtml 
- * Wang, YP, Lu, XJ, Wright, IJ, Reich, PB and Dai, YJ. (2012), Correlations among three leaf traits provide a significant constraint on the estimate of global gross primary production. Geophys. Res. Letts., 39, L19405, doi:10.1029/2012GL053461. http://www.agu.org/pubs/crossref/2012/2012GL053461.shtml
- * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC (2012) Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology (in press).
+### CABLE webpage
+The [CABLE webpage](http://www.cawcr.gov.au/projects/access/cable/) on the CAWCR web-site has been updated. 
 
+### CABLE-2.0
+We are beginning the process of getting users transferred over to CABLE-2.0 and using the CABLE repository. Remember that the first step is to apply for a[NCI identity](https://nf.nci.org.au/accounts/forms/user_registration.php) if you do not have a NCI login already. 
+The next step is to email cable_help@nf.nci.org.au requesting that you be added to the CABLE software group.
 
+### Bug fix
+The CABLE repository trunk has been updated to fix a problem with one of the CABLE Makefiles when running the -debug option. Details are available at
+https://trac.nci.org.au/trac/cable/ticket/6 .
 
+### Code updates
+The CABLE committee has approved changes to the code to implement a multiprocessor (MPI) version of offline CABLE (https://trac.nci.org.au/trac/cable/ticket/5 ). The CABLE trunk has been updated (39e0584109941fcf9fcadbc30747c623523c940e) and revisions will be made to the user guide shortly.
 ----
 
 Back to [CableNews](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableNews) 
