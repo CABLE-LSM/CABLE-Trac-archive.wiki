@@ -11,3 +11,4 @@ update any 'in press' to give the full citation.
  * In preparation papers: [CableInPrepPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableInPrepPapers)
 
  * Presentations from CABLE related meetings: [CablePresentations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations)
+ * Posters about CABLE: [CablePosters](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePosters)
