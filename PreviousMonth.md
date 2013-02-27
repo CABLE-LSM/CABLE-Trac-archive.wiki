@@ -17,10 +17,10 @@ The next step is to email cable_help@nf.nci.org.au requesting that you be added 
 
 ### Bug fix
 The CABLE repository trunk has been updated to fix a problem with one of the CABLE Makefiles when running the -debug option. Details are available at
-https://trac.nci.org.au/trac/cable/ticket/6 .
+ticket #6.
 
 ### Code updates
-The CABLE committee has approved changes to the code to implement a multiprocessor (MPI) version of offline CABLE (https://trac.nci.org.au/trac/cable/ticket/5 ). The CABLE trunk has been updated (39e0584109941fcf9fcadbc30747c623523c940e) and revisions will be made to the user guide shortly.
+The CABLE committee has approved changes to the code to implement a multiprocessor (MPI) version of offline CABLE (ticket #5). The CABLE trunk has been updated (39e0584109941fcf9fcadbc30747c623523c940e) and revisions will be made to the user guide shortly.
 ----
 
 Back to [CableNews](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableNews) 
