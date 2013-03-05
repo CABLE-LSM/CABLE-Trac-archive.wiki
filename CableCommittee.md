@@ -7,7 +7,7 @@ The current CABLE committee comprises:
 
  * **Rachel Law** (CABLE coordinator). Rachel is from [CSIRO Marine and Atmospheric Research](http://www.cmar.csiro.au/), based in Aspendale. Her research interests are in carbon-climate feedbacks and interpreting the atmospheric records of CO2. She runs CABLE in ACCESS.
  * **Gab Abramowitz** Gab is researcher and lecturer at the [Climate Change Research Centre](http://www.ccrc.unsw.edu.au/) at UNSW and an Associate Investigator with the [Centre of Excellence for Climate System Science](http://www.climatescience.org.au/). His interests are in model evaluation techniques, benchmarking and uncertainty estimation. Gab also maintains the [Protocol for the Analysis of Land Surface models (PALS)](http://www.pals.unsw.edu.au/) web application. 
- * **Vanessa Haverd**.
+ * **Vanessa Haverd**. Vanessa is a land surface modeller from CMAR, Canberra. Her interests include Australian continental water, carbon and nutrient cycles; developing biophysical models; model-data fusion using multiple constraints.
  * **Eva Kowalczyk**. Eva is mathematical modeller from CMAR, Aspendale. Her interests are in the area of land surface-atmosphere interactions, with an emphasis on the improvements of existing models by enhancing the parameterisation of biophysical processes.
  * **Jhan Srbinovsky**. Jhan is employed at CMAR, Aspendale as a software engineer in the CABLE group.
 
