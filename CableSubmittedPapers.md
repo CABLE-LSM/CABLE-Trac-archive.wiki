@@ -3,8 +3,6 @@
 Include in this list papers that are in the Discussion section of journals e.g. Atmos. Chem. Phys. Discuss., Biogeosciences Discuss.
 
  * Exbrayat, J. Abramowitz, G, Pitman, AJ,  and Wang YP. Sensitivity of net ecosystem exchange and heterotrophic respiration to parameterization uncertainty. Journal of Geophysical Research (submitted)
- * Haverd, V. , Raupach, M.R., Briggs, P.R., Canadell., J.G., Isaac, P., Pickett-Heaps, C., Roxburgh, S.H., van Gorsel, E., Viscarra Rossel, R.A. and Wang, Z., (2012a) Multiple observation types reduce uncertainty in Australia’s terrestrial carbon and water cycles, Biogeosciences Discuss., 9, 12181-12258.
- * Haverd, V., Raupach, M. R., Briggs, P. R., Canadell, J. G., Davis, S. J., Law, R. M., Meyer, C. P., Peters, G. P., Pickett-Heaps, C., and Sherman, B.: The Australian terrestrial carbon budget, Biogeosciences Discuss., 9, 12259-12308, doi:10.5194/bgd-9-12259-2012, 2012.
  * Kowalczyk, E.A., L. Stevens, R.M. Law, M. Dix, Y.P. Wang, I.N. Harman, K. Haynes, J. Srbinovsky, B. Pak and T. Ziehn,  The land surface model component of ACCESS: description and impact on the simulated surface climatology, Australian Meteor. Oceanog. J. (submitted)
 ----
 
