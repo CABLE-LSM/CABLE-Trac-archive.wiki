@@ -5,6 +5,9 @@ add a hyperlink for any of your papers, follow the example of those that already
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
 ### Journal papers
+2013
+ * Haverd, V., Raupach, M.R., Briggs, P.R., Canadell, J.G., Isaac, P., Pickett-Heaps, C., Roxburgh, S.H., van Gorsel, E., Viscarra Rossel, R.A. and Wang, Z., 2013. Multiple observation types reduce uncertainty in Australia's terrestrial carbon and water cycles. Biogeosciences in press.
+ * Haverd, V., Raupach, M.R., Briggs, P.R., Canadell, J.G., Davis, S.J., Law, R.M., Meyer, C.P., Peters, G.P., Pickett-Heaps, C. and Sherman, B., 2013. The Australian terrestrial carbon budget. Biogeosciences 10: 1-19.
 
 2012
  * Zhou, XY, Zhang, YQ, Wang, YP, Zhang, HQ, Zhang, L., Vaze, J., Yang, YH and Zhou YC, November 2012, Benchmarking global land surface models against the observed mean annual runoff from 150 large basins. Journal Hydrology, Vol 470/1, 269–279.
