@@ -6,6 +6,8 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2013
+ * Xia, JY, Luo, YQ, Wang, YP and Hararuk, O. 2013. Traceable components of terrestrial carbon storage capacity in biogeochemical models. Global Change Biology. Accepted.
+ * De Kauwe, M.G., Medlyn, B.E., Zaehle, S., Dietze, M., Hickler, T., Jain, A., Luo YQ, Parton, W., Prentice, C., Thornton, P., Walker, A., S. Wang, Wang, YP et al. 2013. Water use and water use efficiency at elevated CO2: a model-data intercomparison at two contrasting temperate forest FACE sites. Global Change Biology, accepted.
  * Exbrayat, J.-F., Pitman, A. J., Abramowitz, G., Wang, Y.-P.  (2013) Sensitivity of net ecosystem exchange and heterotrophic respiration to parameterization uncertainty, Journal of Geophysical Research, Atmospheres, accepted November 2012, in press.
  * Haverd, V., Raupach, M.R., Briggs, P.R., Canadell, J.G., Isaac, P., Pickett-Heaps, C., Roxburgh, S.H., van Gorsel, E., Viscarra Rossel, R.A. and Wang, Z., 2013. Multiple observation types reduce uncertainty in Australia's terrestrial carbon and water cycles. Biogeosciences in press.
  * Haverd, V., Raupach, M.R., Briggs, P.R., Canadell, J.G., Davis, S.J., Law, R.M., Meyer, C.P., Peters, G.P., Pickett-Heaps, C. and Sherman, B., 2013. The Australian terrestrial carbon budget. Biogeosciences 10: 1-19.
