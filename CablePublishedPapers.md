@@ -6,6 +6,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2013
+ * Zhang, H., Pak, B., Wang, YP., Zhou, X., Zhang, Y. and Zhang, L. 2013. Evaluating Surface Water Cycle Simulated by the Australian Community Land Surface Model (CABLE) across Different Spatial and Temporal Domains. Journal of Hydrometeorology, accepted March 2013, in press.
  * Xia, JY, Luo, YQ, Wang, YP and Hararuk, O. 2013. Traceable components of terrestrial carbon storage capacity in biogeochemical models. Global Change Biology. Accepted.
  * De Kauwe, M.G., Medlyn, B.E., Zaehle, S., Dietze, M., Hickler, T., Jain, A., Luo YQ, Parton, W., Prentice, C., Thornton, P., Walker, A., S. Wang, Wang, YP et al. 2013. Water use and water use efficiency at elevated CO2: a model-data intercomparison at two contrasting temperate forest FACE sites. Global Change Biology, accepted.
  * Exbrayat, J.-F., Pitman, A. J., Abramowitz, G., Wang, Y.-P.  (2013) Sensitivity of net ecosystem exchange and heterotrophic respiration to parameterization uncertainty, Journal of Geophysical Research, Atmospheres, accepted November 2012, in press.
