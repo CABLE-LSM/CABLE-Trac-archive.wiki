@@ -11,5 +11,5 @@ For **Version**, please give svn revision number (if appropriate) to identify no
 | 2.0 | ACCESS-AMIP | Global | 1978-1997 | Tilo Ziehn, CSIRO |
 | 2.0 new refl,taul | ACCESS-AMIP | Global | 1978-1997 | Lauren Stevens, CSIRO |
 | 2.0 | GSWP2 | Global | 1986-1995 | Bernard Pak, CSIRO |
-| CABLE1.?-LIS |  | Australia | | Jatin Kala, UNSW |
+| CABLE1.4b-LIS, LAI Ensemble | Bias corrected MERRA  | Australia |1980-2008 | Jatin Kala, UNSW |
 | CABLE-BIOS2 | AWAP | Australia || | Vanessa Haverd, CSIRO |
