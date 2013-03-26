@@ -6,6 +6,9 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2013
+ * Kowalczyk, EA, Stevens, L, Law, RM, Dix, M, Wang, YP, Harman, I, Haynes, K., Srbinovsky, J and Pak, B. (2013). The land surface model component of ACCESS: description and impact on the simulated surface climatology. Australian Meteorological and Oceanographic Journal, accepted.
+ * Lu, XJ, Wang, YP, Ziehn, T and Dai YJ (2013). An efficient method for global parameter sensitivity analysis and its applications to the Australian community land surface models (CABLE). Agricultural and Forest Meteorology, accepted.
+ * Xia, JY, Luo, YQ, Wang, YP and Hararuk, O. 2013. Traceable components of terrestrial carbon storage capacity in biogeochemical models. Global Change Biology. Accepted.
  * Zhang, H., Pak, B., Wang, YP., Zhou, X., Zhang, Y. and Zhang, L. 2013. Evaluating Surface Water Cycle Simulated by the Australian Community Land Surface Model (CABLE) across Different Spatial and Temporal Domains. Journal of Hydrometeorology, accepted March 2013, in press.
  * Xia, JY, Luo, YQ, Wang, YP and Hararuk, O. 2013. Traceable components of terrestrial carbon storage capacity in biogeochemical models. Global Change Biology. Accepted.
  * De Kauwe, M.G., Medlyn, B.E., Zaehle, S., Dietze, M., Hickler, T., Jain, A., Luo YQ, Parton, W., Prentice, C., Thornton, P., Walker, A., S. Wang, Wang, YP et al. 2013. Water use and water use efficiency at elevated CO2: a model-data intercomparison at two contrasting temperate forest FACE sites. Global Change Biology, accepted.
