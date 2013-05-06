@@ -14,8 +14,7 @@ Lets consider the scenario that I am working with a copy of CABLE that i checked
 
 Subversion has been recording the ancestry of your working copy/branch. It knows when it was copied from the trunk, when it was last synced with the trunk via a merger, and also what has occurred since. Therefore when instructed to merge the trunk, it only tries to merge the changes to the trunk that have occured since your latest "merge".
 
-The detail in this last point is useful in understanding what *svn merge* actually does. Firstly there are various incantations of *svn merge*. The above is the simplest, and in general the most reliable way of merging. A more complicated incantation can be used to compare your file (for example) to the equivalent file in the trunk, spot the differences and try to merge from there. However, the above version of *svn merge* does not do this. More correctly we should write the above version as *svn merge [-r **a**:**b**]* where optionally we can specify the range of revisions (-r) from **a** to **b**.
-
+The detail in this last point is useful in understanding what *svn merge* actually does. Firstly there are various incantations of *svn merge*. The above is the simplest, and in general the most reliable way of merging. A more complicated incantation can be used to compare your file (for example) to the equivalent file in the trunk, spot the differences and try to merge from there. However, the above version of *svn merge* does not do this. More correctly we should write the above version as *svn merge [-r **a**:**b**]* where optionally we can specify the range of revisions (-r) from **a** to **b**. By default *merge* assumes **a** is the revision of your latest "merge" with the trunk, and **b** is the latest revision to the trunk (the HEAD).
 
 
 **Problems**
