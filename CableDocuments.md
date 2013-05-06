@@ -14,9 +14,12 @@ The following scientific literature is of fundamental relevance to CABLE
  * [Wang et al., JGR, 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml), Appendix describes CABLE
  * [Wang et al., BG, 2010](http://www.biogeosciences.net/7/2261/2010/) describes the biogeochemical module, CASA-CNP.
 
-and other documents
+and other documents/resources
 
- * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf)# Attachments
+ * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf)
+ * [CableSvn](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSvn) describes some issues using Subversion and CABLE
+
+                            1. How to keep your working copy/branch up to date using Subversion# Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
 - [Harman_2016_CoE_progress_report_accepted.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/Harman_2016_CoE_progress_report_accepted.pdf)
