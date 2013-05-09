@@ -13,6 +13,8 @@ The current CABLE committee comprises:
 
 The CABLE committee meets approximately monthly. If you would like to submit code changes to the committee for approval, please fill out a ticket 
 (see the 'Guidelines' at [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) for more information). If there are other issues you would like discussed by the committee, please contact 
-Rachel.Law@csiro.au# Attachments
+Rachel.Law@csiro.au
+
+Linkable information in regards the next CableCommitteeMonthlyAgenda# Attachments
 
 - [CABLE_slides_200219.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableCommittee/CABLE_slides_200219.pdf)
