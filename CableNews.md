@@ -2,23 +2,29 @@
 
 This is the most recent monthly message sent to the CABLE email list. To see older messages, [subscribe to the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
 
-## CABLE news: April 2013
+## CABLE news: May 2013
 
-### CABLE video-conference
+### Next CABLE video-conference
 
-In late March we held a video-conference between three locations (Canberra, Melbourne, Sydney). Participants described the work that they are currently doing with CABLE or plan to do in the next 12 months. Summary slides are available at [CablePlans](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePlans) . We are also starting to populate a table of CABLE runs where modelers are willing to share their model output. This can be found at [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) . Please feel free to add to this table. We hope to have another video-conference around July-August, before holding a CABLE workshop around October-November. 
+We plan to hold another CABLE video-conference in the second half of July or first week of August. As well as providing an opportunity to provide science updates, we will also run a demonstration of how to use trac to view the CABLE repository, revision history, changesets etc. More details will be in next month's CABLE news.
 
-### CABLE-2.0: licence and repository
+### CABLE version numbers
 
-Thank-you to those who have completed a new CABLE licence. We now have 35 users from 8 organisations with access set up on the new repository and people are starting to see the benefits of sharing code this way. If you would like to access CABLE-2.0, the registration process is summarized in https://trac.nci.org.au/trac/cable/attachment/wiki/CableDocuments/CABLE_registration_process.pdf . For instructions on using the repository, see the CABLE user guide which can be downloaded from [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) .
+We are starting to implement a CABLE version numbering system of the form CABLE-2.x.y where x will be incremented if there is a science change to the code, while y will be incremented when there is a technical change. In line with this numbering system, you can now find a new tagged version of the code https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.0.1 which includes a multiprocessor (MPI) version for offline use.
 
-### CABLE publications
+### Tag vs trunk: which should I checkout?
 
-A number of people have updated their publications on the CABLE publications page, [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications) . This is a great way to share your publication with the CABLE community. Don't forget to include a link to the paper to make it easy for others to get a copy.
+If you just want to use the CABLE code and not make any changes to it, then you are probably best to check out a tagged version. Then if you are writing up your experiments you can easily refer to a particular version number. If you want to make changes to the code, then you should make a branch from the trunk. This makes it easier to incorporate your changes into the trunk at a later stage if you want to make them available to others to use.
 
-### CABLE trunk updates
+### cable_help
 
-There are no trunk updates to report this month. Work is progressing on spin-up code for the biogeochemistry component as well as ensuring the biogeochemistry performs satisfactorily for ACCESS applications.
+We are pleased that many of you are moving to CABLE-2.0 and using the new repository. However this has generated many queries for the cable_help team to deal with. They are very happy to help you, but please check the CABLE user guide first (available at [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) ) to see if that would answer your question.
+
+
+### CABLE annual report
+
+I am beginning to prepare a report to highlight our progress with CABLE over the last 12 months. This will include a list of CABLE-related publications, so it would help me if you could check the trac page publications list to ensure all your publications are listed and up to date (CablePublications ).
+
 ----
 
 [PreviousMonth](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/PreviousMonth)
