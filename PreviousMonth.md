@@ -1,18 +1,20 @@
-## CABLE news: February 2013
+## CABLE news: April 2013
 
-### CABLE-2.0 and the CABLE licence
-A revised CABLE licence has been finalized. A copy is available at [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) along with a new registration form. (Note that the [CABLE webpage](http://www.cawcr.gov.au/projects/access/cable/index.php) links have not yet been updated.) We would now like to begin the process of moving users across to CABLE-2.0, with access to the code through the CABLE repository. Over the next month we will contact all current registered users with further instructions.
+### CABLE video-conference
+
+In late March we held a video-conference between three locations (Canberra, Melbourne, Sydney). Participants described the work that they are currently doing with CABLE or plan to do in the next 12 months. Summary slides are available at [CablePlans](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePlans) . We are also starting to populate a table of CABLE runs where modelers are willing to share their model output. This can be found at [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) . Please feel free to add to this table. We hope to have another video-conference around July-August, before holding a CABLE workshop around October-November. 
+
+### CABLE-2.0: licence and repository
+
+Thank-you to those who have completed a new CABLE licence. We now have 35 users from 8 organisations with access set up on the new repository and people are starting to see the benefits of sharing code this way. If you would like to access CABLE-2.0, the registration process is summarized in https://trac.nci.org.au/trac/cable/attachment/wiki/CableDocuments/CABLE_registration_process.pdf . For instructions on using the repository, see the CABLE user guide which can be downloaded from [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) .
 
 ### CABLE publications
-Please take some time to check the CABLE publications lists (CablePublications) and update details for any CABLE related papers. Please indicate month of publication as well as year for anything published in the last 12 months.
 
-### CABLE trac
-The CABLE trac pages continue to be fine-tuned.  Dates are now given as DD/MM/YYYY. Milestones and components in the ticketing system have been customized.  The 'milestones' now track the steps required to take a code change through implementation, benchmarking and approval. 'Components' indicate which portion of the code is being worked on.
+A number of people have updated their publications on the CABLE publications page, [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications) . This is a great way to share your publication with the CABLE community. Don't forget to include a link to the paper to make it easy for others to get a copy.
 
-### AMOS National Conference
-It was pleasing to see CABLE related work in a number of presentations at the AMOS National Conference.  A poster from the conference describing CABLE-2.0 is available at [CablePosters](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePosters). If you have a poster with CABLE work, from this meeting or another one, you are welcome to add it to this page.
+### CABLE trunk updates
 
-
+There are no trunk updates to report this month. Work is progressing on spin-up code for the biogeochemistry component as well as ensuring the biogeochemistry performs satisfactorily for ACCESS applications.
 ----
 
 Back to [CableNews](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableNews) 
