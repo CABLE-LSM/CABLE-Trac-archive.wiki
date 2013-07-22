@@ -2,13 +2,8 @@
 
 ## How do I register to use CABLE?
 
-See [CableRegistration](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableRegistration) for instructions and the registration form.
+You need to complete the CABLE registration form and agree to the CABLE licence. Instructions are given in [CABLE_registration_process](https://trac.nci.org.au/trac/cable/attachment/wiki/CableDocuments/CABLE_registration_process.pdf) and the registration form and licence can be downloaded from [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments).
 
-## Where can I find a copy of the CABLE open source licence?
+## Where can I find a copy of the CABLE licence?
 
-In [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) and [CableRegistration](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableRegistration) but use [this link](https://trac.nci.org.au/trac/cable/attachment/wiki/CableDocuments/CSIRO%20BSD%20MIT%20License%20v2.0_CABLE.pdf) to get to it directly. A .txt copy of the license is also included in each directory of the source code e.g.
-[here](https://trac.nci.org.au/trac/cable/browser/trunk/CSIRO_BSD_MIT_License_v2.0_CABLE.txt).
-
-----
-
-Back to [CableHelp](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHelp)
+In [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) but use [this link](https://trac.nci.org.au/trac/cable/attachment/wiki/CableDocuments/CABLE_Licence_v2.0_Terms_2013.pdf) to get to it directly.
