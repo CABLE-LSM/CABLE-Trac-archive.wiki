@@ -8,18 +8,18 @@ This site has lots of information about CABLE, especially in [CableDocuments](ht
 
 The following pages give brief answers to common CABLE questions and links to where more detailed instructions can be found.
 
-### Getting started
- * [How do I register to use CABLE?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableGettingStarted#)
- * [Where can I find a copy of the CABLE open source licence? ](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableGettingStarted#)
+### Getting started: [CableGettingStarted](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableGettingStarted)
+ * How do I register to use CABLE?
+ * Where can I find a copy of the CABLE licence?
 
-### CABLE code
- * [Where is the CABLE code stored?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCode#)
- * [How do I download CABLE code?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCode#)
- * [How do I make changes to CABLE code?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCode#)
+### CABLE code: [CableCode](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCode)
+ * Where is the CABLE code stored?
+ * How do I download CABLE code?
+ * How do I make changes to CABLE code?
 
-### Trunk updates
- * [How do I get my changes into the CABLE trunk?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TrunkUpdates#)
- * [What do CABLE version numbers mean?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TrunkUpdates#)
+### Trunk updates: [TrunkUpdates](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TrunkUpdates)
+ * How do I get my changes into the CABLE trunk?
+ * What do CABLE version numbers mean?
 
 ## Email enquiries
 
