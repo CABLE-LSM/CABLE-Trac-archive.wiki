@@ -1,25 +1,22 @@
-## CABLE news: May 2013
+## CABLE news: June 2013
 
-### Next CABLE video-conference
+### CABLE video-conference
 
-We plan to hold another CABLE video-conference in the second half of July or first week of August. As well as providing an opportunity to provide science updates, we will also run a demonstration of how to use trac to view the CABLE repository, revision history, changesets etc. More details will be in next month's CABLE news.
+A CABLE video-conference will be held on the 7th August, 2.00-4.30pm. The aim is to share recent work with CABLE and to provide a tutorial/demonstration of the code browser on the CABLE trac page and its capabilities. A summary of recent CABLE trunk changes will also be presented.
 
-### CABLE version numbers
+Participating locations will be the
 
-We are starting to implement a CABLE version numbering system of the form CABLE-2.x.y where x will be incremented if there is a science change to the code, while y will be incremented when there is a technical change. In line with this numbering system, you can now find a new tagged version of the code https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.0.1 which includes a multiprocessor (MPI) version for offline use.
+ * Climate Change Research Centre boardroom, level 4, Mathews building (F23, upper campus), University of New South Wales, Kensington, NSW. Contact: Jatin Kala 
+ * Lecture theatre or conference room (depending on numbers), CSIRO Marine and Atmospheric Research, 107-121 Station Street, Aspendale, VIC. Contact: Rachel Law 
+ * Room to be confirmed, Clunies Ross Street, CSIRO Black Mountain, ACT. Contact: Lars Nieradzik
 
-### Tag vs trunk: which should I checkout?
+If it is difficult for you to get to one of these locations and you would like to join via video or audio-only, please let me know.
 
-If you just want to use the CABLE code and not make any changes to it, then you are probably best to check out a tagged version. Then if you are writing up your experiments you can easily refer to a particular version number. If you want to make changes to the code, then you should make a branch from the trunk. This makes it easier to incorporate your changes into the trunk at a later stage if you want to make them available to others to use.
+If you would like to share a research update at the meeting, please let me know. Updates should be limited to 2 slides and show CABLE-related work that has occurred since March. If you were unable to attend the previous planning meeting, you would be welcome to present a 1 slide summary of any research you have planned that uses CABLE. The aim is to share ideas on how to develop CABLE, so feel free to show 'bad' CABLE performance as well as 'good' performance.
 
-### cable_help
-
-We are pleased that many of you are moving to CABLE-2.0 and using the new repository. However this has generated many queries for the cable_help team to deal with. They are very happy to help you, but please check the CABLE user guide first (available at [CableDocuments](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDocuments) ) to see if that would answer your question.
+To ensure that venues are an adequate size, please let me know if you plan to attend, and at which location.
 
 
-### CABLE annual report
-
-I am beginning to prepare a report to highlight our progress with CABLE over the last 12 months. This will include a list of CABLE-related publications, so it would help me if you could check the trac page publications list to ensure all your publications are listed and up to date (CablePublications ).
 ----
 
 Back to [CableNews](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableNews) 
