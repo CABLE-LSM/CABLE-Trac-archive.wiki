@@ -1,21 +1,17 @@
-## CABLE news: August 2013  (Part 1)
+## CABLE news: August 2013 (part 2)
 
 ### CABLE video conference
-A video conference will be held tomorrow (7th August), 2.00-4.30pm. Connection details were distributed last week. Participating locations will include (but are not limited to)
- * Climate Change Research Centre boardroom, level 4, Mathews building (F23, upper campus), University of New South Wales, Kensington, NSW. Contact: Jatin Kala (J.Kala@unsw.edu.au)
- * Conference room, CSIRO Marine and Atmospheric Research, 107-121 Station Street, Aspendale, VIC. Contact: Rachel Law (rachel.law@csiro.au)
- * Pye laboratory seminar room, Clunies Ross Street, CSIRO Black Mountain, ACT. Contact: Lars Nieradzik (lars.nieradzik@csiro.au)
+Slides from the CABLE video conference held on August 7th are now available on the CABLE trac site, [CablePlans](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePlans) . There is also a recording of the video conference available at http://vmc.aarnet.edu.au/viewerportal/defaultdomain/home.vp . Click on the "All Videos" tab, and search for "UNSW-CABLE", select the second one. For Mac users, it will not work on Firefox, but does on Safari. Skip the first 30 minutes while we wait for everyone to connect.
 
-Around 9-10 people will be providing brief updates on their work including preparing CABLE for higher resolution ACCESS work, CABLE code changes for dry conditions and ACCESS carbon, urban scheme, CABLE use in South Africa, fire, PLUMBER model comparison, OzFlux, soil albedo ....
+Following our discussion during the video conference about putting information on the trac site about datasets that people are using with CABLE, Ian Harman sent through a note to highlight the efforts of AusCover/TERN in this area and their interest (via eMAST) in finding out what the CABLE/ACCESS model communities would be looking for in terms of data. Starting points are http://www.auscover.org.au  and http://portal.tern.org.au .
 
-### CABLE trunk changes
-A number of code changes were recently approved by the CABLE committee for inclusion in the CABLE trunk. More details will be provided when the trunk has been updated. A record of tagged versions and the ticketed changes that contributed to those versions can be found at [CableHistory](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHistory)
+### CABLE workshop
+It is time to set a date for our annual face-to-face CABLE workshop. The plan is to hold the workshop in central Melbourne this year (and Canberra next year). One option is to hold the workshop on Nov 15 following the CoECSS annual meeting when some Sydney people may already be in Melbourne. Please use this link  http://doodle.com/hddquqa29ersu8tu (by the end of this week) to indicate your availability on a range of dates in November/December. The workshop will comprise science presentations and working groups discussions.
 
-### ACCESS CABLE paper
-The ACCESS CABLE paper is now online (http://www.bom.gov.au/amoj/papers.php?year=2013) or use the link in [CablePublishedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublishedPapers) . Please remember to add any of your CABLE related publications to the publication lists on the CABLE trac page - providing a link to the paper is easy and will encourage other people to read (and hopefully cite) your work.
-
-### [CableHelp](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHelp)
-A new trac page has been started (CableHelp) including 'Frequently asked questions'. There is only limited information there at the moment but we will add to it over time. Please check this page and the links provided there before sending a query to the cable_help email address.
+### CABLE trunk update and new tagged version
+The CABLE trunk has been updated and CABLE-2.1.2 has been tagged. See [CableHistory](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHistory) for links to the revision. This page also provides links to the tickets that document the changes that have been made to the code and what testing has been done to check these changes. Note that one 'science' change to the code will impact all CABLE applications - it makes CABLE behaviour more realistic under very dry conditions (#24). Other changes are for using CASA-CNP in ACCESS (#28 and #26). 
+If you have any problems with this version of the code, please send an email to cable_help@nf.nci.org.au .
+For those working on code development, please take the time to update your branch with these trunk changes (or start a new branch if that is more convenient). This is important if you want to have your work merged into the trunk in future.
 
 ----
 
