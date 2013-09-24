@@ -7,7 +7,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 ### Journal papers
 2013
  * Hirsch AL, Kala J, Pitman AJ, Carouge C, Evans JP, Haverd V and Mocko D (2013). Impact of land surface initialisation approach on sub-seasonal forecast skill: a regional analysis in the Southern Hemisphere. Journal of Hydrometeorology, in press.
- *  Kala J, Decker M, Exbrayat JF, Pitman A, Carouge C, Evans JP, Abramowitz G, Mocko D (2013). Influence of leaf area index prescriptions on simulations of heat, moisture, and carbon fluxes. Journal of Hydrometeorology, in press.
+ * [Kala J, Decker M, Exbrayat JF, Pitman A, Carouge C, Evans JP, Abramowitz G, Mocko D (2013). Influence of leaf area index prescriptions on simulations of heat, moisture, and carbon fluxes. Journal of Hydrometeorology, in press.](http://journals.ametsoc.org/doi/pdf/10.1175/JHM-D-13-063.1)
  *  Exbrayat, JF, Zhang, Q., Pitman, AJ, Abramowitz, G and Wang YP (2013). Examining the influence of nutrients and soil dynamics on the land carbon balance in a global model in a multi-physics ensemble. Biogeoscience Discuss, 10:10229-10269.
  *  Zhang, Q, Pitman, AJ, Wang, YP, Dai, Y and Lawrence, PJ (2013). The impact of nitrogen and phosphorus limitation on the estimated terrestrial carbon balance and warming of land use change over the last 156 yr. Earth System Dynamics, 4:333-345.
  *  Xia, JY, Luo, YQ, Wang, YP and Hararuk, O. 2013. Traceable components of terrestrial carbon storage capacity in biogeochemical models. Global Change Biology, doi:10.1111/gcb.12172.
