@@ -6,6 +6,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2013
+ * Reich, PB, Roy, R., LU, XJ, Wang, YP and Jacek, O. (2013). Biogeographic variation in evergreen conifer needle longevity and impacts on boreal forest carbon cycle projections. Proceedings of the National Academy of Sciences of the USA, in press.
  * Hirsch AL, Kala J, Pitman AJ, Carouge C, Evans JP, Haverd V and Mocko D (2013). Impact of land surface initialisation approach on sub-seasonal forecast skill: a regional analysis in the Southern Hemisphere. Journal of Hydrometeorology, in press.
  * [Kala J, Decker M, Exbrayat JF, Pitman A, Carouge C, Evans JP, Abramowitz G, Mocko D (2013). Influence of leaf area index prescriptions on simulations of heat, moisture, and carbon fluxes. Journal of Hydrometeorology, in press.](http://journals.ametsoc.org/doi/pdf/10.1175/JHM-D-13-063.1)
  *  Exbrayat, JF, Zhang, Q., Pitman, AJ, Abramowitz, G and Wang YP (2013). Examining the influence of nutrients and soil dynamics on the land carbon balance in a global model in a multi-physics ensemble. Biogeoscience Discuss, 10:10229-10269.
