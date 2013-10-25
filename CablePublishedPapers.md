@@ -6,6 +6,8 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2013
+ * Pipunic, R.C., Ryu, D., and Walker, J.P. (in press). Assessing near-surface soil moisture assimilation impacts on modelled root-zone moisture for an Australian agricultural landscape. Book chapter, AGU books, Chapman monograph on remote sensing, in press.
+ * Pipunic, R.C., Walker, J.P., Western, A.W., and Trudinger, C.M. (2013). Assimilation of multiple data types for improved heat flux prediction: A one-dimensional field study. Remote Sensing of Environment, 136, 315-329.
  * Reich, PB, Roy, R., LU, XJ, Wang, YP and Jacek, O. (2013). Biogeographic variation in evergreen conifer needle longevity and impacts on boreal forest carbon cycle projections. Proceedings of the National Academy of Sciences of the USA, in press.
  * Hirsch AL, Kala J, Pitman AJ, Carouge C, Evans JP, Haverd V and Mocko D (2013). Impact of land surface initialisation approach on sub-seasonal forecast skill: a regional analysis in the Southern Hemisphere. Journal of Hydrometeorology, in press.
  * [Kala J, Decker M, Exbrayat JF, Pitman A, Carouge C, Evans JP, Abramowitz G, Mocko D (2013). Influence of leaf area index prescriptions on simulations of heat, moisture, and carbon fluxes. Journal of Hydrometeorology, in press.](http://journals.ametsoc.org/doi/pdf/10.1175/JHM-D-13-063.1)
