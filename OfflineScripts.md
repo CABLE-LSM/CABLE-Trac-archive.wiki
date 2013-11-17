@@ -3,13 +3,12 @@
 
 
 
-• Global 
+ * Global 
 
 
-• Single Sites 
+ * Single Sites 
 
-
-    * [Protocol for the Analysis of Land Surface models (PALS)](http://www.pals.unsw.edu.au/pals/Welcome.action)
+   * [Protocol for the Analysis of Land Surface models (PALS)](http://www.pals.unsw.edu.au/pals/Welcome.action)
 
 
 
