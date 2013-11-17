@@ -11,10 +11,10 @@ The Author’s scripts must be located in one of two places:
 
  
 
-• In their local user branch: branches/Users/userid; or
+ * In their local user branch: branches/Users/userid; or
 
  
-• In branches/Share/scripts.
+ * In branches/Share/scripts.
 
 The Author must supply the link to the scripts and provide accurate and useful documentation on the relevant page (below).
 
