@@ -6,17 +6,16 @@
 **ACCESS Scripts**
 
 
-• AMIP
+ * AMIP
+
+   * [UMPLOT](https://trac.nci.org.au/trac/cable/browser/branches/Users/lxs599/umplot): A post-processing and plotting tool. Documentation Coming Soon. 
+
+    Author Contact: Lauren Stevens, CSIRO.
+
+ * Coupled (Atmos-Ocean)
 
 
-    * [UMPLOT](https://trac.nci.org.au/trac/cable/browser/branches/Users/lxs599/umplot): A post-processing and plotting tool. Documentation Coming Soon. 
-
-      Author Contact: Lauren Stevens, CSIRO.
-
-• Coupled (Atmos-Ocean)
-
-
-• Carbon
+ * Carbon
 
 
 
