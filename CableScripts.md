@@ -18,7 +18,7 @@ The Author’s scripts must be located in one of two places:
 
 The Author must supply the link to the scripts and provide accurate and useful documentation on the relevant page (below).
 
-The User must utilize the scripts at THEIR OWN RISK and the User is *recommended*, for the purpose of collaboration, to notify the Author of any bugs/errors.
+The User must utilize the scripts at THEIR OWN RISK and the User is *recommended*, for the purpose of collaboration, to notify the Author of any bugs/errors
 
 
 
