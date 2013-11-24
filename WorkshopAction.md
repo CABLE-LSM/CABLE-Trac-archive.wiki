@@ -2,7 +2,7 @@
 
 ## CABLE evaluation
  * Share datasets – ask NCI for directory on raijin for datasets (Jatin) and page on trac describing
- * Wiki page to describe scripts. Scripts on repository, check out from branch (user branch or ‘Share’ branch)
+ * Wiki page to describe scripts, [CableScripts](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableScripts). Scripts on repository, check out from branch (user branch or ‘Share’ branch)
  * Ticket for issues on pfts (Marcus)
 
 ## Land-Use
