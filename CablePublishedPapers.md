@@ -6,6 +6,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2013
+ * Zhang, Q, Wang YP, Matear, RJ, Pitman, AJ and Dai, YJ (2013). Nitrogen and phosphorous limitations significantly reduce future allowable CO2 emissions. Geophysical Research Letters. accepted.
  * Wang, YP, Chen BC, Wieder, WR, LUO YQ, Leite, M, Medlyn, BE, Rasmussen, M, Smith MJ, Agusto FB and Hoffman F. (2013). Oscillatory behavior of two nonlinear microbial models of soil carbon decomposition. Biogeosciences Discuss. 10,19661-19700.
  * Pipunic, R.C., Ryu, D., and Walker, J.P. (in press). Assessing near-surface soil moisture assimilation impacts on modelled root-zone moisture for an Australian agricultural landscape. Book chapter, AGU books, Chapman monograph on remote sensing, in press.
  * Pipunic, R.C., Walker, J.P., Western, A.W., and Trudinger, C.M. (2013). Assimilation of multiple data types for improved heat flux prediction: A one-dimensional field study. Remote Sensing of Environment, 136, 315-329.
