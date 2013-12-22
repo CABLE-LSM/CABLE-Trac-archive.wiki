@@ -2,19 +2,23 @@
 
 This is the most recent monthly message sent to the CABLE email list. To see older messages, [subscribe to the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
 
-## CABLE news: November 2013
-
-### CABLE workshop
-
-A successful meeting was held on November 15th. Participants heard seven science presentations ([CablePresentations2013](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2013#)) and held fruitful discussions in two working group sessions. Action items from each group are listed at [WorkshopAction](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/WorkshopAction) with some action already underway (e.g. a new page to share information about post-processing tools for CABLE, [CableScripts](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableScripts) .
+## CABLE news: December 2013
 
 ### CABLE trunk updates
+Further small updates have been made to the CABLE trunk this month, mostly fixes required for ACCESS1.4 coupled model applications. Please update your branches and report any problems with the changes. Once the ACCCESS1.4 and ACCESS-ESM1 versions of CABLE have been finalized, a new tag will be created.
 
-As noted last month, the CABLE trunk is being updated more frequently to allow rapid uptake of CABLE developments across users. The trunk is now at 708d4dd39e162b83d02fd45326b9d1b00220fa80 to include some further changes required for the 'ACCESS1.4' version of CABLE.  A prebuilt 708d4dd39e162b83d02fd45326b9d1b00220fa80 library for running ACCESS on raijin is provided at https://trac.nci.org.au/svn/cable/branches/Share/libcable/raijin. 
+### CABLE known problems
+A new wiki page has been created to highlight known issues with CABLE, [CableKnownProblems](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableKnownProblems). While not yet implemented, the plan for this page is to provide links to active tickets, where any steps to address the problem can be documented. The issue prompting creation of this page was inconsistent behaviour of CABLE when run under recent versions of Mac OSX.
 
-### CABLE parameter values
-Work on the water balance/water fluxes in ACCESS has suggested that the CABLE parameter 'vbeta' should be set to 1 (rather than 2 or 4 as currently). If other people would like to test the sensitivity of their applications to this parameter, please see #39 for more information.
+### CABLE publications
+ * Zhang, Q, Wang YP, Matear, RJ, Pitman, AJ and Dai, YJ (2013). Nitrogen and phosphorous limitations significantly reduce future allowable CO2 emissions. Geophysical Research Letters. accepted.
+Submitted and available online:
+ * Wang, YP, Chen BC, Wieder, WR, LUO YQ, Leite, M, Medlyn, BE, Rasmussen, M, Smith MJ, Agusto FB and Hoffman F. (2013). Oscillatory behavior of two nonlinear microbial models of soil carbon decomposition. Biogeosciences Discuss. 10,19661-19700.
+ * Lorenz, R., Pitman, A. J., Donat, M. G., Hirsch, A. L., Kala, J., Kowalczyk, E. A., Law, R. M., and Srbinovsky, J.: Representation of climate extreme indices in the coupled atmosphere-land surface model ACCESS1.3b, Geosci. Model Dev. Discuss., 6, 6343-6389, doi:10.5194/gmdd-6-6343-2013, 2013. http://www.geosci-model-dev-discuss.net/6/6343/2013/gmdd-6-6343-2013.html
 
+Please remember to add your CABLE related publications to the relevant wiki pages, [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications), and include links so that other people can easily access your paper.
+
+'''Thank-you for your contribution to the CABLE community this year, and for those taking a summer break, enjoy your time off.
 
 ----
 
