@@ -19,7 +19,8 @@ and other documents/resources
  * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf)
  * [CableSvn](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSvn) describes some issues using Subversion and CABLE
 
-                            1. How to keep your working copy/branch up to date using Subversion# Attachments
+                            1. How to keep your working copy/branch up to date using Subversion
+ * [CABLE Build with FCM Make ](http://climate-cms.unsw.wikispaces.net/CABLE+Build+with+FCM+Make)# Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
 - [Harman_2016_CoE_progress_report_accepted.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/Harman_2016_CoE_progress_report_accepted.pdf)
