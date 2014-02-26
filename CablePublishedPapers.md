@@ -6,14 +6,14 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2014
- * [Hirsch AL, AJ Pitman, SI Seneviratne, JP Evans and V Haverd (2014). Summertime maximum and minimum temperature asymmetry over Australia determined using WRF. Geophysical Research Letters, in press.](http://onlinelibrary.wiley.com/doi/10.1002/2013GL059055/abstract)
- * [Hirsch AL, J Kala, AJ Pitman, C Carouge, JP Evans, V Haverd and D Mocko (2014). Impact of land surface initialisation approach on sub-seasonal forecast skill: a regional analysis in the Southern Hemisphere. Journal of Hydrometeorology, 15, 300-319.](http://journals.ametsoc.org/doi/abs/10.1175/JHM-D-13-05.1)
  * Cheng, L, Zhang, L, Wang, YP, Yu, Q and Eamus, D. (2014) Quantifying the effects of elevated CO2 on water balance by combining FACE data with an ecohydrologic model. Ecohydrology, in press. 
  * Decker, M., AJ Pitman, and JP Evans (2014). Applying scaled vegetation greenness metrics to constrain simulated transpiration anomalies: A study over Australia.  Journal of Hydrometeorology, in press.
- * Sonke, Z., Medlyn, BE, De Kauwe, MG, Walker, AP, Dietze, MC, Hickler, T, Luo YQ, Wang, YP et al. (2014). Evaluation of eleven terrestrial carbon-nitrogen cycle models against observations from two temperate Free-Air CO2 Enrichment Studies. New Phytologist, in press. 
- * Zhang, Q, Wang YP, Matear, RJ, Pitman, AJ and Dai, YJ (2014). Nitrogen and phosphorous limitations significantly reduce future allowable CO2 emissions. Geophysical Research Letters.  In press. 
+ * [Hirsch AL, AJ Pitman, SI Seneviratne, JP Evans and V Haverd (2014). Summertime maximum and minimum temperature asymmetry over Australia determined using WRF. Geophysical Research Letters, in press.](http://onlinelibrary.wiley.com/doi/10.1002/2013GL059055/abstract)
+ * [Hirsch AL, J Kala, AJ Pitman, C Carouge, JP Evans, V Haverd and D Mocko (2014). Impact of land surface initialisation approach on sub-seasonal forecast skill: a regional analysis in the Southern Hemisphere. Journal of Hydrometeorology, 15, 300-319.](http://journals.ametsoc.org/doi/abs/10.1175/JHM-D-13-05.1)
  * Reich, PB, Roy, R., LU, XJ, Wang, YP and Jacek, O. (2014). Biogeographic variation in evergreen conifer needle longevity and impacts on boreal forest carbon cycle projections. Proceedings of the National Academy of Sciences of the USA, in press.
+ * Sonke, Z., Medlyn, BE, De Kauwe, MG, Walker, AP, Dietze, MC, Hickler, T, Luo YQ, Wang, YP et al. (2014). Evaluation of eleven terrestrial carbon-nitrogen cycle models against observations from two temperate Free-Air CO2 Enrichment Studies. New Phytologist, in press. 
  * Wang, YP, Chen BC, Wieder, WR, LUO YQ, Leite, M, Medlyn, BE, Rasmussen, M, Smith MJ, Agusto FB and Hoffman F. (2014). Oscillatory behavior of two nonlinear microbial models of soil carbon decomposition. Biogeosciences , in press
+ * Zhang, Q, Wang YP, Matear, RJ, Pitman, AJ and Dai, YJ (2014). Nitrogen and phosphorous limitations significantly reduce future allowable CO2 emissions. Geophysical Research Letters.  In press. 
 
 2013
  * De Kauwe, M.G., Medlyn, B.E., Zaehle, S., Dietze, M., Hickler, T., Jain, A., Luo YQ, Parton, W., Prentice, C., Thornton, P., Walker, A., S. Wang, Wang, YP et al. 2013. Water use and water use efficiency at elevated CO2: a model-data intercomparison at two contrasting temperate forest FACE sites. Global Change Biology, accepted.
