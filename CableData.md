@@ -29,5 +29,5 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
   * Zhao, M., and P. A. Dirmeyer, 2003: Production and analysis of GSWP-2 near-surface meteorology data sets. COLA Tech. Rep. 159, Center for Land Ocean Atmosphere Studies, Calverton, MD, 38 pp
   * Dirmeyer, P. A., X. Gao, M. Zhao, Z. Guo, T. Oki, and N. Hanasaki (2006), GSWP-2: Multimodel analysis and implications for our perception of the land surface, Bull. Am. Meteorol. Soc., 87, 1381–1397
 
-### 2. TBA
+### 2. More input forcings will be added as they become available
 
