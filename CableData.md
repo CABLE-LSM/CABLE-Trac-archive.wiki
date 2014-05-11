@@ -1,2 +1,9 @@
 # Input forcing data-sets for CABLE offline simulations
-This page describes how to access offline forcing data for running CABLE on the NCI (i.e., for those using the raijin cluster). This data collection forms part of an RDSI application (https://www.rdsi.edu.au/) made by the CABLE community for the purpose of sharing useful data-sets related to CABLE. These data be accessed (read and execute (rx) only) by members of the cable group (you become a member of the cable group when you register to have access to the source code). Only administrators have write access (rwx) to this directory. If you have forcing/input data you would like to share, please contact either Bernard Pak * [(Bernard.Pak@csiro.au)] if you are based at either CSIRO/BoM/CAWCR. Contact Paola Petrelli (Paola.Petrelli@utas.edu.au) if you are based within the Center of Excellence for Climate Systems Science or partner institution. If neither applies, get in touch with Rachel Law (Rachel.Law@csiro.au) and/or Andy Pitman (a.pitman@unsw.edu.au). 
+This page describes how to access offline forcing data for running CABLE on the NCI (i.e., for those using the raijin cluster). This data collection forms part of an RDSI application (https://www.rdsi.edu.au/) made by the CABLE community for the purpose of sharing useful data-sets related to CABLE. 
+
+These data be accessed (read and execute (rx) only) by members of the cable group (you become a member of the cable group when you register to have access to the source code). Only administrators have write access (rwx) to this directory.
+
+If you have forcing/input data you would like to share, please contact either Bernard Pak (Bernard.Pak@csiro.au) if you are based at either CSIRO/BoM/CAWCR. Contact Paola Petrelli (Paola.Petrelli@utas.edu.au) if you are based within the Center of Excellence for Climate Systems Science or partner institution. If neither applies, get in touch with Rachel Law (Rachel.Law@csiro.au) and/or Andy Pitman (a.pitman@unsw.edu.au). 
+
+## Global meteorological forcings
+### 1.	Global Soil Wetness Project 2 (GSWP2)
