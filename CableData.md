@@ -13,7 +13,7 @@ If you have forcing/input data you would like to share, please contact either Be
 
 ## Global meteorological forcings
 ### 1.	Global Soil Wetness Project 2 (GSWP2)
- * Description: GSWP2 is global forcing data-set used to run land-surface models offline, and is widely used within the land surface modeling community (*http://www.iges.org/gswp/)
+ * Description: GSWP2 is global forcing data-set used to run land-surface models offline, and is widely used within the land surface modeling community (http://www.iges.org/gswp/)
  * Location: “/g/data1/wd9/MetForcing/Global/GSWP2/”
  * Spatial resolution: 1 by 1 degree
  * Temporal resolution: 3-hourly from 1986 to 1995
