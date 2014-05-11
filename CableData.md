@@ -3,6 +3,12 @@ This page describes how to access offline forcing data for running CABLE on the 
 
 These data be accessed (read and execute (rx) only) by members of the cable group (you become a member of the cable group when you register to have access to the source code). Only administrators have write access (rwx) to this directory.
 
+All the data is hosted at:
+
+```
+/g/data1/wd9/MetForcing/
+```
+
 If you have forcing/input data you would like to share, please contact either Bernard Pak (Bernard.Pak@csiro.au) if you are based at either CSIRO/BoM/CAWCR. Contact Paola Petrelli (Paola.Petrelli@utas.edu.au) if you are based within the Center of Excellence for Climate Systems Science or partner institution. If neither applies, get in touch with Rachel Law (Rachel.Law@csiro.au) and/or Andy Pitman (a.pitman@unsw.edu.au). 
 
 ## Global meteorological forcings
