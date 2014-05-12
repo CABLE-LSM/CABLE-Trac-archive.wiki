@@ -24,6 +24,11 @@ mkdir gswp
 cd gswp
 ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
 ```
+   * Sample job script and namelists are available at:
+```
+/short/public/bep599/mpi_gswp_vayu.bash
+/short/public/bep599/namelistDir
+```
  * How to cite: There is no “official” paper to cite for using GSWP2, however, previous papers using GSWP2 have cited the following:
   * International GEWEX Project Office, 2002: GSWP-2: The second global soil wetness project science and implementation plan. IGPO Publication Series, No. 37, 65 pp
   * Zhao, M., and P. A. Dirmeyer, 2003: Production and analysis of GSWP-2 near-surface meteorology data sets. COLA Tech. Rep. 159, Center for Land Ocean Atmosphere Studies, Calverton, MD, 38 pp
