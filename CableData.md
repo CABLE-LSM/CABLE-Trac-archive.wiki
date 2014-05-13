@@ -3,6 +3,12 @@ This page describes how to access offline forcing data for running CABLE on the 
 
 These data be accessed (read and execute (rx) only) by members of the cable group (you become a member of the cable group when you register to have access to the source code). Only administrators have write access (rwx) to this directory.
 
+To find out which groups you belong to at NCI, you can use the groups command, e.g:
+
+```
+groups $USER
+```
+
 All the data is hosted at:
 
 ```
