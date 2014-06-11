@@ -31,7 +31,10 @@ Users who wish to make data available are kindly asked to:
 
  * Description:
  * Format: netCDF
- * Location:
+ * Location: 
+```
+/g/data1/wd9/BenchMarking/GLEAM-ET/
+```
  * Spatial resolution:
  * Temporal resolution:
  * How to cite:
