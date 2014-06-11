@@ -20,9 +20,9 @@ The hosting and sharing of benchmarking data-sets is more involved as compared t
 If you have benchmarking data-sets you would like to make available, you must contact Paola Petrelli (Paola.Petrelli@utas.edu.au), who is the CoE data-manager and maintains the DMP (data management plan) in close collaboration with NCI.
 
 Users who wish to make data available are kindly asked to:
- * Check any licensee conditions 
+ * Check any license conditions 
  * Obtain direct email confirmation from the data-provider that they  are OK with their data being hosted.
- * The data should conform to the latest netcdf CF compliance version. The user (assistance from the data manager (Paola Petrelli) may be available), is responsible to make the data CF compliant if it's not, and run a standard check (http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl).
+ * The data should conform to the latest netcdf CF compliance version. The user (assistance from the data manager (Paola Petrelli) may be available), is responsible to make the data CF compliant if it's not. Before hosting the data, a standard CF check should be carried out (http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl).
  * The user must update the CABLE-data wiki page with appropriate information about the new data-set being hosted, following the template used for existing data-sets.
 
 
