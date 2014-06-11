@@ -40,6 +40,10 @@ Users who wish to make data available are kindly asked to:
  * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked)
  * Temporal resolution: v2A (1980-2011), v2B (2000-2011), daily data
  * How to cite:
+   * Miralles, D.G., J.H. Gash, T.R.H. Holmes, R.A.M. De Jeu & A.J. Dolman (2010). Global canopy interception from satellite observations. J. Geophys. Res. D: Atmos., 115, D16122.
+   * Miralles, D. G., R. A. M. De Jeu, J. H. Gash, T. R. H. Holmes & A. J. Dolman (2011), Magnitude and variability of land evaporation and its components at the global scale, Hydrol. Earth Syst. Sci., 15(3), 967-981.
+   * Miralles, D. G., T. R. H. Holmes, R. A. M. De Jeu, J. H. Gash, A. G. C. A. Meesters, and A. J. Dolman (2011), Global land-surface evaporation estimated from satellite-based observations, Hydrol. Earth Syst. Sci., 15(2), 453-469.
+   * Miralles, D. G., et al. (2014), El Niño–La Niña cycle and recent trends in continental evaporation, Nature Clim. Change, 4, 122-126.
  * Scripts:  
 
 ## Leaf Area Index (LAI) datasets
