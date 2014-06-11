@@ -26,7 +26,7 @@ Users who wish to make data available are kindly asked to:
  * The user must update the CABLE-data wiki page with appropriate information about the new data-set being hosted, following the template used for existing data-sets.
 
 
-## Evaporation/Vegetation Transpiration/Evapotranspiration data-sets
+## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) data-sets
 ### 1.	GLEAM
 
  * Description:
@@ -35,8 +35,8 @@ Users who wish to make data available are kindly asked to:
 ```
 /g/data1/wd9/BenchMarking/GLEAM-ET/
 ```
- * Spatial resolution:
- * Temporal resolution:
+ * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked) 
+ * Temporal resolution: v2A (1980-2011), v2B (2000-2011), daily data
  * How to cite:
  * Scripts:  
 
