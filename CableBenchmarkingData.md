@@ -1,5 +1,5 @@
-# Input forcing data-sets for CABLE offline simulations
-This page describes how to access offline forcing data for running CABLE on the NCI (i.e., for those using the raijin cluster). This data collection forms part of an RDSI application (https://www.rdsi.edu.au/) made by the CABLE community for the purpose of sharing useful data-sets related to CABLE. 
+# Benchmarking data-sets relevant to CABLE
+This page describes how to access benchmarking datasets (relevant to CABLE) on the NCI (i.e., for those using the raijin cluster). This data collection forms part of an RDSI application (https://www.rdsi.edu.au/) made by the CABLE community for the purpose of sharing useful data-sets related to CABLE. 
 
 These data be accessed (read and execute (rx) only) by members of the cable group (you become a member of the cable group when you register to have access to the source code). Only administrators have write access (rwx) to this directory.
 
@@ -12,13 +12,15 @@ groups $USER
 All the data is hosted at:
 
 ```
-/g/data1/wd9/MetForcing/
+/g/data1/wd9/BenchMarking/
 ```
+
+The hosting and sharing of benchmarking data-sets is more invovled as compared to 
 
 If you have forcing/input data you would like to share, please contact either Bernard Pak (Bernard.Pak@csiro.au) if you are based at either CSIRO/BoM/CAWCR. Contact Paola Petrelli (Paola.Petrelli@utas.edu.au) if you are based within the Center of Excellence for Climate Systems Science or partner institution. If neither applies, get in touch with Rachel Law (Rachel.Law@csiro.au) and/or Andy Pitman (a.pitman@unsw.edu.au). 
 
-## Global meteorological forcings
-### 1.	Global Soil Wetness Project 2 (GSWP2)
+== Evaporation/Vegetation Transpiration/Evapotranspiration data-sets==
+### 1.	GLEAM
  * Description: GSWP2 is global forcing data-set used to run land-surface models offline, and is widely used within the land surface modeling community (http://www.iges.org/gswp/)
  * Location: “/g/data1/wd9/MetForcing/Global/GSWP2/”
  * Spatial resolution: 1 by 1 degree
@@ -40,10 +42,7 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
   * Zhao, M., and P. A. Dirmeyer, 2003: Production and analysis of GSWP-2 near-surface meteorology data sets. COLA Tech. Rep. 159, Center for Land Ocean Atmosphere Studies, Calverton, MD, 38 pp
   * Dirmeyer, P. A., X. Gao, M. Zhao, Z. Guo, T. Oki, and N. Hanasaki (2006), GSWP-2: Multimodel analysis and implications for our perception of the land surface, Bull. Am. Meteorol. Soc., 87, 1381–1397
 
-### 2. More input forcings will be added as they become available
-
-# Evaluation/Benchmarking data-sets for CABLE
-## Details TBA# Attachments
+# Attachments
 
 - [Beck_submitted_CABLE-2.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableBenchmarkingData/Beck_submitted_CABLE-2.pdf)
 - [documentation.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableBenchmarkingData/documentation.pdf)
