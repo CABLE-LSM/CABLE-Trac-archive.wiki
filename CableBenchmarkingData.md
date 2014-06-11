@@ -17,7 +17,8 @@ All the data is hosted at:
 
 The hosting and sharing of benchmarking data-sets is more involved as compared to the offline forcing data, as the latter is relevant to CABLE users only, whereas the former (Benchmarking data-sets) have a higher risk of being duplicated by other RDSI data projects, and hence, greater care is required to make these data searchable outside of the CABLE community. 
 
-If you have forcing/input data you would like to share, please contact either Bernard Pak (Bernard.Pak@csiro.au) if you are based at either CSIRO/BoM/CAWCR. Contact Paola Petrelli (Paola.Petrelli@utas.edu.au) if you are based within the Center of Excellence for Climate Systems Science or partner institution. If neither applies, get in touch with Rachel Law (Rachel.Law@csiro.au) and/or Andy Pitman (a.pitman@unsw.edu.au). 
+If you have benchmarking data-sets you would like to make available, you must contact Paola Petrelli (Paola.Petrelli@utas.edu.au), who is the CoE data-manager and maintains the DMP (data management plan) in close collaboration with NCI.
+
 
 == Evaporation/Vegetation Transpiration/Evapotranspiration data-sets==
 ### 1.	GLEAM
