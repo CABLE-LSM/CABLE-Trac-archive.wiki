@@ -29,12 +29,14 @@ Users who wish to make data available are kindly asked to:
 ## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) data-sets
 ### 1.	GLEAM
 
- * Description:
- * Format: netCDF
  * Location: 
 ```
-/g/data1/wd9/BenchMarking/GLEAM-ET/
+/g/data1/wd9/BenchMarking/GLEAM-ET/v2A_CF_Compliant/
+/g/data1/wd9/BenchMarking/GLEAM-ET/v2B_CF_Compliant/
 ```
+
+ * Description:
+ * Format: netCDF
  * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked) 
  * Temporal resolution: v2A (1980-2011), v2B (2000-2011), daily data
  * How to cite:
