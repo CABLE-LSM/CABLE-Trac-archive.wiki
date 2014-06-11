@@ -29,6 +29,14 @@ Users who wish to make data available are kindly asked to:
 ## Evaporation/Vegetation Transpiration/Evapotranspiration data-sets
 ### 1.	GLEAM
 
+ * Description:
+ * Format: netCDF
+ * Location:
+ * Spatial resolution:
+ * Temporal resolution:
+ * How to cite:
+ * Scripts:  
+
 ## Leaf Area Index (LAI) datasets
 
 ## Albedo datasets
