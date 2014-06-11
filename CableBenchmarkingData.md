@@ -27,7 +27,7 @@ Users who wish to make data available are kindly asked to:
 
 
 ## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) data-sets
-### 1.	GLEAM
+### 1.	GLEAM-ET
 
  * Location: 
 ```
