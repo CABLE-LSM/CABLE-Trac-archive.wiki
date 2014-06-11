@@ -36,8 +36,8 @@ Users who wish to make data available are kindly asked to:
 ```
 
  * Description:
- * Format: netCDF
- * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked) 
+ * Format: netCDF-4 (you can run ncdump -k on the files if you wish to double-check)
+ * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked)
  * Temporal resolution: v2A (1980-2011), v2B (2000-2011), daily data
  * How to cite:
  * Scripts:  
