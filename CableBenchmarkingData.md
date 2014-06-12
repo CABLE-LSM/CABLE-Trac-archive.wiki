@@ -34,7 +34,7 @@ Whenever possible, both the raw and post-processed (CF compliant) formats should
 
 Any scripts related to the data should be added to the "scripts" branch under "share":
 ```
-https://trac.nci.org.au/svn/cable/branches/Share/scripts/{Collection-Name}/
+https://trac.nci.org.au/svn/cable/branches/Share/scripts/BenchMarking/{Collection-Name}/
 ``` 
 
 Any user can easily check-out this branch, and add/modify scripts:
