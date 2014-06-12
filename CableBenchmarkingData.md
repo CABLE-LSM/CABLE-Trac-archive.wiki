@@ -37,13 +37,12 @@ Any scripts related to the data should be added to the "scripts" branch under "s
 https://trac.nci.org.au/svn/cable/branches/Share/scripts/{Collection-Name}/
 ``` 
 
-Any user can easily check-out this branch, and add/modify scrips:
+Any user can easily check-out this branch, and add/modify scripts:
 ```
 svn checkout https://trac.nci.org.au/svn/cable/branches/Share/scripts
 ```
 
-
-
+Please refer to any basic SVN tutorial on how to use svn.
 
 ## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) data-sets
 ### 1.	GLEAM-ET
