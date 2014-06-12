@@ -42,8 +42,7 @@ Whenever possible, both the raw and post-processed (CF compliant) formats should
 
  * Location: 
 ```
-/g/data1/wd9/BenchMarking/GLEAM-ET/v2A_CF_Compliant/
-/g/data1/wd9/BenchMarking/GLEAM-ET/v2B_CF_Compliant/
+/g/data1/wd9/BenchMarking/GLEAM-ET/
 ```
 
  * Description: The v2A product based on gauge precipitation and reanalysis radiation among the other (satellite) inputs. The v2B product is an priori better-but-shorter 12-year (2000-2011) product based on satellite inputs from the new generation satellites only. **Users of this data-set MUST notify Diego Miralles (Diego.Miralles@bristol.ac.uk) if they intend to use this data-set for scientific publications.**  
