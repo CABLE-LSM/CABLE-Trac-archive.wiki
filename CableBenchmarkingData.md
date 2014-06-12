@@ -25,6 +25,17 @@ Users who wish to make data available are kindly asked to:
  * The data should conform to the latest netcdf CF compliance version. The user (assistance from the data manager (Paola Petrelli) may be available), is responsible to make the data CF compliant if it's not. Before hosting the data, a standard CF check should be carried out (http://puma.nerc.ac.uk/cgi-bin/cf-checker.pl).
  * The user must update the CABLE-data wiki page with appropriate information about the new data-set being hosted, following the template used for existing data-sets.
 
+Whenever possible, both the raw and post-processed (CF compliant) formats should be made available, as well as any scripts used to convert from raw to netCDF CF compliant. All collections should follow this directory tree convection:
+
+```{
+/g/data1/wd9/BenchMarking/{Collection-Name}/RAW/
+/g/data1/wd9/BenchMarking/{Collection-Name}/CF/
+```
+
+
+
+
+
 
 ## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) data-sets
 ### 1.	GLEAM-ET
