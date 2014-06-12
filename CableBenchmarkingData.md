@@ -32,7 +32,10 @@ Whenever possible, both the raw and post-processed (CF compliant) formats should
 /g/data1/wd9/BenchMarking/{Collection-Name}/CF/
 ```
 
-
+Any scripts related to the data should be added to the "scripts" branch under "share":
+```
+https://trac.nci.org.au/svn/cable/branches/Share/scripts/{Collection-Name}/
+``` 
 
 
 
