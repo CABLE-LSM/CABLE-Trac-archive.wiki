@@ -62,7 +62,7 @@ Please refer to any basic SVN tutorial on how to use svn.
    * Miralles, D. G., T. R. H. Holmes, R. A. M. De Jeu, J. H. Gash, A. G. C. A. Meesters, and A. J. Dolman (2011), Global land-surface evaporation estimated from satellite-based observations, Hydrol. Earth Syst. Sci., 15(2), 453-469.
    * Miralles, D. G., et al. (2014), El Niño–La Niña cycle and recent trends in continental evaporation, Nature Clim. Change, 4, 122-126.
  * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
- * Scripts: The script used to convert from raw format to CF complaint netCDF is located here (note this was run on UNSW CCRC servers and not raijin)
+ * Scripts: The script used to convert from raw format to CF complaint netCDF is located [here](https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/BenchMarking/GLEAM-ET/add_metadata_to_GLEAM_ET.py). Note this was run on UNSW CCRC servers and not raijin.
 
 ## Leaf Area Index (LAI) datasets
 
