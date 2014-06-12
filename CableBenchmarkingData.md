@@ -27,7 +27,7 @@ Users who wish to make data available are kindly asked to:
 
 Whenever possible, both the raw and post-processed (CF compliant) formats should be made available, as well as any scripts used to convert from raw to netCDF CF compliant. All collections should follow this directory tree convection:
 
-```{
+```
 /g/data1/wd9/BenchMarking/{Collection-Name}/RAW/
 /g/data1/wd9/BenchMarking/{Collection-Name}/CF/
 ```
