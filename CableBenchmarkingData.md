@@ -37,6 +37,11 @@ Any scripts related to the data should be added to the "scripts" branch under "s
 https://trac.nci.org.au/svn/cable/branches/Share/scripts/{Collection-Name}/
 ``` 
 
+Any user can easily check-out this branch, and add/modify scrips:
+```
+svn checkout https://trac.nci.org.au/svn/cable/branches/Share/scripts
+```
+
 
 
 
