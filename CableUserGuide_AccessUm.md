@@ -2,7 +2,7 @@
 # 4 CABLE: ACCESS/UM
 
 In this section we discuss building CABLE as a library (Section [CableUserGuide/AccessUm 4.1]), linking it into the UM for ACCESS (Section
-[CableUserGuide/AccessUm 4.2])and then running CABLE *online*(Section [CableUserGuide/AccessUm 4.3]) in this host. Alternatively, we provide
+[CableUserGuide/AccessUm 4.2]) and then running CABLE *online* (Section [CableUserGuide/AccessUm 4.3]) in this host. Alternatively, we provide
 pre-built libraries for CABLE in *CABLE-AUX/UM*. Should you choose to use such a library then you can start at Section [CableUserGuide/AccessUm 4.2].
 By default the library linked to your UM build will be that corresponding to the latest, stable version of
 CABLE. If you are building the CABLE library, we assume that you will be doing so for ACCESS, and on
