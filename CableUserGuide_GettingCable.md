@@ -12,14 +12,6 @@ below:
 
  1. If you do not have a NCI login, apply for a NCI identity using the form available at
     http://nf.nci.org.au/accounts/forms/user_registration.php
-    Note that after you submit the form here, you will be supplied with a 6-digit reference number. 
-    Write down the reference number and click the link near top-right that reads
-    'connection to existing project form'.
-    There you can put 'CABLE' as the project, put in the 6-digit reference number and your surname
-    before submitting. Later, you will receive your NCI identity in form of XXX### (i.e. 3 characters
-    plus 3 digits) and your password separately.
-    ** Note that this NCI identity does not give you compute resource on any NCI machines;
-    you cannot login unless you have another NCI project that allows you to do so.
  
  2. Register as a CABLE user by completing the registration form, available at
     http://www.cawcr.gov.au/projects/access/cable/index.php
@@ -47,8 +39,6 @@ the repository.
 
 # 2.1 Using svn to download CABLE from the repository
 
-** N.B. The following procedures can be performed on your own machines/servers especially when you do not have compute resource on the NCI system.
-
 The CABLE repository uses *Subversion (svn)* version control software. For excellent and reliable
 information see the developer’s documentation at http://svnbook.red-bean.com/. Be sure to get the
 right documentation to match your client version. For your reference the repository (host) is currently
@@ -68,8 +58,8 @@ releases are available in the *tags* branch, while user development occurs in th
 *branches/Share* is for developments that are being undertaken by a group of people.
 
 Standard practice is to copy the branch from the repository into which you envisage your
-developments returning, which is generally the trunk. Initially however, users should start with
-the latest tagged release of CABLE as this is consistent with the corresponding files you will need from CABLE-AUX (discussed below). The following examples assume using v2.0. The first step is to copy the tag
+developments returning, which is generally the trunk. Initially however, users might want to start with
+the v2.0 tagged release of CABLE. The following examples assume this. The first step is to copy the tag
 to your own branch (otherwise you will be unable to commit any changes you make back into the
 repository). Using user **NCI_login** as an example
 
@@ -91,7 +81,7 @@ names you give it. Keep in mind though that all copies refer back to the same br
 usefulness of this property.
 
 
-![cable_svn_layout.jpg, width=360](/CableUserGuide/GettingCable/cable_svn_layout.jpg, width=360)
+[[Image:(cable_svn_layout.jpg])]
 
 Figure 2: CABLE Subversion repository tree structure
 
@@ -108,9 +98,7 @@ nomenclature as in Section [CableUserGuide/GettingCable 2.1]:
 
 Note: Users will not have write permission to this branch, however it is recommended that you do
 “*check out*” this branch so that it is clear what version of *CABLE-AUX* you have, and it is a simple matter
-to *update* your copy of *CABLE-AUX* later on. It should be further stressed that some of the auxiliary files 
-kept in *CABLE-AUX* (some of which are absolutely necessary to use CABLE) may be appropriate for specific 
-versions of the trunk. This will be noted in revision logs.  
+to *update* your copy of *CABLE-AUX* later on.
 
 It is useful at this stage for us to introduce the contents of *CABLE-AUX*. The directory structure of
 *CABLE-AUX* is shown below.
@@ -171,6 +159,7 @@ on any number of processors. Alternatively you may have made a change to the cod
 should not affect CABLE in other modes. You can use the zero_diff tool to verify this.
 
 Further documentation of this tool is available within the zero_diff directory. 
+
 # Attachments
 
 - [cable_svn_layout.jpg](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableUserGuide/GettingCable/cable_svn_layout.jpg)
