@@ -1,43 +1,34 @@
+
 # 3 CABLE: offline
 
 In this section we discuss building and running CABLE offline for single-site and regional/global
 applications.
 
-In principle, the only requirements for building and running CABLE are a
-Fortran compiler and a netcdf distribution. However, in reality it is rarely so simple as this makes it sound. 
-Whilst we have endeavoured to make CABLE as portable as possible, and indeed we have used CABLE on a 
-variety of platforms, our discussion here is limited to using CABLE on UNIX/Linux platforms only. Specifically, 
-we have tested CABLE on Gadi@NCI.
+We recommend the use of CABLE on UNIX/Linux platforms only. Building CABLE basically requires a
+Fortran compiler and a netcdf distribution. We recommend that you use Intel Fortran (at least version
+10.1.20). On *vayu* we use version 11.1.074. The earliest version of netcdf we have used successfully is
+version 3.6.3. In addition, use of the provided build script will require that a ksh interpreter is
+installed. This will exist by default on all POSIX machines, unless you have a highly irregular setup.
 
-We mostly use Intel Fortran. We have used gfortran on occasion as well. In principle, it shouldn't matter which 
-compiler you use, however we can't guarantee that building with other Fortran compilers will be error free. 
+In principle, CABLE is not restricted to UNIX/Linux platforms. However, whilst we have built and run
+CABLE on other platforms, it is generally not a straightforward endeavour. We should note however
+that we have only used open source, free compilers on other platforms. If you have a Fortran compiler,
+and Fortran netcdf libraries, then CABLE should work, provided you can interpret the Makefiles and
+shell scripts. If you use CABLE with a different compiler, libraries or platform, then expect to check the
+impact that different compiler options might have on the model.
 
-CABLE (CABLE-3.0) has the directory structure:
-```
-science/
-util/
-params/
-offline/
-coupled/
-```
-
-All applications use `science/ util/ params/`. Offline applications also use `offline/`. 
-
-For single-site investigations, assuming you have a suitable restart file, CABLE usually executes a year of forcing data done in a matter of seconds/minutes (on a single processor). Even in the absence of a restart file, thus requiring spinup of the model, this usually doesn't take more than a few minutes. In this case a serial version of CABLE will suffice. 
-
-For global (or regional) offline
+For single-site investigations, CABLE can be done within seconds using one single processor; the
+whole process including spinup would be finished within a minute usually (depending on the
+convergence threshold). Thus, a serial version of CABLE will suffice. For global (or regional) offline
 runs, CABLE can still be run in serial mode (about 15 minutes/year for GSWP global run at 1x1 degree
-resolution). 
-However, running on multiple processors speeds up the simulation considerably (about
+resolution), but would benefit from running on multiple processors to speed up the simulations (about
 1 minute/year for GSWP global run).
-
-NB: These performance times are rather dated and require updating.
 
 Using the Open Message Passing Interface library (mpi), a wrapper has been developed so that it
 integrates with existing CABLE code. This mpi wrapper uses all the core code and serial offline code
 without modification, with the exception of the file *cable_driver.F90* which is replaced by
 *cable_mpimaster.F90* and *cable_mpiworker.F90*. The control file *cable_mpidrv.F90* calls the appropriate
-driver files on various CPUs and another file *cable_mpicommon.F90* contains supporting routines for
+driver files in various CPUs and another file *cable_mpicommon.F90* contains supporting routines for
 this mpi wrapper. Such a wrapper enables easy upgrading of the parallel CABLE code with future
 versions of CABLE. In case of model development requiring changes in *cable_driver.F90* and
 *cable_define_types.F90*, changes may be required for the mpi codes as well; otherwise, there is no need
@@ -45,50 +36,50 @@ to modify the wrapper.
 
 ## 3.1 Building CABLE
 
-In the `offline/` 
-directory a bash script `build3.sh` can be used as a template to build CABLE. In  `build3.sh` there is a 
-function `host_gadi` which is the appropriate configuration to build on gadi. The main section of this script
-(at the bottom) then directs the build through the function `host_gadi`. You should be able to follow this to 
-implement building CABLE on another Linux/HPC system.
+### 3.1.1 *build.ksh* and *Makefile_offline* for serial version of CABLE
 
-### 3.1.1 Building serial CABLE
+Having downloaded CABLE, go into the offline directory (*cd offline*/). Other than source code, this
+directory contains a Makefile (*Makefile_offline*), and an executable build script (*build.ksh*).
+The first step in the CABLE build process is to determine what Fortran compiler you use and what
+compile flags to prepend to the build, and the location of netcdf files to be linked (ensure the netcdf
+module is loaded on machines that support this). The appropriate build settings are already included
+for machines that we know about (vayu.nci.org.au, cherax.hpc.csiro.au, burnet.hpc.csiro.au, shine-
+cl.nexus.csiro.au). Otherwise *build.ksh* will prompt you for these details, and by default, will save these
+details to the script. If this is a machine that you believe CABLE should support for all users then please
+email us at *[mailto:cable_help@nf.nci.org.au cable_help@nf.nci.org.au]* and we will make the changes permanent.
 
-Both the serial and parallel executable for CABLE offline are built in the `offline/` directory by executing 
-`build3.sh`. To build serial model execute: 
-
-```
-.//build3.sh
-```
-
-`build3.sh` loads modules for Fortran compilers and NETCDF packages, sets compiler flags, then compiles 
-using both `Makefile` and `serial_cable`. `Makefile` compiles CABLE code that is common to serial 
-and parallel CABLE. This includes all of the `science/`, `util/`, and `params/` code. A script, 
-`serial_cable` is then called which compiles the serial driver and links everything together to produce an 
-executable `cable`.
-
-### 3.1.2 Building parallel CABLE
-
-Both the serial and parallel executable for CABLE offline are built in the `offline/` directory by executing 
-`build3.sh`. To build parrallel model execute: 
-
-```
-.//build3.sh mpi
-```
-
-`build3.sh` loads modules for Fortran compilers and NETCDF packages, sets compiler flags, then compiles 
-using both `Makefile` and `Makefile_mpi`. `Makefile` compiles CABLE code that is common to serial 
-and parallel CABLE. This includes all of the `science/`, `util/`, and `params/` code.  
-`Makefile_mpi` is then called which compiles the parallel drivers and links everything together to produce an 
-executable `cable-mpi`.
-
-Common across both serial and parallel applications, `build3.sh` gathers the files necessary and creates a hidden
-directory called .*tmp* (if there isn’t one already). This is for technical reasons only and you should never need to go 
+The second step for *build.ksh* is to gather the files appropriate for building. It creates a hidden
+directory called .*tmp* if there isn’t one already, and copies everything into .*tmp*. You should never go
 into the .*tmp* directory. One of the features of the build process is that only source files which are
 modified are re-built, followed by their dependents. This is possible because the .*tmp* directory is
-overwritten by *build3.sh*, preserving timestamps of the source files from their original location.
+overwritten by *build.ksh*, preserving timestamps of the source files from their original location.
 Moreover, if you change the files in .*tmp* directly, those changes will not be picked up by the next build
-and perhaps worse still, they will be overwritten and lost.
+and worse still, they will be overwritten and lost.
 
+For working copies of CABLE that are under version control, the build script passively queries what
+revision number you have and writes this to a hidden file in your home directory. This revision
+number is then included into the output log. This is far from foolproof, and should only be used as a
+guide. Some obvious flaws in this methodology are that the timing of multiple builds and subsequent
+runs may render the revision data sent to the output file incorrect. The revision number written to the
+output file reflects the last time you *svn updated* your working copy, which could be misleading. The
+build script also queries the *status* of your working copy. The output log then contains the result of this
+query. If there are any local modifications, then the first ten modified files are displayed. At least then
+you will know that the code being built is not *only* the revision reported. We have decided this method
+to be preferable to the built in *svn substitution* method.
+
+The final step in *build.ksh* is to submit *Makefile_offline*, which basically submits the compile
+instructions. You will probably never have to go into *Makefile_offline*, unless you add a file to CABLE.
+The executable, *cable*,* is moved to the offline directory.
+
+### 3.1.2 *build_mpi.ksh* and *Makefile_mpi* for parallel version of CABLE
+
+Within the offline directory, there is *Makefile_mpi* and its corresponding script *build_mpi.ksh*, both
+modified from their serial counterparts.
+
+The build process here is similar to that for a serial run. Again, it is assumed that the *netcdf* module is
+pre-loaded. For parallel programming, the *openmpi* module also needs to be loaded. Here, the hidden
+directory used is called *.mpitmp* to distinguish from the serial run as the compiler used is now *mpif90*
+instead of *ifort*. After compilation, the executable named *cable-mpi** is moved to the offline directory.
 
 ## 3.2 Running CABLE
 
@@ -157,7 +148,7 @@ Executing *run.ksh* creates an output directory *out/* and runs CABLE for each o
 putting the output into a sub-directory *out/**sitename***. The met forcing file and CASA-CNP input file (if
 required) are input to CABLE as command line arguments. If you have data from previous CABLE runs,
 *run.ksh* will move them to *out.1*, and keep pushing these directories up until *out.9*. This is intended as a
-failsafe to accidently over-writing output data from a previous run. An example *sites.txt* can be found in *CABLE-AUX/offline*.
+failsafe to accidently over-writing output data from a previous run.
 
 ### 3.2.3 Single-site vs global grid
 
@@ -221,3 +212,4 @@ according to your own directory set up and naming.
 The time to simulate one model year on *Vayu* is about 2.2 minutes using 8 CPUs, 1.3 minutes using 16
 CPUs and 1.2 minutes using 24 CPUs. Further code optimization is underway to improve the
 performance in using more processors.
+
