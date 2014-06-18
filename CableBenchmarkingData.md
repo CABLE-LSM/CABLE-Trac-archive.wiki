@@ -54,7 +54,7 @@ Please refer to any basic SVN tutorial on how to use svn.
 
  * Description: The v2A product based on gauge precipitation and reanalysis radiation among the other (satellite) inputs. The v2B product is an priori better-but-shorter 12-year (2000-2011) product based on satellite inputs from the new generation satellites only. **Users of this data-set MUST notify Diego Miralles (Diego.Miralles@bristol.ac.uk) if they intend to use this data-set for scientific publications.**  
  * Format: netCDF-4 (you can run ncdump -k on the files if you wish to double-check)
- * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked)
+ * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked, **An updated version with data from 60-90N will soon be available and will replace the existing verion**)
  * Temporal resolution: v2A (1980-2011), v2B (2000-2011), daily data
  * How to cite:
    * Miralles, D.G., J.H. Gash, T.R.H. Holmes, R.A.M. De Jeu & A.J. Dolman (2010). Global canopy interception from satellite observations. J. Geophys. Res. D: Atmos., 115, D16122.
