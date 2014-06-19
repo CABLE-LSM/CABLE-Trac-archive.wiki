@@ -15,7 +15,7 @@ known as model states, include soil moisture content, soil and vegetation temper
 stored in the vegetation and soil. An abstract schematic representation of these model components is
 shown in Figure 1.
 
-[[Image:(model_schematic.jpg])]
+![model_schematic.jpg, width=240](/CableUserGuide/Introduction/model_schematic.jpg, width=240)
 
 Figure 1: A schematic representation of a model, with real number inputs, outputs, states and time-
 independent parameters
