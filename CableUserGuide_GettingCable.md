@@ -81,7 +81,7 @@ names you give it. Keep in mind though that all copies refer back to the same br
 usefulness of this property.
 
 
-[[Image:(cable_svn_layout.jpg])]
+![cable_svn_layout.jpg, width=360](/CableUserGuide/GettingCable/cable_svn_layout.jpg, width=360)
 
 Figure 2: CABLE Subversion repository tree structure
 
