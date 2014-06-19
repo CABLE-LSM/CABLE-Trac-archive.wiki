@@ -32,11 +32,7 @@
 
 For offline simulations, parameters in the table below need to be set to represent the site(s)/region(s) 
 being simulated. CABLE has “mp” land points/patches and “ms” soil layers. The ranges listed are 
-“physically possible” and mostly correspond to the optional checks in the CABLE offline code. 
-They are mainly found in def_soil_params.txt and def_veg_params.txt or their latest versions. 
-Please note that some of the vegetation parameters are there for historical reasons and are not 
-used any more and are therefore absent in the following table. Please check the cable_common.F90 file 
-where these parameters are read in.
+“physically possible” and mostly correspond to the optional checks in the CABLE offline code.
 
 ```
 #!html
@@ -58,28 +54,25 @@ where these parameters are read in.
             <td>silt</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>fraction of soil which is silt</td>
         </tr>
         <tr>
-            <td>zse</td> <td>real</td> <td>(mp,ms)</td> <td>m</td> <td> </td> <td>currently fixed thickness of each soil layer</td> 
+            <td>zse</td> <td>real</td> <td>(mp,ms)</td> <td>m</td> <td>currently fixed thickness of each soil layer</td> <td>froot</td>
         </tr>
         <tr>
-            <td>froot</td> <td>real</td> <td>(mp,ms)</td> <td>-</td> <td>0 - 1</td> <td>fraction of root in each soil layer</td> 
+            <td>real</td> <td>(mp,ms)</td> <td>-</td> <td>0 - 1</td> <td>fraction of root in each soil layer</td> <td>albsoil</td>
         </tr>
         <tr>
-            <td>betaroot</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>beta parameter (Jackson et al. 1996) to calc. froot</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> <td>bch</td>
         </tr>
         <tr>
-            <td>albsoil</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> <td>css</td>
         </tr>
         <tr>
-            <td>bch</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> 
+            <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> <td>hyds</td>
         </tr>
         <tr>
-            <td>css</td> <td>real</td> <td>(mp)</td> <td>J/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> 
+            <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> <td>rhosoil</td>
         </tr>
         <tr>
-            <td>hyds</td> <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> 
-        </tr>
-        <tr>
-            <td>rhosoil</td> <td>real</td> <td>(mp)</td> <td>kg/m3</td> <td>300 - 3000</td> <td>soil bulk density</td> 
+            <td>real</td> <td>(mp)</td> <td>3</td> <td>300 - 3000</td> <td>soil bulk density</td> <td>kg/m</td>
         </tr>
         <tr>
             <td>sfc</td> <td>real</td> <td>(mp)</td> <td>m3/m3</td> <td>0.1 – 0.5</td> <td>vol H2O @ field capacity</td>
@@ -97,61 +90,52 @@ where these parameters are read in.
             <td>iveg</td> <td>int</td> <td>(mp)</td> <td>-</td> <td>1- 30</td> <td>Vegetation type</td>
         </tr>
         <tr>
-            <td>meth</td> <td>int</td> <td>(mp)</td> <td>-</td> <td> </td> <td>currently fixed method for calculation of canopy fluxes and temp</td> 
+            <td>meth</td> <td>int</td> <td>(mp)</td> <td>-</td> <td>currently fixed method for calculation of canopy fluxes and temp</td> <td>canst1</td>
         </tr>
         <tr>
-            <td>canst1</td> <td>real</td> <td>(mp)</td> <td>mm/LAI</td> <td>0.05 - 0.15</td> <td>max intercepted water by canopy</td> 
+            <td>real</td> <td>(mp)</td> <td>mm/LAI</td> <td>0.05 - 0.15</td> <td>max intercepted water by canopy</td> <td>dleaf</td>
         </tr>
         <tr>
-            <td>dleaf</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>0.005 - 0.4</td> <td>characteristic length of leaf, calculated from leaf width and length</td> 
+            <td>real</td> <td>(mp)</td> <td>m</td> <td>0.005 - 0.4</td> <td>characteristic length of leaf, calculated from leaf width and length</td> <td>ejmax</td>
         </tr>
         <tr>
-            <td>ejmax</td> <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>1e-5 - 3e-4</td> <td>max pot. electron transport rate top leaf, currently double the assigned value of vcmax</td> 
+            <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>1e-5 - 3e-4</td> <td>max pot. electron transport rate top leaf, currently double the assigned value of vcmax</td> <td>frac4</td>
         </tr>
         <tr>
-            <td>frac4</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>fraction of c4 plants</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>fraction of c4 plants</td> <td>hc</td>
         </tr>
         <tr>
-            <td>hc</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>0 - 100</td> <td>height of canopy</td> 
+            <td>real</td> <td>(mp)</td> <td>m</td> <td>0 - 100</td> <td>height of canopy</td> <td>shelrb</td>
         </tr>
         <tr>
-            <td>rholeaf (refl)</td> <td>real</td> <td>(mp,3)</td> <td>-</td> <td>0.0 – 0.5</td> <td>leaf reflectance</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>1 – 3</td> <td>sheltering factor</td> <td>vbeta</td>
         </tr>
         <tr>
-            <td>tauleaf (taul)</td> <td>real</td> <td>(mp,3)</td> <td>-</td> <td>0.0 – 0.3</td> <td>leaf transmittance</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>1- 20</td> <td>stomatal sensitivity to soil water</td> <td>vcmax</td>
         </tr>
         <tr>
-            <td>shelrb</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1 – 3</td> <td>sheltering factor</td> 
+            <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>5e-6 - 1.5e-4</td> <td>maximum RuBP carboxylation rate top leaf</td> <td>xfang</td>
         </tr>
         <tr>
-            <td>vbeta</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1 - 20</td> <td>stomatal sensitivity to soil water</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>-1.0 - 0.5</td> <td>leaf angle parameter</td> <td>ratecp</td>
         </tr>
         <tr>
-            <td>extkn</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 10</td> <td>extinction coefficient for vertical profile of N</td> 
+            <td>real</td> <td>(mp,3)</td> <td>1/year</td> <td>0.01 – 3</td> <td>plant carbon pool rate constant</td> <td>ratecs</td>
         </tr>
         <tr>
-            <td>vcmax</td> <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>1e-5 - 3e-4</td> <td>maximum RuBP carboxylation rate top leaf</td> 
+            <td>real</td> <td>(mp,2)</td> <td>1/year</td> <td>0.01 – 3</td> <td>soil carbon pool rate constant</td> <td>rp20</td>
         </tr>
         <tr>
-            <td>xfang</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>-1.0 - 0.5</td> <td>leaf angle parameter</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>plant respiration scaler</td> <td>rpcoef</td>
         </tr>
         <tr>
-            <td>ratecp</td> <td>real</td> <td>(mp,3)</td> <td>1/year</td> <td>0.01 – 3</td> <td>plant carbon pool rate constant</td> 
+            <td>real</td> <td>(mp)</td> <td>1/C</td> <td>0.05-1.5</td> <td>temperature coef for non-leaf plant respiration</td> <td>rs20/vegcf</td>
         </tr>
         <tr>
-            <td>ratecs</td> <td>real</td> <td>(mp,2)</td> <td>1/year</td> <td>0.01 – 3</td> <td>soil carbon pool rate constant</td> 
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>can be used [soil respiration scaler]</td> <td>za</td>
         </tr>
         <tr>
-            <td>rp20</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>plant respiration scaler</td> 
-        </tr>
-        <tr>
-            <td>rpcoef</td> <td>real</td> <td>(mp)</td> <td>1/C</td> <td>0.05-1.5</td> <td>temperature coef for non-leaf plant respiration</td> 
-        </tr>
-        <tr>
-            <td>rs20/vegcf</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>can be used [soil respiration scaler]</td> 
-        </tr>
-        <tr>
-            <td>za</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>1-150</td> <td>reference height/measurement height/lowest level of atmospheric model</td> 
+            <td>real</td> <td>(mp)</td> <td>m</td> <td>1-150</td> <td>reference height/measurement height/lowest level of atmospheric model</td> 
         </tr>
     </tbody>
 </table>
@@ -294,47 +278,57 @@ Some carbon variables are output for all tiles from CABLE (where MOSES only outp
 vegetated tiles). The stashmaster files sresp.stash and gpp.stash are required for this
 reason.
 
-Notes(Shaoxiu Ma 4/12/2015): The output variable (SNOW MEAN DENSITY ON TILES) in ACCESS1.4 was moved to section:3, item:831 from section:3,171 in ACCESS1.3. 
-For more details,Please check this file "~access/umui_jobs/userstash/access1.4/cable_800_new.stash".  
-
-Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given that, on the face of it, these appear to represent the same quantity (one on tiles, the other on grid cells) and might lead to some confusion 
-
 ```
 #!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr>
-        <th colspan="2">Section &amp; Item</th> <th colspan="2">Section &amp; Item</th> <th>STASH Description</th> <th>CABLE Variable</th> <th>STASH Name</th>
+        <th colspan="2">Section &amp; Item</th> <th colspan="2">Section &amp; Item</th> <th>STASH Description</th> <th>CABLE Variable</th>
     </tr>
     <tr>
-        <td>0</td> <td>301-306</td> <td>3</td> <td>141-146</td> <td>SOIL LAYER 1-6 TEMP ON TILES</td> <td>ssnow%tgg</td> <td>temp_5 to temp_10</td>
+        <td>0</td> <td>301-306</td> <td>3</td> <td>141-146</td> <td>SOIL LAYER 1-6 TEMP ON TILES</td> <td>ssnow%tgg</td>
     </tr>
     <tr>
-        <td>0</td> <td>307-312</td> <td>3</td> <td>147-152</td> <td>SOIL MOISTURE LAYER 1-6 (ON TILES)</td> <td>ssnow%wb</td> <td>temp_11 to temp_16</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>SOIL MOISTURE LAYER 1-6</td> <td>&nbsp;</td>
     </tr>
     <tr>
-        <td>0</td> <td>313-318</td> <td>3</td> <td>153-158</td> <td>FROZEN SOIL MOIST FRAC LYR 1-6 (TILES)</td> <td>ssnow%wbice</td> <td>temp_17 to temp_22</td>
+        <td>0</td> <td>307-312</td> <td>3</td> <td>147-152</td> <td>(ON TILES)</td> <td>ssnow%wb</td>
     </tr>
     <tr>
-        <td>0</td> <td>323-325</td> <td>3</td> <td>165-167</td> <td>SNOW TEMPERATURE LAYER 1-3 (ON TILES)</td> <td>ssnow%tggsn</td> <td>temp_29 to temp_31</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>FROZEN SOIL MOIST FRAC LYR 1-6</td> <td>&nbsp;</td>
     </tr>
     <tr>
-        <td>0</td> <td>326-328</td> <td>3</td> <td>168-170</td> <td>SNOW DENSITY LAYER 1-3 (ON TILES)</td> <td>ssnow%ssdn</td> <td>temp_32 to temp_34</td>
+        <td>0</td> <td>313-318</td> <td>3</td> <td>153-158</td> <td>(TILES)</td> <td>ssnow%wbice</td>
     </tr>
     <tr>
-        <td>0</td> <td>329</td> <td>3</td> <td>171</td> <td>SNOW MEAN DENSITY (ON TILES)</td> <td>ssnow%ssdnn</td> <td>temp_35</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>SNOW TEMPERATURE LAYER 1-3</td> <td>&nbsp;</td>
     </tr>
     <tr>
-        <td>0</td> <td>330</td> <td>3</td> <td>172</td> <td>SNOW AGE (ON TILES)</td> <td>ssnow%snage</td> <td>temp_36</td>
+        <td>0</td> <td>323-325</td> <td>3</td> <td>165-167</td> <td>(ON TILES)</td> <td>ssnow%tggsn</td>
     </tr>
     <tr>
-        <td>0</td> <td>331</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>FLAG FOR 3 LEVEL SNOW SCHEME (ON TILES)</td> <td>ssnow%isflag</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>SNOW DENSITY LAYER 1-3</td> <td>&nbsp;</td>
     </tr>
     <tr>
-        <td>0</td> <td>332-334</td> <td>3</td> <td>159-161</td> <td>SNOW DEPTH LAYER 1-3 (ON TILES)</td> <td>ssnow%sdepth</td> <td>temp_23 to temp_25</td>
+        <td>0</td> <td>326-328</td> <td>3</td> <td>168-170</td> <td>(ON TILES)</td> <td>ssnow%ssdn</td>
     </tr>
     <tr>
-        <td>0</td> <td>335-337</td> <td>3</td> <td>162-164</td> <td>SNOW MASS LAYER 1-3 (ON TILES)</td> <td>ssnow%smass</td> <td>temp_26 to temp_28</td>
+        <td>0</td> <td>329</td> <td>3</td> <td>171</td> <td>SNOW MEAN DENSITY (ON TILES)</td> <td>ssnow%ssdnn</td>
+    </tr>
+    <tr>
+        <td>0</td> <td>330</td> <td>3</td> <td>172</td> <td>SNOW AGE (ON TILES)</td> <td>ssnow%snage</td>
+    </tr>
+    <tr>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>FLAG FOR 3 LEVEL SNOW SCHEME</td> <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>0</td> <td>331</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>(ON TILES)</td> <td>ssnow%isflag</td>
+    </tr>
+    <tr>
+        <td>0</td> <td>332-334</td> <td>3</td> <td>159-161</td> <td>SNOW DEPTH LAYER 1-3 (ON TILES)</td> <td>ssnow%sdepth</td>
+    </tr>
+    <tr>
+        <td>0</td> <td>335-337</td> <td>3</td> <td>162-164</td> <td>SNOW MASS LAYER 1-3 (ON TILES)</td> <td>ssnow%smass</td>
     </tr>
     <tr>
         <td>0</td> <td>24</td> <td>3</td> <td>24</td> <td>Surface Temperature After Timestep</td> <td>rad%trad</td>
@@ -379,7 +373,7 @@ Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given 
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>259</td> <td>Canopy Conductance m/s</td> <td>canopy%gswx_T</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>261</td> <td>Gross Primary Productivity kg C/m2/s</td> <td>canopy%fpn + canopy%frday 1</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>261</td> <td>Gross Primary Productivity kg C/m2/s</td> <td>canopy%fpn + 1 canopy%frday</td>
     </tr>
     <tr>
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>262</td> <td>Net Primary Productivity kg C/m2/s</td> <td>canopy%fnpp</td>
@@ -397,7 +391,7 @@ Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given 
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>288</td> <td>but currently just soil evaporation</td> <td>canopy%fes</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>289</td> <td>Gross Primary Productivity on Tiles</td> <td>canopy%fpn + canopy%frday 1</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>289</td> <td>Gross Primary Productivity on Tiles</td> <td>canopy%fpn + 1 canopy%frday</td>
     </tr>
     <tr>
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>290</td> <td>Surface Sensible Heat flux on Tiles</td> <td>canopy%fh</td>
@@ -484,16 +478,19 @@ Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given 
         <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>205</td> <td>Sub-Sfc Runoff Amt:Land Mn kg/m2/ts</td> <td>ssnow%rnof2</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>209</td> <td>Canopy Water Content</td> <td>canopy%cansto</td> <td>field271</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>209</td> <td>Canopy Water Content</td> <td>canopy%cansto</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>223</td> <td>Soil Moisture Content in a Layer</td> <td>ssnow%wb</td> <td>sm</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>223</td> <td>Soil Moisture Content in a Layer</td> <td>ssnow%wb</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>225</td> <td>Deep Soil Temp after Hydrology degk</td> <td>ssnow%tgg</td> <td>soiltemp</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>225</td> <td>Deep Soil Temp after Hydrology degk</td> <td>ssnow%tgg</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>229</td> <td>Unfrozen Soil Moisture Fraction</td> <td>ssnow%wb-ssnow%wbice</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>ssnow%wb-</td>
+    </tr>
+    <tr>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>229</td> <td>Unfrozen Soil Moisture Fraction</td> <td>ssnow%wbice</td>
     </tr>
     <tr>
         <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>230</td> <td>Frozen Soil Moisture Fraction</td> <td>ssnow%wbice</td>
@@ -523,617 +520,6 @@ Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given 
 1: If namelist variable LEAF_RESPIRATION=’on’ only canopy%fpn is written into the GPP
 variables
 
-== ACCESS-ESM1.5 STASH variables
-The previous table is for older version of ACCESS. ACCESS-ESM1.5 has some tile-based variables listed as UNKNOWN VARIABLE in the NetCDF output. These are section 3 items 8?? and contain the new CASA-CNP variables, among other things. They are listed here for future reference.
-```
-#!html
-<table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
-<thead>
-  <tr>
-    <th class="tg-lboi">ACCESS .nc Variable Name</th>
-    <th class="tg-lboi">Section</th>
-    <th class="tg-lboi">Item</th>
-    <th class="tg-lboi">Description</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td class="tg-lboi">fld_s03i801</td>
-    <td class="tg-lboi">3</td>
-    <td class="tg-lboi">801</td>
-    <td class="tg-lboi">SOIL LAYER 1 TEMPERATURE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-lboi">fld_s03i802</td>
-    <td class="tg-lboi">3</td>
-    <td class="tg-lboi">802</td>
-    <td class="tg-lboi">SOIL LAYER 2 TEMPERATURE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-lboi">fld_s03i803</td>
-    <td class="tg-lboi">3</td>
-    <td class="tg-lboi">803</td>
-    <td class="tg-lboi">SOIL LAYER 3 TEMPERATURE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i804</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">804</td>
-    <td class="tg-cly1">SOIL LAYER 4 TEMPERATURE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i805</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">805</td>
-    <td class="tg-cly1">SOIL LAYER 5 TEMPERATURE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i806</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">806</td>
-    <td class="tg-cly1">SOIL LAYER 6 TEMPERATURE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i807</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">807</td>
-    <td class="tg-cly1">SOIL MOISTURE LAYER 1 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i808</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">808</td>
-    <td class="tg-cly1">SOIL MOISTURE LAYER 2 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i809</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">809</td>
-    <td class="tg-cly1">SOIL MOISTURE LAYER 3 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i810</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">810</td>
-    <td class="tg-cly1">SOIL MOISTURE LAYER 4 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i811</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">811</td>
-    <td class="tg-cly1">SOIL MOISTURE LAYER 5 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i812</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">812</td>
-    <td class="tg-cly1">SOIL MOISTURE LAYER 6 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i813</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">813</td>
-    <td class="tg-cly1">FROZEN SOIL MOIST FRAC LYR 1 (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i814</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">814</td>
-    <td class="tg-cly1">FROZEN SOIL MOIST FRAC LYR 2 (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i815</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">815</td>
-    <td class="tg-cly1">FROZEN SOIL MOIST FRAC LYR 3 (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i816</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">816</td>
-    <td class="tg-cly1">FROZEN SOIL MOIST FRAC LYR 4 (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i817</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">817</td>
-    <td class="tg-cly1">FROZEN SOIL MOIST FRAC LYR 5 (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i818</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">818</td>
-    <td class="tg-cly1">FROZEN SOIL MOIST FRAC LYR 6 (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i819</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">819</td>
-    <td class="tg-cly1">SNOW DEPTH LAYER 1 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i820</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">820</td>
-    <td class="tg-cly1">SNOW DEPTH LAYER 2 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i821</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">821</td>
-    <td class="tg-cly1">SNOW DEPTH LAYER 3 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i822</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">822</td>
-    <td class="tg-cly1">SNOW MASS LAYER 1 (ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i823</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">823</td>
-    <td class="tg-cly1">SNOW MASS LAYER 2 (ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i824</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">824</td>
-    <td class="tg-cly1">SNOW MASS LAYER 3 (ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i825</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">825</td>
-    <td class="tg-cly1">SNOW TEMPERATURE LAYER 1 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i826</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">826</td>
-    <td class="tg-cly1">SNOW TEMPERATURE LAYER 2 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i827</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">827</td>
-    <td class="tg-cly1">SNOW TEMPERATURE LAYER 3 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i828</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">828</td>
-    <td class="tg-cly1">SNOW DENSITY LAYER 1 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i829</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">829</td>
-    <td class="tg-cly1">SNOW DENSITY LAYER 2 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i830</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">830</td>
-    <td class="tg-cly1">SNOW DENSITY LAYER 3 (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i831</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">831</td>
-    <td class="tg-cly1">SNOW MEAN DENSITY (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i832</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">832</td>
-    <td class="tg-cly1">SNOW AGE (ON TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i835</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">835</td>
-    <td class="tg-cly1">PREVIOUS YEAR SURF FRACTIONS (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i851</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">851</td>
-    <td class="tg-cly1">CARBON POOL LABILE ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i852</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">852</td>
-    <td class="tg-cly1">CARBON POOL PLANT - LEAF ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i853</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">853</td>
-    <td class="tg-cly1">CARBON POOL PLANT - WOOD ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i854</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">854</td>
-    <td class="tg-cly1">CARBON POOL PLANT - ROOT ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i855</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">855</td>
-    <td class="tg-cly1">CARBON POOL LITTER - METB ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i856</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">856</td>
-    <td class="tg-cly1">CARBON POOL LITTER - STR ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i857</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">857</td>
-    <td class="tg-cly1">CARBON POOL LITTER - CWD ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i858</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">858</td>
-    <td class="tg-cly1">CARBON POOL SOIL - MIC ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i859</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">859</td>
-    <td class="tg-cly1">CARBON POOL SOIL - SLOW ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i860</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">860</td>
-    <td class="tg-cly1">CARBON POOL SOIL - PASS ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i861</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">861</td>
-    <td class="tg-cly1">NITROGEN POOL PLANT - LEAF ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i862</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">862</td>
-    <td class="tg-cly1">NITROGEN POOL PLANT - WOOD ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i863</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">863</td>
-    <td class="tg-cly1">NITROGEN POOL PLANT - ROOT ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i864</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">864</td>
-    <td class="tg-cly1">NITROGEN POOL LITTER - METB ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i865</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">865</td>
-    <td class="tg-cly1">NITROGEN POOL LITTER - STR ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i866</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">866</td>
-    <td class="tg-cly1">NITROGEN POOL LITTER - CWD ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i867</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">867</td>
-    <td class="tg-cly1">NITROGEN POOL SOIL - MIC ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i868</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">868</td>
-    <td class="tg-cly1">NITROGEN POOL SOIL - SLOW ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i869</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">869</td>
-    <td class="tg-cly1">NITROGEN POOL SOIL - PASS ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i870</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">870</td>
-    <td class="tg-cly1">NITROGEN POOL SOIL MINIMUM (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i871</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">871</td>
-    <td class="tg-cly1">PHOSPHORUS POOL PLANT - LEAF (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i872</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">872</td>
-    <td class="tg-cly1">PHOSPHORUS POOL PLANT - WOOD (TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i873</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">873</td>
-    <td class="tg-cly1">PHOSPHORUS POOL PLANT - ROOT (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i874</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">874</td>
-    <td class="tg-cly1">PHOSPHORUS POOL LITTER- METB (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i875</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">875</td>
-    <td class="tg-cly1">PHOSPHORUS POOL LITTER - STR (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i876</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">876</td>
-    <td class="tg-cly1">PHOSPHORUS POOL LITTER - CWD (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i877</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">877</td>
-    <td class="tg-cly1">PHOSPHORUS POOL SOIL - MIC (TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i878</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">878</td>
-    <td class="tg-cly1">PHOSPHORUS POOL SOIL - SLOW (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i879</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">879</td>
-    <td class="tg-cly1">PHOSPHORUS POOL SOIL - PASS (TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i880</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">880</td>
-    <td class="tg-cly1">PHOSPHORUS POOL SOIL LABILE (TILES)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i881</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">881</td>
-    <td class="tg-cly1">PHOSPHORUS POOL SOIL SORB ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i882</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">882</td>
-    <td class="tg-cly1">PHOSPHORUS POOL SOIL OCC ON TILES</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i884</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">884</td>
-    <td class="tg-cly1">NITROGEN DEPOSITION</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i885</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">885</td>
-    <td class="tg-cly1">NITROGEN FIXATION</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i893</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">893</td>
-    <td class="tg-cly1">LEAF AREA INDEX (CASA-CNP GLAI)</td>
-  </tr>
-  <tr>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i895</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">895</td>
-    <td class="tg-cly1">WOOD FLUX CARBON&nbsp;&nbsp;&nbsp;&nbsp;(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i896</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">896</td>
-    <td class="tg-cly1">WOOD FLUX NITROGEN&nbsp;&nbsp;&nbsp;&nbsp;(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i897</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">897</td>
-    <td class="tg-cly1">WOOD FLUX PHOSPHOR&nbsp;&nbsp;&nbsp;&nbsp;(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i898</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">898</td>
-    <td class="tg-cly1">WOOD HARVEST CARBON1(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i899</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">899</td>
-    <td class="tg-cly1">WOOD HARVEST CARBON2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i900</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">900</td>
-    <td class="tg-cly1">WOOD HARVEST CARBON3(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i901</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">901</td>
-    <td class="tg-cly1">WOOD HARVEST NITROG1(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i902</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">902</td>
-    <td class="tg-cly1">WOOD HARVEST NITROG2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i903</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">903</td>
-    <td class="tg-cly1">WOOD HARVEST NITROG3(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i904</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">904</td>
-    <td class="tg-cly1">WOOD HARVEST PHOSPH1(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i905</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">905</td>
-    <td class="tg-cly1">WOOD HARVEST PHOSPH2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i906</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">906</td>
-    <td class="tg-cly1">WOOD HARVEST PHOSPH3(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i907</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">907</td>
-    <td class="tg-cly1">WOOD RESPIRA CARBON1(CASA-CNP</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i908</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">908</td>
-    <td class="tg-cly1">WOOD RESPIRA CARBON2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i909</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">909</td>
-    <td class="tg-cly1">WOOD RESPIRA CARBON3(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i910</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">910</td>
-    <td class="tg-cly1">WOOD RESPIRA NITROG1(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i911</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">911</td>
-    <td class="tg-cly1">WOOD RESPIRA NITROG2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i912</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">912</td>
-    <td class="tg-cly1">WOOD RESPIRA NITROG2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i913</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">913</td>
-    <td class="tg-cly1">WOOD RESPIRA PHOSPH1(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i914</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">914</td>
-    <td class="tg-cly1">WOOD RESPIRA PHOSPH2(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i915</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">915</td>
-    <td class="tg-cly1">WOOD RESPIRA PHOSPH3(CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i916</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">916</td>
-    <td class="tg-cly1">THIN RATIO FOR FOREST (CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i917</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">917</td>
-    <td class="tg-cly1">NITROGEN NET RELEASE (CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i918</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">918</td>
-    <td class="tg-cly1">NITROGEN LEACHING (CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i919</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">919</td>
-    <td class="tg-cly1">NITROGEN UPTAKE (CASA-CNP)</td>
-  </tr>
-  <tr>
-    <td class="tg-cly1">fld_s03i920</td>
-    <td class="tg-cly1">3</td>
-    <td class="tg-cly1">920</td>
-    <td class="tg-cly1">NITROGEN LOSS (CASA-CNP)</td>
-  </tr>
-</tbody>
-</table>
-```
 
 # Appendix F: Example netcdf header of meteorological forcing file with land compression
 
@@ -1178,3 +564,4 @@ y = INT((landGrid(j)-1)/xdimsize)
 x = landGrid(j) - y * xdimsize
 y=y+1
 ```
+
