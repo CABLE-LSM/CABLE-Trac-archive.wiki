@@ -9,7 +9,7 @@ structure of CABLE-2.0 is shown in Fig. 3. The three subdirectories of CABLE con
 contains the CASA-CNP code.
 
 
-![cable_directory_structure.jpg, width=480](/CableUserGuide/ModelCode/cable_directory_structure.jpg, width=480)
+[[Image:(cable_flowchart.jpg])]
 
 Figure 3: The directory structure of the CABLE model.
 
