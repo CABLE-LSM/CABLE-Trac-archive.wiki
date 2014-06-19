@@ -13,7 +13,6 @@ implemented with CABLE-2.0.
 
  * CABLE-2.0 officially supports applications of the model in both a stand-alone (*offline*) capacity and
    also coupled to ACCESS (*online*).
- 
  * CABLE-2.0 is being released through a subversion repository hosted by the National
    Computational Infrastructure (NCI) so that future CABLE development can be more easily shared
    across the CABLE community.
@@ -22,17 +21,13 @@ This document should be read alongside other CABLE documentation, including:
  
  * ***Technical description*** documents that outline the derivation and implementation of equations
    describing the physical processes that CABLE represents
- 
    * Kowalczyk et al., 2006, http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf
    * [Wang et al., 2010](http://www.biogeosciences.net/7/2261/2010/) describes CASA-CNP
    * [Wang et al., 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml) describes CABLE in the appendix.
- 
  * ***Guidelines for the use and development of CABLE*** describes how CABLE is being managed,
    available at https://trac.nci.org.au/trac/cable/wiki/CableDocuments
- 
  * ***Coding standards*** describes the standards that CABLE code should aim to adhere to, available at
   https://trac.nci.org.au/trac/cable/wiki/CableDocuments.
- 
  * ***Basic benchmarking results from CABLE-2.0,*** available at 
   https://trac.nci.org.au/trac/cable/wiki/CableBenchmarking.
 
