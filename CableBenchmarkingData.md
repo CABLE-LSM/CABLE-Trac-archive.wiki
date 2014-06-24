@@ -52,6 +52,7 @@ Please refer to any basic SVN tutorial on how to use svn.
 /g/data1/wd9/BenchMarking/GLEAM-ET/
 ```
 
+ * [https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf](https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
  * Description: The v2A product based on gauge precipitation and reanalysis radiation among the other (satellite) inputs. The v2B product is an priori better-but-shorter 12-year (2000-2011) product based on satellite inputs from the new generation satellites only. **Users of this data-set MUST notify Diego Miralles (Diego.Miralles@bristol.ac.uk) if they intend to use this data-set for scientific publications.**  
  * Format: netCDF-4 (you can run ncdump -k on the files if you wish to double-check)
  * Spatial resolution: 0.25 by 0.25 degrees (60N to 90N and 60S to 90S is masked, **An updated version with data from 60-90N will soon be available and will replace the existing verion**)
