@@ -2,7 +2,7 @@
 
 Attached are the most recent versions of all CABLE documentation including the
 
- * User guide
+ * [CableUserGuide User guide]
  * Coding standard and code template
  * Guidelines for the use and development of CABLE
 
