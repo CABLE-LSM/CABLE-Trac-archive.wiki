@@ -148,7 +148,7 @@ Executing *run.ksh* creates an output directory *out/* and runs CABLE for each o
 putting the output into a sub-directory *out/**sitename***. The met forcing file and CASA-CNP input file (if
 required) are input to CABLE as command line arguments. If you have data from previous CABLE runs,
 *run.ksh* will move them to *out.1*, and keep pushing these directories up until *out.9*. This is intended as a
-failsafe to accidently over-writing output data from a previous run.
+failsafe to accidently over-writing output data from a previous run. An example *sites.txt* can be found in *CABLE-AUX/offline*.
 
 ### 3.2.3 Single-site vs global grid
 
@@ -212,4 +212,3 @@ according to your own directory set up and naming.
 The time to simulate one model year on *Vayu* is about 2.2 minutes using 8 CPUs, 1.3 minutes using 16
 CPUs and 1.2 minutes using 24 CPUs. Further code optimization is underway to improve the
 performance in using more processors.
-
