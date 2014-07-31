@@ -67,6 +67,17 @@ Please refer to any basic SVN tutorial on how to use svn.
   * The script used to convert from raw format to CF complaint netCDF is located [here](https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/BenchMarking/GLEAM-ET/add_metadata_to_GLEAM_ET_new_version.py). Note this was run on UNSW CCRC servers and not raijin.
 
 ## Leaf Area Index (LAI) datasets
+### 1. YUAN LAI
+ * [Online Documentation](http://globalchange.bnu.edu.cn/research/lai/)
+ * Description: This product is an improved version of the standard MODIS LAI, which can be used either as input or to evaluate LAI from CABLE when diagnostic LAI is turned On.
+ * Format: netCDF-4 
+ * Spatial resolution: 30 arc seconds (approx 1 Km)
+ * Temporal resolution: 2000 to 2013, 8-daily
+ * How to cite:
+   * Yuan, H., Dai, Y., Xiao, Z., Ji, D., Shangguan, W., 2011. Reprocessing the MODIS Leaf Area Index Products for Land Surface and Climate Modelling. Remote Sensing of Environment, 115(5), 1171-1187. doi:10.1016/j.rse.2011.01.001 
+ * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
+ * Scripts: ** This data-set has not yet been converted to be CF compliant**
+
 
 ## Albedo datasets
 
