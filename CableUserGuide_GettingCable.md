@@ -12,6 +12,12 @@ below:
 
  1. If you do not have a NCI login, apply for a NCI identity using the form available at
     http://nf.nci.org.au/accounts/forms/user_registration.php
+    Note that after you submit the form here, you will be supplied with a 6-digit reference number. 
+    Write down the reference number and click the link near top-right that reads
+    'connection to existing project form'.
+    There you can put 'CABLE' as the project, put in the 6-digit reference number and your surname
+    before submitting. Later, you will receive your NCI identity in form of XXX### (i.e. 3 characters
+    plus 3 digits) and your password separately.
  
  2. Register as a CABLE user by completing the registration form, available at
     http://www.cawcr.gov.au/projects/access/cable/index.php
