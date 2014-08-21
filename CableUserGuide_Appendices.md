@@ -373,7 +373,7 @@ reason.
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>259</td> <td>Canopy Conductance m/s</td> <td>canopy%gswx_T</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>261</td> <td>Gross Primary Productivity kg C/m2/s</td> <td>canopy%fpn + 1 canopy%frday</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>261</td> <td>Gross Primary Productivity kg C/m2/s</td> <td>canopy%fpn + canopy%frday 1</td>
     </tr>
     <tr>
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>262</td> <td>Net Primary Productivity kg C/m2/s</td> <td>canopy%fnpp</td>
@@ -391,7 +391,7 @@ reason.
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>288</td> <td>but currently just soil evaporation</td> <td>canopy%fes</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>289</td> <td>Gross Primary Productivity on Tiles</td> <td>canopy%fpn + 1 canopy%frday</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>289</td> <td>Gross Primary Productivity on Tiles</td> <td>canopy%fpn + canopy%frday 1</td>
     </tr>
     <tr>
         <td>&nbsp;</td> <td>&nbsp;</td> <td>3</td> <td>290</td> <td>Surface Sensible Heat flux on Tiles</td> <td>canopy%fh</td>
