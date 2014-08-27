@@ -70,6 +70,7 @@ Key metrics that should be checked include
 
 ### Other ARCCSS development
  * Medlyn stomatal conductance, #56
+ * Customised soil respiration functions, #42
 
 ## Non-vegetated tiles
 ACCESS1.4 currently models lakes as permanently wet bare ground and urban as grassland. Need to assess priority of adding new component models for non-vegetated tiles and where code should be placed in CABLE repository.
