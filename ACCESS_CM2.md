@@ -56,7 +56,7 @@ Key metrics that should be checked include
 ### 8. SLI
  * alternate soil scheme, includes litter layer and potentially isotopes. Well developed for offline, regional work. Some testing for offline global.
  * Coding: additional work required for ACCESS use
- * Switch:
+ * Switch: cable_user%SOIL_STRUC
  * Testing: major change – will require extensive testing
  * NB: need to compare integration time between SLI and soilsnow
  * #18
