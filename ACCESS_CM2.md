@@ -9,15 +9,6 @@ Key metrics that should be checked include
  * ...
 
 
-
-## AMIP Configurations to test
-
-As part of the development process a new recommended CABLE configuration for ACCESS should be defined.  CABLE has many different parametrization options, such that not every new switch can be tested independently in AMIP simulations.
-
-[Please add your own preference on this linked page](https://trac.nci.org.au/trac/cable/wiki/ACCESS-CM2/AMIPconfigTests)
-
-
-
 ## Alternate parameterisations/parameters for testing (generally simpler changes first)
 ###  1.	Runoff speed
  * allows runoff speed to be influenced by altitude/topography
@@ -35,7 +26,7 @@ As part of the development process a new recommended CABLE configuration for ACC
  * #30, #48
 
 ### 3. FWSOIL parameterisation
- * CABLE provides 3 options for calculating soil water uptake efficiency, ‘standard’, ‘non-linear extrapolation’, ‘Lai and Ktaul’ (based on Lai and Katul 2000). ACCESS1.4 uses ‘standard’. Lai and Katul version performed better (especially combined with hydraulic redistribution for offline site tests, Li et al, JGR, 2012)
+ * CABLE provides 3 options for calculating soil water uptake efficiency, ‘standard’, ‘non-linear extrapolation’, ‘Lau and Ktaul’ (based on Lau and Katul 2000). ACCESS1.4 uses ‘standard’. Lau and Katul version performed better (especially combined with hydraulic redistribution for offline site tests, Li et al, JGR, 2012)
  * Coding: complete and in trunk
  * Switch: cable_user%FWSOIL_SWITCH
  * Testing: Need to confirm what offline testing has been done. No ACCESS tests to date.
@@ -44,7 +35,7 @@ As part of the development process a new recommended CABLE configuration for ACC
  * description
  * Coding: in trunk but hard-wired to veg types 2 and 7. Generalise so that user selects which pfts applied to.
  * Switch: redistrb
- * Testing: ACCESS1.3 tests were promising. Need to repeat, checking more pfts, and interaction with FWSOIL parameterisation (3) and froot distribution (5). NB. I (Martin) think a bit of care needs to be taken with testing here, there were some odd results when this was switched on in offline, single-point comparisons (EucFACE experiment).
+ * Testing: ACCESS1.3 tests were promising. Need to repeat, checking more pfts, and interaction with FWSOIL parameterisation (3) and froot distribution (5)
   
 ### 5.	froot
  * froot is fixed in ACCESS across all pfts, offline calculates froot from rootbeta and soil depth (and may have problems for rootbeta>0.978). It would be good to reconcile across versions and have the ability for ACCESS to have pft dependent root depths
@@ -65,7 +56,7 @@ As part of the development process a new recommended CABLE configuration for ACC
 ### 8. SLI
  * alternate soil scheme, includes litter layer and potentially isotopes. Well developed for offline, regional work. Some testing for offline global.
  * Coding: additional work required for ACCESS use
- * Switch: cable_user%SOIL_STRUC
+ * Switch:
  * Testing: major change – will require extensive testing
  * NB: need to compare integration time between SLI and soilsnow
  * #18
@@ -79,7 +70,6 @@ As part of the development process a new recommended CABLE configuration for ACC
 
 ### Other ARCCSS development
  * Medlyn stomatal conductance, #56
- * Customised soil respiration functions, #42
 
 ## Non-vegetated tiles
 ACCESS1.4 currently models lakes as permanently wet bare ground and urban as grassland. Need to assess priority of adding new component models for non-vegetated tiles and where code should be placed in CABLE repository.
