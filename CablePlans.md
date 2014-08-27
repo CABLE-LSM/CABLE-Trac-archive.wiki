@@ -1,6 +1,7 @@
-This page contains slides from CABLE video conference meetings held on 25 March 2013 and 7 August 2013. 
+This page contains 
+ * plans for CABLE configurations in different applications e.g. [ACCESS-CM2](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/ACCESS-CM2#)
+ * slides from CABLE video conference meetings held on 25 March 2013 and 7 August 2013. The March meeting focussed on planned work with CABLE (generally single slide contributions) while the August meeting provided updates on CABLE related work. 
 
-The March meeting focussed on planned work with CABLE (generally single slide contributions) while the August meeting provided updates on CABLE related work. 
 # Attachments
 
 - [CABLE_meeting_slides_250313.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CablePlans/CABLE_meeting_slides_250313.pdf)
