@@ -78,6 +78,9 @@ Please refer to any basic SVN tutorial on how to use svn.
  * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
  * Scripts: ** This data-set has not yet been converted to be CF compliant**
 
+## Streamflow datasets
+
+### 1. The Global Streamflow Characteristics Dataset
 
 ## Albedo datasets
 
