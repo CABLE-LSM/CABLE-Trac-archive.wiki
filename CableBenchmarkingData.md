@@ -91,11 +91,11 @@ Please refer to any basic SVN tutorial on how to use svn.
 /g/data1/wd9/BenchMarking/GSCD/
 ```
  * [Documentation](https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/documentation.pdf)
- * Description: **Users of this data-set MUST notify Albert Van Dijk (albert.vandijk@anu.edu.au) if they intend to use this data-set for scientific publications.**  
- * Format: 
- * Spatial resolution: 
+ * Description: **Users of this data-set MUST notify Albert Van Dijk (albert.vandijk@anu.edu.au) if they intend to use this data-set for scientific publications.**
+ * Format: GeoTIFF
+ * Spatial resolution: 0.125 degrees 
  * Temporal resolution: 
- * How to cite:
+ * How to cite: Beck, H. E., A. I. J. M. van Dijk, and A. de Roo (2014). Global maps of stream ow characteristics based on observations from many small catchments. Journal of Hydrometeorology (submitted)
  * Contact person: Albert Van Dijk (albert.vandijk@anu.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au), Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au),
  * Scripts: 
   * This data-set has not yet been converted to netcdf CF compliant version.
