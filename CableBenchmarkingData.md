@@ -66,6 +66,23 @@ Please refer to any basic SVN tutorial on how to use svn.
  * Scripts: 
   * The script used to convert from raw format to CF complaint netCDF is located [here](https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/BenchMarking/GLEAM-ET/add_metadata_to_GLEAM_ET_new_version.py). Note this was run on UNSW CCRC servers and not raijin.
 
+### 2.	LandFlux-Eval
+* Location: 
+```
+/g/data1/wd9/BenchMarking/LandFluxEVAL/
+```
+
+ * [Online Documentation](http://www.iac.ethz.ch/groups/seneviratne/research/LandFlux-EVAL)
+ * Description:  **Users of this data-set MUST notify Sonia I. Seneviratne (sonia.seneviratne@env.ethz.ch) and Martin Hirschi (martin.hirschi@env.ethz.ch) if they intend to use this data-set for scientific publications as per this [dataset's user policy](http://www.iac.ethz.ch/groups/seneviratne/research/LandFlux-EVAL/DataPolicy).**  
+ * Format: netCDF classic (you can run ncdump -k on the files if you wish to double-check)
+ * Spatial resolution: 
+ * Temporal resolution: 
+ * How to cite:
+   * 
+ * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
+ * Scripts: 
+  * 
+
 ## Leaf Area Index (LAI) datasets
 ### 1. YUAN LAI
  * Location: 
