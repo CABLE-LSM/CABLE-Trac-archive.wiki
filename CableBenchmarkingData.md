@@ -90,7 +90,7 @@ Please refer to any basic SVN tutorial on how to use svn.
 ```
 /g/data1/wd9/BenchMarking/GSCD/
 ```
- * [Documentation](https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
+ * [Documentation](https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/documentation.pdf)
  * Description: **Users of this data-set MUST notify Albert Van Dijk (albert.vandijk@anu.edu.au) if they intend to use this data-set for scientific publications.**  
  * Format: 
  * Spatial resolution: 
