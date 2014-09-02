@@ -68,6 +68,11 @@ Please refer to any basic SVN tutorial on how to use svn.
 
 ## Leaf Area Index (LAI) datasets
 ### 1. YUAN LAI
+ * Location: 
+```
+/g/data1/wd9/BenchMarking/GLEAM-ET/
+```
+
  * [Online Documentation](http://globalchange.bnu.edu.cn/research/lai/)
  * Description: This product is an improved version of the standard MODIS LAI, which can be used either as input or to evaluate LAI from CABLE when diagnostic LAI is turned On.
  * Format: netCDF-4 
@@ -81,6 +86,10 @@ Please refer to any basic SVN tutorial on how to use svn.
 ## Streamflow datasets
 
 ### 1. The Global Streamflow Characteristics Dataset
+ * Location: 
+```
+/g/data1/wd9/BenchMarking/GSCD/
+```
 
 ## Albedo datasets
 
