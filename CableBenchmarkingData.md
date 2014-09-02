@@ -108,6 +108,7 @@ Please refer to any basic SVN tutorial on how to use svn.
 /g/data1/wd9/BenchMarking/GSCD/
 ```
  * [Documentation](https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/documentation.pdf)
+ * [Presentation](https://trac.nci.org.au/trac/cable/attachment/wiki/CablePresentations2014/VanDijk_CABLEmeeting_24jun.pdf)
  * Description:The Global Streamflow Characteristics Dataset (GSCD) consists of global maps of 17 stream flow characteristics, such as mean annual streamflow and baseflow index, providing information about catchment behavior for the entire land surface including ungauged regions. The maps are unique in the sense that they were derived using a data-driven (top down) approach based on stream ow observations from approximately 7500 catchments around the globe, rather than using a physically-based (bottom up) process model. **Users of this data-set MUST notify Albert Van Dijk (albert.vandijk@anu.edu.au) if they intend to use this data-set for scientific publications.**
  * Format: GeoTIFF
  * Spatial resolution: 0.125 degrees 
