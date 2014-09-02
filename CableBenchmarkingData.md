@@ -70,7 +70,7 @@ Please refer to any basic SVN tutorial on how to use svn.
 ### 1. YUAN LAI
  * Location: 
 ```
-/g/data1/wd9/BenchMarking/GLEAM-ET/
+/g/data1/wd9/BenchMarking/YUAN-LAI/
 ```
 
  * [Online Documentation](http://globalchange.bnu.edu.cn/research/lai/)
