@@ -82,8 +82,7 @@ Please refer to any basic SVN tutorial on how to use svn.
  * How to cite:
    *  Mueller, B., Hirschi, M., Jimenez, C., Ciais, P., Dirmeyer, P. A., Dolman, A. J., Fisher, J. B., Jung, M., Ludwig, F., Maignan, F., Miralles, D. G., McCabe, M. F., Reichstein, M., Sheffield, J., Wang, K., Wood, E. F., Zhang, Y., and Seneviratne, S. I.: Benchmark products for land evapotranspiration: LandFlux-EVAL multi-data set synthesis, Hydrol. Earth Syst. Sci., 17, 3707-3720, doi:10.5194/hess-17-3707-2013, 2013.
  * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
- * Scripts: 
-  * 
+ * Scripts: ** This data-set has not yet been converted to be CF compliant**
 
 ## Leaf Area Index (LAI) datasets
 ### 1. YUAN LAI
