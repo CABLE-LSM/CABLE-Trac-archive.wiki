@@ -66,7 +66,8 @@ Please refer to any basic SVN tutorial on how to use svn.
  * Scripts: 
   * The script used to convert from raw format to CF complaint netCDF is located [here](https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/BenchMarking/GLEAM-ET/add_metadata_to_GLEAM_ET_new_version.py). Note this was run on UNSW CCRC servers and not raijin.
 
-### 2.	LandFluxEval
+
+### 2. LandFluxEval
 
  * Location: 
 ```
@@ -74,12 +75,12 @@ Please refer to any basic SVN tutorial on how to use svn.
 ```
 
  * [Online Documentation](http://www.iac.ethz.ch/groups/seneviratne/research/LandFlux-EVAL)
- * Description:  **Users of this data-set MUST notify Sonia I. Seneviratne (sonia.seneviratne@env.ethz.ch) and Martin Hirschi (martin.hirschi@env.ethz.ch) if they intend to use this data-set for scientific publications as per this [dataset's user policy](http://www.iac.ethz.ch/groups/seneviratne/research/LandFlux-EVAL/DataPolicy).**  
+ * Description: This is a synthesis of various ET products. **Users of this data-set MUST notify Sonia I. Seneviratne (sonia.seneviratne@env.ethz.ch) and Martin Hirschi (martin.hirschi@env.ethz.ch) if they intend to use this data-set for scientific publications as per this [dataset's user policy](http://www.iac.ethz.ch/groups/seneviratne/research/LandFlux-EVAL/DataPolicy).**  
  * Format: netCDF classic (you can run ncdump -k on the files if you wish to double-check)
  * Spatial resolution: 1989-1995 and 1989-2005
  * Temporal resolution: 1 by 1 degree
  * How to cite:
-   * 
+   *  Mueller, B., Hirschi, M., Jimenez, C., Ciais, P., Dirmeyer, P. A., Dolman, A. J., Fisher, J. B., Jung, M., Ludwig, F., Maignan, F., Miralles, D. G., McCabe, M. F., Reichstein, M., Sheffield, J., Wang, K., Wood, E. F., Zhang, Y., and Seneviratne, S. I.: Benchmark products for land evapotranspiration: LandFlux-EVAL multi-data set synthesis, Hydrol. Earth Syst. Sci., 17, 3707-3720, doi:10.5194/hess-17-3707-2013, 2013.
  * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
  * Scripts: 
   * 
