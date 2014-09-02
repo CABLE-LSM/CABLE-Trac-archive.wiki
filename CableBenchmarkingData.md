@@ -44,7 +44,7 @@ svn checkout https://trac.nci.org.au/svn/cable/branches/Share/scripts
 
 Please refer to any basic SVN tutorial on how to use svn.
 
-## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) data-sets
+## Evaporation/Vegetation Transpiration/Evapotranspiration (ET) and Carbon flux data-sets
 ### 1.	GLEAM-ET
 
  * Location: 
@@ -90,13 +90,17 @@ Please refer to any basic SVN tutorial on how to use svn.
 ```
 /g/data1/wd9/BenchMarking/GSCD/
 ```
+ * [Documentation](https://trac.nci.org.au/trac/cable/attachment/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
+ * Description: **Users of this data-set MUST notify Albert Van Dijk (albert.vandijk@anu.edu.au) if they intend to use this data-set for scientific publications.**  
+ * Format: 
+ * Spatial resolution: 
+ * Temporal resolution: 
+ * How to cite:
+ * Contact person: Albert Van Dijk (albert.vandijk@anu.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au), Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au),
+ * Scripts: 
+  * This data-set has not yet been converted to netcdf CF compliant version.
 
 ## Albedo datasets
-
-## Carbon fluxes
-
-## Surface energy fluxes
-
 
 
 
