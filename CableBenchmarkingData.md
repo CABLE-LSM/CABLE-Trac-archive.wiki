@@ -117,7 +117,7 @@ Please refer to any basic SVN tutorial on how to use svn.
  * How to cite: Beck, H. E., A. I. J. M. van Dijk, and A. de Roo (2014). Global maps of stream ow characteristics based on observations from many small catchments. Journal of Hydrometeorology (submitted)
  * Contact person: Albert Van Dijk (albert.vandijk@anu.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au), Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au),
  * Scripts: 
-  * **This data-set has not yet been converted to netcdf CF compliant version.**
+  * The script used to convert from raw format to CF complaint netCDF is located [here](https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/BenchMarking/GSCD/convert_to_nc.sh).
 
 ## Albedo datasets
 
