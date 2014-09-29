@@ -2,24 +2,33 @@
 
 This is the most recent monthly message sent to the CABLE email list. To see older messages, [subscribe to the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
 
-## CABLE news: August 2014
+## CABLE news: September 2014
 
 ### Trunk updates
-There have been two updates to the trunk in the last month. See https://trac.nci.org.au/trac/cable/log/trunk for more details. One change regards the default setting of a flag, the other adds some capability for running checks on results from different code versions.
+There have been no trunk updates this month. The CABLE committee will shortly be considering a trunk update which changes the parameters that are currently set in CABLE's parameter files (#2). While this will not change the scientific performance of the code, this 'clean-up' will likely have implications for those working on code development when merging branches etc. For users it will require ensuring that an appropriate parameter file is used depending on the code revision. More details will be provided when the trunk is updated. Feedback is also welcome on how to minimise any developer/user issues arising from this change.
 
-### Compilation issue for CABLE in ACCESS
-There are currently problems with compiling the CABLE library in the home filesystem on raijin. This is a system problem and no error message is generated. The solution is to checkout CABLE to /short and compile there.
+### October 8 video conference
+A CABLE video conference will be held on October 8 from 2.30-4.00pm (AEDT = UTC+11). Video conference details will be sent out soon to this list. The theme will be CABLE in ACCESS and the program will include the following speakers:
 
-### September video conference
-We are happy to hold a CABLE video conference in September/October if people have work in progress that they would like to share. One suggestion is that we have a 'CABLE in ACCESS' theme. If you would like to make a presentation (on this theme or another), then please let me know by 5 September and nominate how long you would like to speak for (between 5 and 20 minutes). One option for date and time is to delay the regular ARCCSS land group meeting by one week until October 1 and extend the time by up to 1 hour if required.
+Jatin Kala, CABLE in ACCESS-SCM (stand-alone version)
 
-### CABLE annual workshop
-Please put December 3 in your diaries for our annual CABLE workshop. It will be held at ANU in Canberra. Program ideas will be discussed at our next CABLE committee meeting, so feel free to contact me with suggestions.
+Rachel Law, ACCESS-CM2 and CABLE: plans and progress
 
-### CABLE publications
-It looks like one publication has been added to the list on the trac page (CablePublishedPapers) this month while references have been updated on others. Please continue to add and update your papers. Remember that if the paper is online then you can easily include a link to it on the trac page, making it easier for others to browse your publications (and hopefully cite them in future).
+Tilo Ziehn, Evaluation of the global carbon cycle in ACCESS-ESM1
 
-De Kauwe, M. G. et al. (2014) Where does the carbon go? A model-data intercomparison of vegetation carbon allocation and turnover processes at two temperate forest free-air CO2 enrichment sites. New Phytologist, 203, 883-900.
+Ruth Lorenz, Effect of land-atmosphere coupling strength on impacts from Amazonian deforestation: a study with ACCESS1.3b AMIP runs
+
+Lauren Stevens, Comparison of CABLE and MOSES in ACCESS for Boreal Winter
+
+Imtiaz Dharssi, title to be confirmed. 
+
+### CABLE wiki pages
+There have been updates this month to [CableBenchmarkingData](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableBenchmarkingData) and to [CablePublishedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublishedPapers). Congratulations to Jatin, Annette and Ruth for leading the following papers (and apologies if I've missed any other new papers added to the list).
+
+ * Kala, J., Evans, J. P., Pitman, A. J., Schaaf, C. B., Decker, M., Carouge, C., Mocko, D., and Sun, Q.: Implementation of a soil albedo scheme in the CABLEv1.4b land surface model and evaluation against MODIS estimates over Australia, Geosci. Model Dev., 7, 2121-2140, doi:10.5194/gmd-7-2121-2014, 2014.
+ * Hirsch AL, AJ Pitman and J Kala (2014). The role of land cover change in modulating soil moisture-temperature land-atmosphere coupling strength over Australia. Geophysical Research Letters, in press, doi:10.1002/2014GL061179.
+ * Lorenz, R., Pitman, A. J., Donat, M. G., Hirsch, A. L., Kala, J., Kowalczyk, E. A., Law, R. M., and Srbinovsky, J. (2014). Representation of climate extreme indices in the ACCESS1.3b coupled atmosphere-land surface model. Geosci. Model Dev., 7, 545-567, doi:10.5194/gmd-7-545-2014. 
+ * Lorenz, R., and Pitman, A. J. (2014). Effect of land-atmosphere coupling strength on impacts from Amazonian deforestation. Geophysical Research Letters, in press, doi: 10.1002/2014GL061017.
 
 ----
 
