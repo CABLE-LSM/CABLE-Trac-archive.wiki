@@ -1,20 +1,22 @@
 
-## CABLE news: July 2014
+## CABLE news: August 2014
 
-### CABLE versions
-A version of CABLE has been tagged as CABLE2.2.3. This tag is not the current trunk version but rather the trunk at acdb1a4fb286877149d215590648b5252e4f1bb7. We have tagged this revision because this is the CABLE version that is currently being used for ACCESS1.4 and for ACCESS-ESM1 simulations. Appropriate links have been added to [CableHistory](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHistory) with notes of any tickets that were relevant to this version.
+### Trunk updates
+There have been two updates to the trunk in the last month. See https://trac.nci.org.au/trac/cable/log/trunk for more details. One change regards the default setting of a flag, the other adds some capability for running checks on results from different code versions.
 
-### CABLE trunk updates
-There has only been one recent trunk update for a technical fix. More updates are being prepared. If you are working on code development, please remember to update your branch regularly to keep up with any trunk changes and to 'ticket' any developments being undertaken, or any bug fixes that are required.
+### Compilation issue for CABLE in ACCESS
+There are currently problems with compiling the CABLE library in the home filesystem on raijin. This is a system problem and no error message is generated. The solution is to checkout CABLE to /short and compile there.
 
-### CABLE workshop
-The committee has started to discuss where and when to hold our annual CABLE workshop. The current proposal is Canberra in early December, perhaps Dec 3 or 10. We are interested in feedback. Please send me an email if you are interested in attending the workshop but cannot travel to Canberra (let me know where you could attend). Also if you have a strong preference for either of these dates (both Wednesdays) or whether you could only make it on a different day of the week (please state which days). We would also aim for another video conference in September. Thank-you to Jatin and Lauren for organizing the June video conference.
+### September video conference
+We are happy to hold a CABLE video conference in September/October if people have work in progress that they would like to share. One suggestion is that we have a 'CABLE in ACCESS' theme. If you would like to make a presentation (on this theme or another), then please let me know by 5 September and nominate how long you would like to speak for (between 5 and 20 minutes). One option for date and time is to delay the regular ARCCSS land group meeting by one week until October 1 and extend the time by up to 1 hour if required.
+
+### CABLE annual workshop
+Please put December 3 in your diaries for our annual CABLE workshop. It will be held at ANU in Canberra. Program ideas will be discussed at our next CABLE committee meeting, so feel free to contact me with suggestions.
 
 ### CABLE publications
-Nothing has been added to the CABLE publications list over the last couple of months. Please check [CablePublishedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublishedPapers) to ensure that all of your recent papers are listed and the links are up to date.
+It looks like one publication has been added to the list on the trac page (CablePublishedPapers) this month while references have been updated on others. Please continue to add and update your papers. Remember that if the paper is online then you can easily include a link to it on the trac page, making it easier for others to browse your publications (and hopefully cite them in future).
 
-### CABLE datasets
-It has been good to see recent progress in placing CABLE related datasets into a shared location at NCI. See [CableOfflineForcingData](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableOfflineForcingData) and [CableBenchmarkingData](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableBenchmarkingData) for more information.
+De Kauwe, M. G. et al. (2014) Where does the carbon go? A model-data intercomparison of vegetation carbon allocation and turnover processes at two temperate forest free-air CO2 enrichment sites. New Phytologist, 203, 883-900.
 
 ----
 
