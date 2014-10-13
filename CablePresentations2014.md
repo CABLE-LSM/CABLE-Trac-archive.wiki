@@ -1,6 +1,16 @@
 ## CABLE presentations 2014
 
-The following presentations were given at the CABLE Video Conferences on 25th June, 2014 and 8th October, 2014. The workshop program for June is also attached.
+The following presentations were given at the CABLE Video Conferences on 25th June, 2014 and 8th October, 2014. 
+
+The program for June is attached.
+
+The program for October was:
+ * Jatin Kala "CABLE in ACCESS-SCM (stand-alone version)"
+ * Rachel Law "ACCESS-CM2 and CABLE: plans and progress"
+ * Tilo Ziehn "Evaluation of the global carbon cycle in ACCESS-ESM1"
+ * Ruth Lorenz "Effect of land-atmosphere coupling strength on impacts from Amazonian deforestation: a study with ACCESS1.3b AMIP runs"
+ * Lauren Stevens "Comparison of CABLE and MOSES in ACCESS for Boreal Winter"
+ * Imtiaz Dharssi "Recent Advances in Land DA and Modelling at the Bureau"
 
 
 
