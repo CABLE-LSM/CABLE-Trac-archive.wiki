@@ -1,6 +1,6 @@
 ## CABLE presentations 2014
 
-The following presentations were given at the CABLE Video Conference on 25th June, 2014. The workshop program is also attached.
+The following presentations were given at the CABLE Video Conferences on 25th June, 2014 and 8th October, 2014. The workshop program for June is also attached.
 
 
 
