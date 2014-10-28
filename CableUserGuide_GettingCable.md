@@ -104,7 +104,9 @@ nomenclature as in Section [CableUserGuide/GettingCable 2.1]:
 
 Note: Users will not have write permission to this branch, however it is recommended that you do
 “*check out*” this branch so that it is clear what version of *CABLE-AUX* you have, and it is a simple matter
-to *update* your copy of *CABLE-AUX* later on.
+to *update* your copy of *CABLE-AUX* later on. It should be further stressed that some of the auxiliary files 
+kept in *CABLE-AUX* (some of which are absolutely necessary to use CABLE) may be appropriate for specific 
+versions of the trunk. This will be noted in revision logs.  
 
 It is useful at this stage for us to introduce the contents of *CABLE-AUX*. The directory structure of
 *CABLE-AUX* is shown below.
@@ -165,7 +167,6 @@ on any number of processors. Alternatively you may have made a change to the cod
 should not affect CABLE in other modes. You can use the zero_diff tool to verify this.
 
 Further documentation of this tool is available within the zero_diff directory. 
-
 # Attachments
 
 - [cable_svn_layout.jpg](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableUserGuide/GettingCable/cable_svn_layout.jpg)
