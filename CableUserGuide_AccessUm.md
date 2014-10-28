@@ -11,8 +11,8 @@ Having downloaded CABLE, go into the UM directory (*cd UM*/). Other than source 
 contains a Makefile (*Makefile_CABLE-UM*), and an executable build script (*build.ksh*).
 
 The first step in the CABLE build process is to determine what Fortran compiler you use and what
-compile flags to prepend to the build, and the location of netcdf files to be linked. This is automatic for
-*vayu.nci.org.au* which is where most/all ACCESS+CABLE jobs are currently being run. Otherwise
+compile flags to prepend to the build, and the location of netcdf files to be linked. This is automatic for 
+*raijin.nci.org.au* which is where most/all ACCESS+CABLE jobs are currently being run. Otherwise
 *build.ksh* will prompt you for these details, and if you so choose, will save these details to the script. If
 this is a machine that you believe CABLE should support for all users then please email us at
 *[mailto:cable_help@nf.nci.org.au cable_help@nf.nci.org.au]* and we will make the changes permanent. Remember that you will need to checkout and build the CABLE code on the machine that you intend to run the model on, even if you
@@ -37,12 +37,13 @@ query. If there are any local modifications, then the first ten modified files a
 you will know that the code being built is not *only* the revision reported. We have decided this method
 to be preferable to the built in *svn substitution* method.
 
-Next, *Makefile_CABLE-UM* is submitted, which basically submits the compile instructions. You will
+Next build.ksh submits, *Makefile_CABLE-UM*, which basically submits the compile instructions. You will
 probably never have to go into *Makefile_CABLE-UM*, unless you add a file to CABLE. Finally *,* the build
-script creates a library, *libcable.a,* from the CABLE object files and moves this library to the CABLE-
-AUX/UM/ directory (Note: Any existing file or link here will be moved to *libcable.a.bu*). It is necessary
-for the library to be in this location, so that the UM build knows where to pick up your library for
-linking.
+script creates a library, *libcable.a,* from the CABLE object files and copies this library to the CABLE-
+AUX/UM/ directory where it will be picked up by the UM build. 
+Any existing *libcable.a* here will be copied to a dated backup. Upon execution of the UM, 
+*libcable.a*  will be copied to the UM run directory. A dated backup will be created herein as well, should a 
+previous *libcable.a* be present. This is also not fool proof but does offer some recourse should it ever be required.
 
 ## 4.2 Building the UM with CABLE
 
@@ -61,7 +62,7 @@ code capabilities described in [Corbin and Law (2011)](http://www.cawcr.gov.au/p
 
   *https://access-svn.nci.org.au/svn/um/branches/pkg/Rel/ACCESS-1.3_CABLE-2.0_replacement/*
 
-For users intending to build ACCESS1.3+CABLE using the UMUI (Section [CableUserGuide/AccessUm 4.2.1)], the above branch is linked
+For users intending to build ACCESS1.3b using the UMUI (Section [CableUserGuide/AccessUm 4.2.1)], the above branch is linked
 in via the specified FCM configuration in the example job. In short, there is no need to ever come into
 contact with this ACCESS1.3 code.
 
