@@ -2,17 +2,18 @@
 
 # CABLE Workshop 2014
 
-The CABLE annual workshop was held on December 3rd at ANU, Canberra (Hales room in Jaeger 7 building on Mills Road, part of the Research School of Earth Sciences). The program included
+The CABLE annual workshop is scheduled for December 3rd at ANU, Canberra. The proposed program is
  *	CABLE update and technical briefing talks
- *	science talks
+ *	~6 science talks
  *	Two sessions focusing on sharing experience with and discussion of future directions for 
   * CABLE deficiencies and common problems (science or technical)
   * CABLE benchmarking
 
-The format for the 'deficiencies' and 'benchmarking' sessions was 1 slide input from as many people as possible, followed by discussion to progress ways to improve and benchmark CABLE.
+The format for the 'deficiencies' and 'benchmarking' sessions will be 1 slide input from as many people as possible, followed by discussion in small groups to progress ways to improve and benchmark CABLE.
 
+Please let rachel.law@csiro.au  know if you would like to present, attend in person or attend by video.
 
-Workshop presentations are attached and the workshop was [recorded](http://video.aarnet.edu.au/videos/video/1989/).
+The attached file has information about pre-workshop tasks, noting that the requested slides will be required by Monday November 24th.
 
 # Attachments
 
