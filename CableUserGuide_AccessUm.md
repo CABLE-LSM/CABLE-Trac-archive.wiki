@@ -2,13 +2,9 @@
 # 4 CABLE: ACCESS/UM
 
 In this section we discuss building CABLE as a library (Section [CableUserGuide/AccessUm 4.1]), linking it into the UM for ACCESS (Section
-[CableUserGuide/AccessUm 4.2]) and then running CABLE *online* (Section [CableUserGuide/AccessUm 4.3]) in this host. Alternatively, we provide
-pre-built libraries for CABLE in *CABLE-AUX/UM*. Should you choose to use such a library then you can start at Section [CableUserGuide/AccessUm 4.2].
-By default the library linked to your UM build will be that corresponding to the latest, stable version of
-CABLE. If you are building the CABLE library, we assume that you will be doing so for ACCESS, and on
-*vayu.nci.org.au*. We also provide an executable ACCESS1.3+CABLE binary, and corresponding UMUI job
-to run it.
-
+[CableUserGuide/AccessUm 4.2]) and then running CABLE *online* (Section [CableUserGuide/AccessUm 4.3]) in this host model. The *host* machine 
+is that server hosting the UMUI. The *target* machine is the machine on which you will be building and running ACCESS1.3 + CABLE (ACCESS1.3b).
+We assume that the host and target machines are *accessdev.nci.org.au* and *raijin.nci.org.au*, respectively. 
 ## 4.1 Building CABLE for the UM
 
 Having downloaded CABLE, go into the UM directory (*cd UM*/). Other than source code, this directory
@@ -59,11 +55,11 @@ CABLE affects approximately 40 files in the UM source code. These modifications 
 to allow for CABLE to operate with different vegetation types and number of soil levels to the MOSES
 land surface scheme, to pass CABLE variables through the UM’s input/output system (STASH), or to
 turn off calls to MOSES routines. This UM code is equivalent to that run in ACCESS1.3 CMIP5
-simulations (Bi et al., submitted to AMOJ), except for some changes to how CABLE is interfaced with
+simulations [Bi et al., AMOJ, 2013](http://www.bom.gov.au/amoj/docs/2013/bi1_hres.pdf), except for some changes to how CABLE is interfaced with
 the UM for CABLE-2.0 instead of CABLE-1.8. Note that this branch also contains the extended tracer
-code capabilities described in [Corbin and Law (2011)](http://www.cawcr.gov.au/publications/technicalreports/CTR_035.pdf).The source code appropriate for CABLE-2.0 is in the ACCESS UM repository at
+code capabilities described in [Corbin and Law (2011)](http://www.cawcr.gov.au/publications/technicalreports/CTR_035.pdf).The UM source code appropriate for CABLE-2.x on *raijin.nci.org.au* is in the ACCESS UM repository at
 
-  *https://access-svn.nci.org.au/svn/um/branches/pkg/Rel/ACCESS-1.3_CABLE-2.0/*
+  *https://access-svn.nci.org.au/svn/um/branches/pkg/Rel/ACCESS-1.3_CABLE-2.0_replacement/*
 
 For users intending to build ACCESS1.3+CABLE using the UMUI (Section [CableUserGuide/AccessUm 4.2.1)], the above branch is linked
 in via the specified FCM configuration in the example job. In short, there is no need to ever come into
@@ -180,4 +176,3 @@ Output from the STASH system is in a UM binary format. Conversion to netcdf is p
 xconv or a convsh script (although timeseries output needs to be handled differently). The ACCESS
 land surface modeling team has developed some tools for post-processing and plotting ACCESS output.
 Further information is available from [mailto:Lauren.Stevens@csiro.au Lauren.Stevens@csiro.au].
-
