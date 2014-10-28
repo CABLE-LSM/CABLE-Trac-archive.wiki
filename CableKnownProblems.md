@@ -17,4 +17,7 @@ This page is a place to post the CABLE problems that are reported by the CABLE u
 
 ### CABLE in ACCESS
 
- * There are currently issues with compiling the CABLE library on the raijin home file system (which are system related). The solution is to checkout and compile on /short (29/8/14)
+ * There are currently issues with compiling the CABLE library on the raijin home file system (which are system related). The solution is to checkout and compile on /short (29/8/14). This has been found to extend to other files on $HOME. *A workaround* should you experience this difficulty is to keep things on /short/$PROJECT/$USER and link to them from $HOME. **Note**, however that backups generally do not follow links. NCI is aware of the issue with $HOME and are working to resolve this.
+
+ * In standardising an ACCESS1.3b UMUI job for raijin/accesdev, we noted several instances where dereferencing $CABLE_AUX was problematic (This could be related to above issue). However, $HOME can always be properly dereferenced. Therefore the standardised UMUI job for ACCESS1.3b (vaheA) assumes your installation of *CABLE-AUX* is in your home directory. (i.e. $CABLE_AUX = $HOME)
+  
