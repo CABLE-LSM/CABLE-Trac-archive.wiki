@@ -74,29 +74,30 @@ machine as the UM. The CABLE library is otherwise foreign to the UM, and so the 
 needs to be specially configured to look for this library in the proper location. Unlike the GCOM
 libraries etc, the CABLE library is potentially subject to frequent change, by different users. Therefore,
 we can’t enforce a static location that is general to all users. However, each user can uniquely define a
-$ *CABLE_AUX* environment variable that can be used to set the path to their library, or indeed their
-installation of CABLE-AUX (Section [CableUserGuide/GettingCable 2.2]) generally. The CABLE library *($CABLE_AUX/UM/libcable.a)* can
-then be linked into the UM build. By default, *$CABLE_AUX/UM/libcable.a* is itself a symbolic link to a
-standard library we have built for CABLE2.0. This link will be moved and replaced by your own built
-library should you build CABLE. Please note that we use the *$CABLE_AUX* environment variable to
-derive necessary paths within some scripts as well.
+$*CABLE_AUX* environment variable that can be used to set the path to their library, or indeed their
+installation of CABLE-AUX (Section [CableUserGuide/GettingCable 2.2]) generally. [Note, ](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableKnownProblems#) 
+whilst standardising an ACCESS1.3b UMUI job for raijin/accesdev, we noted several instances where dereferencing 
+$CABLE_AUX was problematic. However, $HOME can always be properly dereferenced. Therefore the standardised 
+UMUI job for ACCESS1.3b assumes your installation of CABLE-AUX is in your home directory. (i.e. $CABLE_AUX = $HOME)
+
+The CABLE library *($CABLE_AUX/UM/libcable.a)* can
+then be linked into the UM build. Please note that we use the *$CABLE_AUX* environment variable to
+derive necessary paths within some scripts as well. 
 
 You will need to set the *$CABLE_AUX* environment variable for the shell you use on both the machine
-that you are running the UMUI (e.g. *accesscollab.nci.org.au, cherax.hpsc.csiro.au*) and also on the
-machine that you are building and running ACCESS (e.g. *vayu.nci.org.au).* Should you use *csh,* for
-example, then include in your .cshrc
+that you are running the UMUI (e.g. *accessdev.nci.org.au*) and also on the
+machine that you are building and running ACCESS (e.g. *raijin.nci.org.au).* Should you use *csh,* for
+example, then include in your .citric
 
   *setenv CABLE_AUX **PathToYourCABLE-AUXinstallation*** e.g. $HOME/CABLE-AUX
 
 Note: It is necessary to set the environment variable prior to launching UMUI. To use the default
-libraries (pointed to in the default *cable.nml*) or the default ACCESS1.3+CABLE job (described below),
-neither copying CABLE-AUX nor setting up these environment variables is necessary.
+libraries (pointed to in the default *cable.nml*) or the default ACCESS1.3b job (described below),
+neither copying CABLE-AUX nor setting up these environment variables should be necessary.
 
-We use *$CABLE_AUX* on the UMUI host in an over-ride file *(nci_libcable.ovr).* This over-ride file
-configures the UM+CABLE build and also appends the path of your CABLE library on the build/run
-machine to the necessary build scripts. This over-ride file and also a hand-edit file *(cable_handedits.ed)*
-are located in *~access/CABLE-AUX/UMUI,* on *accesscollab.nci.org.au* and *cherax.hpsc.csiro.au,* and
-pointed to in the default UMUI job *.* It is unlikely you will want to change these files. However, should
+The override file *(raijin_libcable.ovr),* configures the UM+CABLE build. The hand-edit file *(cable_handedits.ed),* 
+configures both build and run time behaviours for UM+CABLE. By default, the standardised UMUI job points to global override and handedit files.  
+It is unlikely you will want to change these files. However, should
 the need arise, or you are submitting UM jobs from another machine, these files are available in the
 *CABLE-AUX/UMUI* subdirectory. Note: You may need to reset some paths in the UMUI as well.
 
@@ -104,7 +105,7 @@ Irrespective of whether you are using a default job or not, you will need to set
 environment variable in *ksh* (in order to use the ‘top script’ described in Section [CableUserGuide/AccessUm 4.3]), on the machine that
 you are building and running ACCESS *.* Include in your .kshrc (or create this file if you do not have one)
 
-  *export CABLE_AUX=*'PathToYourCABLE-AUXinstallation'
+  *export CABLE_AUX=*'PathToYourCABLE-AUXinstallation
 
 Finally, once all hand-edits and over-rides are specified as stated above, *$CABLE_AUX* and .kshrc have
 been set, then you can simply process and submit your build job as you normally would.
@@ -112,53 +113,35 @@ been set, then you can simply process and submit your build job as you normally 
 
 ### 4.2.2 Example UMUI Jobs
 
-The provided example UMUI jobs are equivalent to merged CMIP5 build/run jobs, with modifications
-to accommodate CABLE-2.0. These can be obtained through the UMUI, by filtering the user *access* and
-then copying required jobs to your own account *.* On *accesscollab.nci.org.au* the experiment ID is *sabb.*
-We have provided example jobs to cover three scenarios. Users should only need to change their user
-ID, email, possibly the FCM extract directory, the DATAOUTPUT variable in window *Input/Output*
-*Control and Resources -&gt; Time Convention and SCRIPT environment variables,* and of course any non-
-standard paths which they have set. We have intentionally supplied single jobs to service both build
+An example, standard UMUI job is provided On *accessdev.nci.org.au*. The experiment ID is *vaheA.* 
+This job is equivalent to merged CMIP5 build/run jobs, with modifications
+to accommodate CABLE-2.x. We have intentionally supplied a single job to service both build
 and run functions. The default setting is to compile and then run.
 
-The first of these jobs *sabba,* is a run only job and is configured to use the executable
-*ACCESS1.3_CABLE2.0.exe* in *~access/CABLE-AUX/UM.* This executable was built using the default UM
-source code pointed to in the FCM configuration window, and also a pre-built CABLE library
-(*~access/CABLE-AUX/UM/libcable-2.0.a*) corresponding to tagged version CABLE-2.0 (trunk revision
-#287).
+*vaheA,* is intended for users to build their own code, either UM or CABLE, into
+the final executable. Should the user wish to use their own UM code, it is advised they first branch from
 
-The second job, *sabbb,* is intended for users who may wish to build their own UM code into the final
-executable. *sabbb* is configured to use the default CABLE library, *libcable.a,* in *~access/CABLE-AUX/UM.*
-In general, *~access/CABLE-AUX/UM/libcable.a* will correspond to the latest stable library compiled
-from a *tagged* version of CABLE. 
+ *https://access-svn.nci.org.au/svn/um/branches/pkg/Rel/ACCESS-1.3_CABLE-2.0_replacement/*
 
-The third example job, *sabbc,* is intended for users to build their own code, either UM or CABLE, into
-the final executable. Should the user wish to use their own UM code, they will need to edit the FCM
+and make their modifications in the new branch. Users will then need to edit the FCM
 configuration section in the UMUI to include a local working copy and/or their own branch in the UM
-repository. A user defined CABLE library is included in the build from *$CABLE_AUX/CABLE-AUX/UM/libcable.a*,
-where *$CABLE_AUX is* the path to your installation of CABLE-AUX (see Section [CableUserGuide/GettingCable 2.2]).
-Note however, that the CABLE-AUX/UM directory contains a link to the default CABLE library. This
-link will be replaced automatically by your own *libcable.a*, once it is successfully built.
+repository. The UM build process incorporates CABLE through *$CABLE_AUX/CABLE-AUX/UM/libcable.a*. 
+Pre-compiling *libcable.a* is discussed in preceding sections.
 
 ## 4.3 Running the UM with CABLE
 
-Running a UM job which uses CABLE is effectively the same as running any other UM job. In Section
-[CableUserGuide/AccessUm 4.2.2].we described the three example jobs provided. The first of these three jobs executes a pre-built
-binary and so is only a run job. The remaining two jobs can be used as either build or run jobs, and are
-by default set to “compile and the run”.
-
-The UMUI example jobs include a hand-edit file (cable_handedits.ed) which at runtime allows CABLE
-to operate with up to 17 tiles and 6 soil layer, for CABLE to pass variables back through the UM’s
-input/output system (STASH) and to switch CABLE on.
+Running a UM job which uses CABLE is effectively the same as running any other UM job.
+We have modified the UM’s input/output system (STASH) and provided the proper initialisation datasets 
+so that CABLE can operate with its familiar resolution of 17 tiles (11 PFTs, 4 Non-veg tiles, 2 spare tiles), 6 soil layers and 3 snow layers.
+The included hand-edit file (cable_handedits.ed) updates some runtime variables to this end.
 
 One of the very first things CABLE does is to look for its *namelist* file (*cable.nml*). This *namelist*
 configures many aspects of CABLE and is discussed in Section [CableUserGuide/Configuration 5.1.1].Note that the offline version of
 CABLE uses many more namelist options than the UM code. In the UM, a *top* script, *cable_start.sh*
 copies *cable.nml* in *$CABLE_AUX/CABLE-AUX/UM* into the UM run directory on start up, unless there is
 one there already. This allows users to be running multiple UM experiments concurrently with
-different CABLE configurations. Aside from model options, *cable.nml* specifies the path to essential
-input data. For the UM this is the vegetation and soil parameters, copies of which are provided in
-*CABLE-AUX/core/biogeophys*.
+different CABLE configurations. Aside from model options, *cable.nml* also specifies the path to essential
+input data such as PFT dependent vegetation parameters and soil type dependent soil parameters. 
 
 ## 4.4 CABLE output from ACCESS simulations
 
