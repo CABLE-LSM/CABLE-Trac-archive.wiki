@@ -6,7 +6,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2014
-
+ * Pipunic, R.C., Ryu, D., and Walker, J.P. (2014). Assessing near-surface soil moisture assimilation impacts on modelled root-zone moisture for an Australian agricultural landscape. In: Lakshmi V. (ed.), Remote sensing of the terrestrial water cycle, geophysical monograph series. USA, Wiley.
  * Le Quere, C., Moriarty, R., Andrew, RM et al. .Wang, YP...(2014) Global carbon budget 2014. Earths System Science Data Discuss, 6:1-90.
  * Prentice, IC, Liang, X, Medlyn, BE and Wang Y-P (2014). Reliable, robust and realistic: the three R’s of next-generation land surface modeling. Atmos. Chemn. Phys Discuss, 14:24811-24861.
  * De Kauwe, M, Kala, J., Lin, YS, Pitman, AJ, Medlyn, BE, Duursma, RA, Abramowitz, G, Wang, YP and Miralles, DG (2014) A test of an optimal stomatal conductance scheme within the CABLE land surface model. Geosci. Model Dev. Discuss, 7:6845-6891.
@@ -39,7 +39,6 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * [Haverd, V., Raupach, M.R., Briggs, P.R., Canadell, J.G., Davis, S.J., Law, R.M., Meyer, C.P., Peters, G.P., Pickett-Heaps, C. and Sherman, B., 2013. The Australian terrestrial carbon budget. Biogeosciences 10: 1-19.](http://www.biogeosciences.net/10/851/2013/bg-10-851-2013.html)
  * [Kowalczyk, EA, Stevens, L, Law, RM, Dix, M, Wang, YP, Harman, I, Haynes, K., Srbinovsky, J and Pak, B. (2013). The land surface model component of ACCESS: description and impact on the simulated surface climatology. Australian Meteorological and Oceanographic Journal. 63, 65-82.](http://www.bom.gov.au/amoj/papers.php?year=2013)
  * Lu, XJ, Wang, YP, Ziehn, T and Dai YJ (2013). An efficient method for global parameter sensitivity analysis and its applications to the Australian community land surface models (CABLE). Agricultural and Forest Meteorology, accepted.
- * Pipunic, R.C., Ryu, D., and Walker, J.P. (2014). Assessing near-surface soil moisture assimilation impacts on modelled root-zone moisture for an Australian agricultural landscape. In: Lakshmi V. (ed.), Remote sensing of the terrestrial water cycle, geophysical monograph series. USA, Wiley.
  * Pipunic, R.C., Walker, J.P., Western, A.W., and Trudinger, C.M. (2013). Assimilation of multiple data types for improved heat flux prediction: A one-dimensional field study. Remote Sensing of Environment, 136, 315-329.
  * Reich, PB, Roy, R., LU, XJ, Wang, YP and Jacek, O. (2013). Biogeographic variation in evergreen conifer needle longevity and impacts on boreal forest carbon cycle projections. Proceedings of the National Academy of Sciences of the USA, in press.
  * Vargas, R., Sonnentag, O., Abramowitz, G., Carrara, A., Chen, J. M., Ciais, P., Correia, A., Keenan, T., Kobayashi, H., Ourcival, J.-M., Papale, D., Pearson, D., Pereira, J. S., Piao, S., Rambal, S., Baldocchi, D. (2013) Drought conditions influence simulated ecosystem fluxes: a model-data meta-analysis for Mediterranean oak woodlands, Ecosystems, accepted January 2013, in press.
