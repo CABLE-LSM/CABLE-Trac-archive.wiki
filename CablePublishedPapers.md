@@ -6,6 +6,8 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers
 2014
+ * Dumedah, G, and Walker, J. P. 2014. Intercomparison of the JULES and CABLE land surface models through assimilation of remotely sensed soil moisture in southeast Australia. Advances in Water Resources, 74: 231–244, doi:10.1016/j.advwatres.2014.09.011. http://authors.elsevier.com/a/1Pv9-16J1mYoCS. 
+ * Dumedah, G, and Walker, J. P. 2014. Assessment of land surface model uncertainty: a crucial step towards the identification of model weaknesses. Journal of Hydrology, 519: 1474–1484, http://dx.doi.org/10.1016/j.jhydrol.2014.09.015.
  * Pipunic, R.C., Ryu, D., and Walker, J.P. (2014). Assessing near-surface soil moisture assimilation impacts on modelled root-zone moisture for an Australian agricultural landscape. In: Lakshmi V. (ed.), Remote sensing of the terrestrial water cycle, geophysical monograph series. USA, Wiley.
  * Le Quere, C., Moriarty, R., Andrew, RM et al. .Wang, YP...(2014) Global carbon budget 2014. Earths System Science Data Discuss, 6:1-90.
  * Prentice, IC, Liang, X, Medlyn, BE and Wang Y-P (2014). Reliable, robust and realistic: the three R’s of next-generation land surface modeling. Atmos. Chemn. Phys Discuss, 14:24811-24861.
