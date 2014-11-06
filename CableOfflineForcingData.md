@@ -44,4 +44,4 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
 
 ## Regional meteorological forcings
 ### 1.	BIOS2 Weather Generator
-  * This weather generator is designed to use various daily gridded data from the BoM and di-urnalize it. Details can be found in this paper 
+  * This weather generator is designed to use various daily gridded data from the BoM and di-urnalize it. Details can be found in this paper (http://www.biogeosciences.net/10/2011/2013/bg-10-2011-2013.html)
