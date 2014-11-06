@@ -46,5 +46,6 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
 ### 1.	BIOS2 Weather Generator
   * This weather generator is designed to use various daily gridded data from the BoM and di-urnalize it. Details can be found in this paper (http://www.biogeosciences.net/10/2011/2013/bg-10-2011-2013.html)
   * The di-urnalized data is not currently available for direct use in stand-alone offline CABLE, but the weather generation is available here (https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/metForcing/BIOS2-Weather-Generator).
-  * Users of this code should get in touch with Vanessa Haverd (Vanessa.Haverd@csiro.au)
+   * Please read the README on how to compile and use
+   * Users of this code should get in touch with Vanessa Haverd (Vanessa.Haverd@csiro.au)
 
