@@ -2,7 +2,7 @@
 
 # CABLE Workshop 2014
 
-The CABLE annual workshop is scheduled for December 3rd at ANU, Canberra. The proposed program is
+The CABLE annual workshop is scheduled for December 3rd at ANU, Canberra (Hales room in Jaeger 7 building on Mills Road, part of the Research School of Earth Sciences). The proposed program is
  *	CABLE update and technical briefing talks
  *	~6 science talks
  *	Two sessions focusing on sharing experience with and discussion of future directions for 
