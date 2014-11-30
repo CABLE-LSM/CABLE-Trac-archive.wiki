@@ -1,6 +1,6 @@
 ## 'In preparation' papers using CABLE
 
- * 
+ * Law et al., Implementation of the carbon cycle in the Australian Climate and Earth System Simulator, ACCESS-ESM1, for GMD
 
 ----
 
