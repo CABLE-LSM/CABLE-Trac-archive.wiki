@@ -6,7 +6,7 @@ Please help to keep them up to date. Add papers, technical reports and conferenc
 When the status of a paper changes, please move it from 'In preparation / Submitted' to 'Discussions' (if applicable) and 'Published' for the appropriate year. Please remember to  
 update any 'in press' to give the full citation and provide active links if possible.
 
- * Published papers split by year: [CablePublishedPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublishedPapers)
+ * Published journal papers split by year
   * 2014: [Published2014](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2014#)
   * 2013: [Published2013](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2013#)
   * 2012: [Published2012](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2012#)
