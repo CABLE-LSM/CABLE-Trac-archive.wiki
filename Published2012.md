@@ -1,8 +1,8 @@
-If you have authored a paper published in 2010 or earlier that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as
+If you have authored a paper published in 2012 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as
 * [http:ADDRESS_OF_PAPER PAPER_CITATION] NB. If you have an author with a capital within the 
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
-### 2012
+### Journal papers 2012
  * [Abramowitz, G., June 2012, Towards a public, standardized, diagnostic benchmarking system for land surface models, Geoscientific Model Development, 5, 819-827, doi:10.5194/gmd-5-819-2012.](http://www.geosci-model-dev.net/5/819/2012/gmd-5-819-2012.html)
  * [Avila, F., A.J. Pitman, M. Donat, L. Alexander, G. Abramowitz, February 2012, Climate model simulated changes in temperature extremes due to land cover change, J. Geophysical Research, Atmospheres, 117, D04108, doi:10.1029/2011JD016382.](http://www.agu.org/pubs/crossref/2012/2011JD016382.shtml)
  * [Bai, E., Houlton, BZ, Wang, YP. 2012. Isotopic identification of global nitrogen hotspots across natural terrestrial ecosystems.  Biogeosciences, 9:3287-3304, doi:10.5194/bg-9-3287-2012](http://www.biogeosciences.net/9/3287/2012/bg-9-3287-2012.html)
