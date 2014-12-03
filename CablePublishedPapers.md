@@ -1,3 +1,8 @@
+
+# This page has been retired. There are now separate pages for each year.
+# PLEASE DO NOT ADD PUBLICATIONS TO THIS PAGE.
+# Add to [Published2014](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2014#) or check [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications) for other appropriate links such as [CableDiscussions](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDiscussions).
+
 ## Published papers, technical reports and conference proceedings
 
 If you have authored a paper that uses CABLE and it is not on the list below, please add it (alphabetically by first author and please include publication month). If you would like to
