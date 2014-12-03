@@ -3,6 +3,7 @@ If you have authored a paper published in 2014 that uses CABLE and is not on the
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
 ### Journal papers 2014
+ * Wang, YP, Zhang, Q., Pitman, AJ and Dai YJ 2014. Nitrogen and phosphorous limitation reduces the effects of land use change on net atmosphere-land CO2 exchange. Environmental Research Letters. Accepted.
  * Soudzilovskaia, N, Douma, B, A, Akhmetzhanova, AA, van Bodegom, PM, Cornwell, WK, Moens, EJ, Treseder, KK. Tibbett, M, Wang, YP, Cornelissen, JHC (2014). Global patterns of plant root colonization intensity by mycorrhizal fungi explained by climate and soil chemistry, Global Ecology and Biogeography. Accepted. 
  * Dumedah, G, and Walker, J. P. 2014. Intercomparison of the JULES and CABLE land surface models through assimilation of remotely sensed soil moisture in southeast Australia. Advances in Water Resources, 74: 231–244, doi:10.1016/j.advwatres.2014.09.011. http://authors.elsevier.com/a/1Pv9-16J1mYoCS. 
  * Dumedah, G, and Walker, J. P. 2014. Assessment of land surface model uncertainty: a crucial step towards the identification of model weaknesses. Journal of Hydrology, 519: 1474–1484, http://dx.doi.org/10.1016/j.jhydrol.2014.09.015.
