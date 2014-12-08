@@ -18,6 +18,8 @@ below:
     There you can put 'CABLE' as the project, put in the 6-digit reference number and your surname
     before submitting. Later, you will receive your NCI identity in form of XXX### (i.e. 3 characters
     plus 3 digits) and your password separately.
+    ** Note that this NCI identity does not give you compute resource on any NCI machines;
+    you cannot login unless you have another NCI project that allows you to do so.
  
  2. Register as a CABLE user by completing the registration form, available at
     http://www.cawcr.gov.au/projects/access/cable/index.php
@@ -44,6 +46,8 @@ the repository.
 
 
 # 2.1 Using svn to download CABLE from the repository
+
+** N.B. The following procedures can be performed on your own machines/servers especially when you do not have compute resource on the NCI system.
 
 The CABLE repository uses *Subversion (svn)* version control software. For excellent and reliable
 information see the developer’s documentation at http://svnbook.red-bean.com/. Be sure to get the
