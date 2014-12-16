@@ -7,4 +7,5 @@ Please consider using the following formatting:
 
 
  * [Rachel Law, 18/11/13] [WorkshopAction](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/WorkshopAction) lists the action items from the working groups at the CABLE workshop, November 2013.
+ * [Rachel Law, 17/12/14] [EvapIssue](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/EvapIssue) summarises discussion at the 2014 CABLE workshop on a CABLE deficiency related to evaporation.
 ----
