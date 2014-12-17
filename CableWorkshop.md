@@ -12,7 +12,7 @@ The CABLE annual workshop was held on December 3rd at ANU, Canberra (Hales room 
 The format for the 'deficiencies' and 'benchmarking' sessions was 1 slide input from as many people as possible, followed by discussion to progress ways to improve and benchmark CABLE.
 
 
-Workshop presentations are attached.
+Workshop presentations are attached and the workshop was [recorded](http://video.aarnet.edu.au/videos/video/1989/).
 
 # Attachments
 
