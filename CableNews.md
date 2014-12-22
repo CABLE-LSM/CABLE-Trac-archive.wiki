@@ -21,7 +21,7 @@ Thank you to everyone for your contributions to the CABLE community this year.  
  * we had listed 21 publications using CABLE for 2014 ([Published2014](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2014#)) with 4 more in the Discussion section of journals (CableDiscussions)
  * the CABLE user guide was converted to wiki pages for easier updating and version control (CableUserGuide) 
  * work began on sharing CABLE datasets through a common area at NCI (CableData) 
- * CABLE work was shared through 3 video conferences and the annual workshop
+ * CABLE work was shared through 3 video conferences ([CablePresentations2014](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2014#))and the annual workshop (CableWorkshop)
 
 ----
 
