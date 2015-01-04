@@ -4,7 +4,7 @@ Attached are the most recent versions of all CABLE documentation including the
 
  * [CableUserGuide User guide]
  * Coding standard and code template
- * Guidelines for the use and development of CABLE
+ * [DevelopmentGuidelines Guidelines for the use and development of CABLE]
 
 If you have any comments on these documents, especially any ideas for improving the user guide, please add your comments to [UserGuideFeedback](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/UserGuideFeedback). Realistically there will be a delay between initial identification of an issue (potentially) requiring further documentation, and that documentation being appropriately edited. For up to the minute, proposed edits to the User Guide, Developers Guide, or some other documentation please see [BleedingEdgeNews](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BleedingEdgeNews).
 
