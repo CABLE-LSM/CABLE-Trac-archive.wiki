@@ -1,10 +1,39 @@
 
 # 4 CABLE: ACCESS/UM
 
-In this section we discuss building CABLE as a library (Section [CableUserGuide/AccessUm 4.1]), linking it into the UM for ACCESS (Section
-[CableUserGuide/AccessUm 4.2]) and then running CABLE *online* (Section [CableUserGuide/AccessUm 4.3]) in this host model. The *host* machine 
-is that server hosting the UMUI. The *target* machine is the machine on which you will be building and running ACCESS1.3 + CABLE (ACCESS1.3b).
-We assume that the host and target machines are *accessdev.nci.org.au* and *raijin.nci.org.au*, respectively. 
+In this section we discuss building and then running CABLE *online* as the land-surface model (LSM) in the UM. 
+Specifically we discuss [ACCESS](https://trac.nci.org.au/trac/access/) model versions of UM+CABLE.
+Here we assume that the host and target machines are*accessdev.nci.org.au* (*accessdev*) and *raijin.nci.org.au* (*raijin*), respectively.
+
+There are currently four variants of the UM+CABLE version of the ACCESS model. These are listed in the table below along with paths to UM source code for each model, and for CABLE source code the applicable revision in the *trunk*.  
+The paths to the UM source code are relative to the root of the repository. This is
+*"https://access-svn.nci.org.au/svn/um"*.
+The CABLE trunk can be found at 
+*"https://trac.nci.org.au/svn/cable/trunk"*.
+Distinct from CABLE-2.0 versions of the UM+CABLE, in the ACCESS1.3 model CABLE (approx. version 1.8) is integrated into the UM source code. 
+ACCESS1.3 is included in the table for completeness but is not discussed further here.
+Similarly, ACCESS2.0 is included in the table although is still under development and is not discussed further.
+Finally, we also include in the table example UMUI jobs for each model.
+
+```
+#!html
+<table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
+    <tbody>
+    <tr><th>Model</th> <th>UM</th> <th>CABLE</th> <th>UMUI</th></tr>
+    <tr><td>ACCESS1.3</td> <td>^branches/pkg/Rel/ACCESS1.3</td> <td>NA</td> <td>vagzB, vagzA</td></tr>
+    <tr><td>ACCESS1.3b</td> <td>^branches/pkg/Rel/ACCESS-1.3_CABLE-2.0_replacement</td> <td>797</td> <td>vaheA</td></tr>
+    <tr><td>ACCESS1.4</td> <td>^branches/pkg/Rel/ACCESS-1.4</td> <td>8122</td> <td>vaheB</td></tr>
+    <tr><td>ACCESS2.0</td> <td>TBA</td> <td>TBA</td> <td>TBA</td></tr>
+     </tbody>
+</table>
+```
+
+
+In this section we discuss building CABLE as a library (Section [CableUserGuide/AccessUm 4.1]), linking it into the UM (Section
+[CableUserGuide/AccessUm 4.2]) and then running CABLE *online* (Section [CableUserGuide/AccessUm 4.3]) as the LSM in the UM. 
+This discussion pplies to versions ACCESS1.3b and ACCESS1.4.
+
+
 ## 4.1 Building CABLE for the UM
 
 Having downloaded CABLE, go into the UM directory (*cd UM*/). Other than source code, this directory
@@ -12,7 +41,7 @@ contains a Makefile (*Makefile_CABLE-UM*), and an executable build script (*buil
 
 The first step in the CABLE build process is to determine what Fortran compiler you use and what
 compile flags to prepend to the build, and the location of netcdf files to be linked. This is automatic for 
-*raijin.nci.org.au* which is where most/all ACCESS+CABLE jobs are currently being run. Otherwise
+*raijin* which is where most/all ACCESS+CABLE jobs are currently being run. Otherwise
 *build.ksh* will prompt you for these details, and if you so choose, will save these details to the script. If
 this is a machine that you believe CABLE should support for all users then please email us at
 *[mailto:cable_help@nf.nci.org.au cable_help@nf.nci.org.au]* and we will make the changes permanent. Remember that you will need to checkout and build the CABLE code on the machine that you intend to run the model on, even if you
@@ -57,14 +86,14 @@ to allow for CABLE to operate with different vegetation types and number of soil
 land surface scheme, to pass CABLE variables through the UM’s input/output system (STASH), or to
 turn off calls to MOSES routines. This UM code is equivalent to that run in ACCESS1.3 CMIP5
 simulations [Bi et al., AMOJ, 2013](http://www.bom.gov.au/amoj/docs/2013/bi1_hres.pdf), except for some changes to how CABLE is interfaced with
-the UM for CABLE-2.0 instead of CABLE-1.8. Note that this branch also contains the extended tracer
-code capabilities described in [Corbin and Law (2011)](http://www.cawcr.gov.au/publications/technicalreports/CTR_035.pdf).The UM source code appropriate for CABLE-2.x on *raijin.nci.org.au* is in the ACCESS UM repository at
+the UM for CABLE-2.0 instead of CABLE-1.8. Note that these branches also contain the extended tracer
+code capabilities described in [Corbin and Law (2011)](http://www.cawcr.gov.au/publications/technicalreports/CTR_035.pdf).The UM source code appropriate for ACCESS models can be found in the UM repository.
+Specific paths are detailed in the above table.
 
-  *https://access-svn.nci.org.au/svn/um/branches/pkg/Rel/ACCESS-1.3_CABLE-2.0_replacement/*
-
-For users intending to build ACCESS1.3b using the UMUI (Section [CableUserGuide/AccessUm 4.2.1)], the above branch is linked
-in via the specified FCM configuration in the example job. In short, there is no need to ever come into
-contact with this ACCESS1.3 code.
+For users intending to build ACCESS1.3b or ACCESS1.4, using the UMUI (Section [CableUserGuide/AccessUm 4.2.1)], the UM branches are linked
+in via the specified FCM configuration in the example jobs. 
+In short, there is no need to ever come into
+contact with this UM code.
 
 ### 4.2.1 The UMUI, $CABLE_AUX and .kshrc
 
@@ -78,22 +107,20 @@ $*CABLE_AUX* environment variable that can be used to set the path to their libr
 installation of CABLE-AUX (Section [CableUserGuide/GettingCable 2.2]) generally. [Note, ](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableKnownProblems#) 
 whilst standardising an ACCESS1.3b UMUI job for raijin/accesdev, we noted several instances where dereferencing 
 $CABLE_AUX was problematic. However, $HOME can always be properly dereferenced. Therefore the standardised 
-UMUI job for ACCESS1.3b assumes your installation of CABLE-AUX is in your home directory. (i.e. $CABLE_AUX = $HOME)
+UMUI jobs for ACCESS1.3b and ACCESS1.4 assume your installation of CABLE-AUX is in your home directory. (i.e. $CABLE_AUX = $HOME)
 
 The CABLE library *($CABLE_AUX/UM/libcable.a)* can
 then be linked into the UM build. Please note that we use the *$CABLE_AUX* environment variable to
 derive necessary paths within some scripts as well. 
 
 You will need to set the *$CABLE_AUX* environment variable for the shell you use on both the machine
-that you are running the UMUI (e.g. *accessdev.nci.org.au*) and also on the
-machine that you are building and running ACCESS (e.g. *raijin.nci.org.au).* Should you use *csh,* for
+that you are running the UMUI (e.g. *accessdev*) and also on the
+machine that you are building and running ACCESS (e.g. *raijin).* Should you use *csh,* for
 example, then include in your .citric
 
   *setenv CABLE_AUX **PathToYourCABLE-AUXinstallation*** e.g. $HOME/CABLE-AUX
 
-Note: It is necessary to set the environment variable prior to launching UMUI. To use the default
-libraries (pointed to in the default *cable.nml*) or the default ACCESS1.3b job (described below),
-neither copying CABLE-AUX nor setting up these environment variables should be necessary.
+Note: It is necessary to set the environment variable prior to launching UMUI. 
 
 The override file *(raijin_libcable.ovr),* configures the UM+CABLE build. The hand-edit file *(cable_handedits.ed),* 
 configures both build and run time behaviours for UM+CABLE. By default, the standardised UMUI job points to global override and handedit files.  
@@ -113,16 +140,13 @@ been set, then you can simply process and submit your build job as you normally 
 
 ### 4.2.2 Example UMUI Jobs
 
-An example, standard UMUI job is provided On *accessdev.nci.org.au*. The experiment ID is *vaheA.* 
+Example, standard UMUI jobs are provided for ACCESS1.3b and ACCESS1.4 on *accessdev*. The experiment IDs are *vaheA*, and *vaheB*, respectively. 
 This job is equivalent to merged CMIP5 build/run jobs, with modifications
 to accommodate CABLE-2.x. We have intentionally supplied a single job to service both build
 and run functions. The default setting is to compile and then run.
 
-*vaheA,* is intended for users to build their own code, either UM or CABLE, into
-the final executable. Should the user wish to use their own UM code, it is advised they first branch from
-
- *https://access-svn.nci.org.au/svn/um/branches/pkg/Rel/ACCESS-1.3_CABLE-2.0_replacement/*
-
+*vaheA* and *vaheB*, are intended for users to build their own code, either UM or CABLE, into
+the final executable. Should the user wish to use their own UM code, it is advised they first branch from corresponding paths identified in the above table, 
 and make their modifications in the new branch. Users will then need to edit the FCM
 configuration section in the UMUI to include a local working copy and/or their own branch in the UM
 repository. The UM build process incorporates CABLE through *$CABLE_AUX/CABLE-AUX/UM/libcable.a*. 
