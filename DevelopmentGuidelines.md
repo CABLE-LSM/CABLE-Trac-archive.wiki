@@ -58,6 +58,10 @@ they are also expected to:
  * Share  repository  development  branches  with  other  developers  with  whom  they  are  working.  Groups
    formed  in  this  way  would  need  to  establish  their  own  protocols  for  committing  changes  to  a  shared
    branch.
+ * In the first instance all developments to the source code should be made switchable. Thereby with the switch 
+   turned off, the model should reproduce exactly the same results as the base revision. This is a pre-requisite of
+   any development being pushed to the trunk. This is discussed further [BasicTrunkTestIntro here]. In time, these 
+   switches may be removed.
  * Only anticipate updates to the repository trunk after the submission and testing procedure  in Section 4
    is  complete,  coding  standards  have  been  met  and  the  update  has  been  approved  by  the  CABLE  code
    committee.  Code  submissions  for  committee  consideration  should  be  made  through  the  ticketing
@@ -184,5 +188,4 @@ rigorous testing unless they become the default option in a tagged release of CA
     </tbody>
 </table>
 ```
-
 
