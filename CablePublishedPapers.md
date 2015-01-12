@@ -10,10 +10,12 @@ add a hyperlink for any of your papers, follow the example of those that already
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
 ### Journal papers
+2015
+ * Wang, YP, Zhang, Q., Pitman, AJ and Dai YJ 2015. Nitrogen and phosphorous limitation reduces the effects of land use change on net atmosphere-land CO2 exchange. Environmental Research Letters. Accepted. 
+ * Soudzilovskaia, N, Douma, B, A, Akhmetzhanova, AA, van Bodegom, PM, Cornwell, WK, Moens, EJ, Treseder, KK. Tibbett, M, Wang, YP, Cornelissen, JHC (2015). Global patterns of plant root colonization intensity by mycorrhizal fungi explained by climate and soil chemistry, Global Ecology and Biogeography. Accepted.
+ * Huang, M., Piao, SL, Sun, Y., Ciais, P., Cheng, L., Mao, JF, Poulter, B, Shi, XY, Zeng, Z, Wang, YP, (2015). Change in terrestrial ecosystem water-use efficiency over the last three decades. Global Change Biology, accepted.
 2014
- * Wang, YP, Zhang, Q., Pitman, AJ and Dai YJ 2014. Nitrogen and phosphorous limitation reduces the effects of land use change on net atmosphere-land CO2 exchange. Environmental Research Letters. Accepted. 
- * Soudzilovskaia, N, Douma, B, A, Akhmetzhanova, AA, van Bodegom, PM, Cornwell, WK, Moens, EJ, Treseder, KK. Tibbett, M, Wang, YP, Cornelissen, JHC (2014). Global patterns of plant root colonization intensity by mycorrhizal fungi explained by climate and soil chemistry, Global Ecology and Biogeography. Accepted. 
- * Dumedah, G, and Walker, J. P. 2014. Intercomparison of the JULES and CABLE land surface models through assimilation of remotely sensed soil moisture in southeast Australia. Advances in Water Resources, 74: 231–244, doi:10.1016/j.advwatres.2014.09.011. http://authors.elsevier.com/a/1Pv9-16J1mYoCS. 
+  * Dumedah, G, and Walker, J. P. 2014. Intercomparison of the JULES and CABLE land surface models through assimilation of remotely sensed soil moisture in southeast Australia. Advances in Water Resources, 74: 231–244, doi:10.1016/j.advwatres.2014.09.011. http://authors.elsevier.com/a/1Pv9-16J1mYoCS. 
  * Dumedah, G, and Walker, J. P. 2014. Assessment of land surface model uncertainty: a crucial step towards the identification of model weaknesses. Journal of Hydrology, 519: 1474–1484, http://dx.doi.org/10.1016/j.jhydrol.2014.09.015.
  * Pipunic, R.C., Ryu, D., and Walker, J.P. (2014). Assessing near-surface soil moisture assimilation impacts on modelled root-zone moisture for an Australian agricultural landscape. In: Lakshmi V. (ed.), Remote sensing of the terrestrial water cycle, geophysical monograph series. USA, Wiley.
  * Le Quere, C., Moriarty, R., Andrew, RM et al. .Wang, YP...(2014) Global carbon budget 2014. Earths System Science Data Discuss, 6:1-90.
