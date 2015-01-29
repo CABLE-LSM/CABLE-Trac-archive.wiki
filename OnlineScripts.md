@@ -10,7 +10,7 @@
 
    * [UMPLOT](https://trac.nci.org.au/trac/cable/browser/branches/Users/lxs599/umplot): A post-processing and plotting tool. 
  
-    Documentation: See Attached. 
+    [Documentation](https://trac.nci.org.au/trac/cable/wiki/OnlineScripts/Umplot_User_Guide.doc) 
 
     Author & Contact: Lauren Stevens, CSIRO.
 
