@@ -4,7 +4,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
 
 ### Journal papers 2015
 
- * De Kauwe, M, Kala, J., Lin, YS, Pitman, AJ, Medlyn, BE, Duursma, RA, Abramowitz, G, Wang, YP and Miralles, DG (2015) A test of an optimal stomatal conductance scheme within the CABLE land surface model. Geosci. Model Dev. 8:431-452..
+ * [De Kauwe, M, Kala, J., Lin, YS, Pitman, AJ, Medlyn, BE, Duursma, RA, Abramowitz, G, Wang, YP and Miralles, DG (2015) A test of an optimal stomatal conductance scheme within the CABLE land surface model. Geosci. Model Dev. 8:431-452.](http://www.geosci-model-dev.net/8/431/2015/gmd-8-431-2015.html)
  * Medlyn, BE, Zaehle, S, De Kauwe, MG, Walker, AP, Dietze, MC, Hanson, P, Hickler, T., Jain, A, Parton, W, Prentice, IC, Wang, S, Wang YP, Weng, E, Iversen, CM, McCathy, H, Warren, J, Oren, R and Norby, R. (2015). Using ecosystem experiments to improve vegetation models. Nature Climate Change, accepted.
 
 ----
