@@ -83,6 +83,24 @@ Please refer to any basic SVN tutorial on how to use svn.
  * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au), Paola Petrelli (Paola.Petrelli@utas.edu.au)
  * Scripts: ** This data-set has not yet been converted to be CF compliant**
 
+
+### 2. EraLand
+ * Location: 
+```
+/g/data1/ua8/erai/netcdf/land/fullres/sub-daily/
+```
+
+ * [Online Documentation](http://www.ecmwf.int/en/research/climate-reanalysis/era-interim/land)
+ * Description: ERA-Interim/Land is a global reanalysis of land-surface parameters from 1979-2010 at 80 km spatial resolution. It was produced with a recent version of the HTESSEL land-surface model using atmospheric forcing from ERA-Interim, with precipitation adjustments based on GPCP v2.1.   
+ * Format: netCDF-4 (you can run ncdump -k on the files if you wish to double-check)
+ * Spatial resolution: 1979-2010
+ * Temporal resolution: 80 km
+ * How to cite:
+   * Balsamo, G., Albergel, C., Beljaars, A., Boussetta, S., Brun, E., Cloke, H., Dee, D., Dutra, E., Muñoz-Sabater, J., Pappenberger, F., de Rosnay, P., Stockdale, T., and Vitart, F.: ERA-Interim/Land: a global land surface reanalysis data set, Hydrol. Earth Syst. Sci., 19, 389-407, doi:10.5194/hess-19-389-2015. 2015. http://www.hydrol-earth-syst-sci.net/19/389/2015/hess-19-389-2015.html
+   * C. Albergel, W. Dorigo, R. H. Reichle, G. Balsamo, P. de Rosnay, J. Muñoz-Sabater, L. Isaksen, R. de Jeu and W. Wagner: Skill and Global Trend Analysis of Soil Moisture from Reanalyses and Microwave Remote Sensing. J. Hydrometeor, 14, 1259–1277, doi:10.1175/JHM-D-12-0161.1, 2013.
+ * Contact person: Jatin Kala (Jatin.Kala.JK@gmail.com or J.Kala@unsw.edu.au) and Paola Petrelli (Paola.Petrelli@utas.edu.au)
+ * Scripts:
+
 ## Leaf Area Index (LAI) datasets
 ### 1. YUAN LAI
  * Location: 
