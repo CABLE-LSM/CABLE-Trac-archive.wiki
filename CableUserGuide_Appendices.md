@@ -66,10 +66,10 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> <td>css</td>
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> <td>hyds</td>
+            <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> <td>rhosoil</td>
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> <td>rhosoil</td>
+            <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> <td>hyds</td>
         </tr>
         <tr>
             <td>real</td> <td>(mp)</td> <td>3</td> <td>300 - 3000</td> <td>soil bulk density</td> <td>kg/m</td>
@@ -564,4 +564,3 @@ y = INT((landGrid(j)-1)/xdimsize)
 x = landGrid(j) - y * xdimsize
 y=y+1
 ```
-
