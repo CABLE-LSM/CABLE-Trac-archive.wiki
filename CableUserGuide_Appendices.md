@@ -60,10 +60,10 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>real</td> <td>(mp,ms)</td> <td>-</td> <td>0 - 1</td> <td>fraction of root in each soil layer</td> <td>albsoil</td>
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> <td>bch</td>
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> <td>css</td>
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> <td>css</td>
+            <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> <td>bch</td>
         </tr>
         <tr>
             <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> <td>rhosoil</td>
