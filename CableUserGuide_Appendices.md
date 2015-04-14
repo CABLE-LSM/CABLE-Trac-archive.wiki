@@ -54,25 +54,25 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>silt</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>fraction of soil which is silt</td>
         </tr>
         <tr>
-            <td>zse</td> <td>real</td> <td>(mp,ms)</td> <td>m</td> <td>currently fixed thickness of each soil layer</td> <td>froot</td>
+            <td>zse</td> <td>real</td> <td>(mp,ms)</td> <td>m</td> <td> </td> <td>currently fixed thickness of each soil layer</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp,ms)</td> <td>-</td> <td>0 - 1</td> <td>fraction of root in each soil layer</td> <td>albsoil</td>
+            <td>froot</td> <td>real</td> <td>(mp,ms)</td> <td>-</td> <td>0 - 1</td> <td>fraction of root in each soil layer</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> <td>css</td>
+            <td>albsoil</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> <td>bch</td>
+            <td>bch</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> <td>rhosoil</td>
+            <td>css</td> <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> <td>hyds</td>
+            <td>hyds</td> <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>3</td> <td>300 - 3000</td> <td>soil bulk density</td> <td>kg/m</td>
+            <td>rhosoil</td> <td>real</td> <td>(mp)</td> <td>kg/m3</td> <td>300 - 3000</td> <td>soil bulk density</td> 
         </tr>
         <tr>
             <td>sfc</td> <td>real</td> <td>(mp)</td> <td>m3/m3</td> <td>0.1 – 0.5</td> <td>vol H2O @ field capacity</td>
@@ -90,52 +90,52 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>iveg</td> <td>int</td> <td>(mp)</td> <td>-</td> <td>1- 30</td> <td>Vegetation type</td>
         </tr>
         <tr>
-            <td>meth</td> <td>int</td> <td>(mp)</td> <td>-</td> <td>currently fixed method for calculation of canopy fluxes and temp</td> <td>canst1</td>
+            <td>meth</td> <td>int</td> <td>(mp)</td> <td>-</td> <td> </td> <td>currently fixed method for calculation of canopy fluxes and temp</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>mm/LAI</td> <td>0.05 - 0.15</td> <td>max intercepted water by canopy</td> <td>dleaf</td>
+            <td>canst1</td> <td>real</td> <td>(mp)</td> <td>mm/LAI</td> <td>0.05 - 0.15</td> <td>max intercepted water by canopy</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>m</td> <td>0.005 - 0.4</td> <td>characteristic length of leaf, calculated from leaf width and length</td> <td>ejmax</td>
+            <td>dleaf</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>0.005 - 0.4</td> <td>characteristic length of leaf, calculated from leaf width and length</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>1e-5 - 3e-4</td> <td>max pot. electron transport rate top leaf, currently double the assigned value of vcmax</td> <td>frac4</td>
+            <td>ejmax</td> <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>1e-5 - 3e-4</td> <td>max pot. electron transport rate top leaf, currently double the assigned value of vcmax</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>fraction of c4 plants</td> <td>hc</td>
+            <td>frac4</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>fraction of c4 plants</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>m</td> <td>0 - 100</td> <td>height of canopy</td> <td>shelrb</td>
+            <td>hc</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>0 - 100</td> <td>height of canopy</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>1 – 3</td> <td>sheltering factor</td> <td>vbeta</td>
+            <td>shelrb</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1 – 3</td> <td>sheltering factor</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>1- 20</td> <td>stomatal sensitivity to soil water</td> <td>vcmax</td>
+            <td>vbeta</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1- 20</td> <td>stomatal sensitivity to soil water</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>5e-6 - 1.5e-4</td> <td>maximum RuBP carboxylation rate top leaf</td> <td>xfang</td>
+            <td>vcmax</td> <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>5e-6 - 1.5e-4</td> <td>maximum RuBP carboxylation rate top leaf</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>-1.0 - 0.5</td> <td>leaf angle parameter</td> <td>ratecp</td>
+            <td>xfang</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>-1.0 - 0.5</td> <td>leaf angle parameter</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp,3)</td> <td>1/year</td> <td>0.01 – 3</td> <td>plant carbon pool rate constant</td> <td>ratecs</td>
+            <td>ratecp</td> <td>real</td> <td>(mp,3)</td> <td>1/year</td> <td>0.01 – 3</td> <td>plant carbon pool rate constant</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp,2)</td> <td>1/year</td> <td>0.01 – 3</td> <td>soil carbon pool rate constant</td> <td>rp20</td>
+            <td>ratecs</td> <td>real</td> <td>(mp,2)</td> <td>1/year</td> <td>0.01 – 3</td> <td>soil carbon pool rate constant</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>plant respiration scaler</td> <td>rpcoef</td>
+            <td>rp20</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>plant respiration scaler</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>1/C</td> <td>0.05-1.5</td> <td>temperature coef for non-leaf plant respiration</td> <td>rs20/vegcf</td>
+            <td>rpcoef</td> <td>real</td> <td>(mp)</td> <td>1/C</td> <td>0.05-1.5</td> <td>temperature coef for non-leaf plant respiration</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>can be used [soil respiration scaler]</td> <td>za</td>
+            <td>rs20/vegcf</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 -10</td> <td>can be used [soil respiration scaler]</td> 
         </tr>
         <tr>
-            <td>real</td> <td>(mp)</td> <td>m</td> <td>1-150</td> <td>reference height/measurement height/lowest level of atmospheric model</td> 
+            <td>za</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>1-150</td> <td>reference height/measurement height/lowest level of atmospheric model</td> 
         </tr>
     </tbody>
 </table>
