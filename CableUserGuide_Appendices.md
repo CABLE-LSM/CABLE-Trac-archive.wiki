@@ -283,52 +283,37 @@ reason.
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr>
-        <th colspan="2">Section &amp; Item</th> <th colspan="2">Section &amp; Item</th> <th>STASH Description</th> <th>CABLE Variable</th>
+        <th colspan="2">Section &amp; Item</th> <th colspan="2">Section &amp; Item</th> <th>STASH Description</th> <th>CABLE Variable</th> <th>STASH Name</th>
     </tr>
     <tr>
-        <td>0</td> <td>301-306</td> <td>3</td> <td>141-146</td> <td>SOIL LAYER 1-6 TEMP ON TILES</td> <td>ssnow%tgg</td>
+        <td>0</td> <td>301-306</td> <td>3</td> <td>141-146</td> <td>SOIL LAYER 1-6 TEMP ON TILES</td> <td>ssnow%tgg</td> <td>temp_5 to temp_10</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>SOIL MOISTURE LAYER 1-6</td> <td>&nbsp;</td>
+        <td>0</td> <td>307-312</td> <td>3</td> <td>147-152</td> <td>SOIL MOISTURE LAYER 1-6 (ON TILES)</td> <td>ssnow%wb</td> <td>temp_11 to temp_16</td>
     </tr>
     <tr>
-        <td>0</td> <td>307-312</td> <td>3</td> <td>147-152</td> <td>(ON TILES)</td> <td>ssnow%wb</td>
+        <td>0</td> <td>313-318</td> <td>3</td> <td>153-158</td> <td>FROZEN SOIL MOIST FRAC LYR 1-6 (TILES)</td> <td>ssnow%wbice</td> <td>temp_17 to temp_22</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>FROZEN SOIL MOIST FRAC LYR 1-6</td> <td>&nbsp;</td>
+        <td>0</td> <td>323-325</td> <td>3</td> <td>165-167</td> <td>SNOW TEMPERATURE LAYER 1-3 (ON TILES)</td> <td>ssnow%tggsn</td> <td>temp_29 to temp_31</td>
     </tr>
     <tr>
-        <td>0</td> <td>313-318</td> <td>3</td> <td>153-158</td> <td>(TILES)</td> <td>ssnow%wbice</td>
+        <td>0</td> <td>326-328</td> <td>3</td> <td>168-170</td> <td>SNOW DENSITY LAYER 1-3 (ON TILES)</td> <td>ssnow%ssdn</td> <td>temp_32 to temp_34</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>SNOW TEMPERATURE LAYER 1-3</td> <td>&nbsp;</td>
+        <td>0</td> <td>329</td> <td>3</td> <td>171</td> <td>SNOW MEAN DENSITY (ON TILES)</td> <td>ssnow%ssdnn</td> <td>temp_35</td>
     </tr>
     <tr>
-        <td>0</td> <td>323-325</td> <td>3</td> <td>165-167</td> <td>(ON TILES)</td> <td>ssnow%tggsn</td>
+        <td>0</td> <td>330</td> <td>3</td> <td>172</td> <td>SNOW AGE (ON TILES)</td> <td>ssnow%snage</td> <td>temp_36</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>SNOW DENSITY LAYER 1-3</td> <td>&nbsp;</td>
+        <td>0</td> <td>331</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>FLAG FOR 3 LEVEL SNOW SCHEME (ON TILES)</td> <td>ssnow%isflag</td>
     </tr>
     <tr>
-        <td>0</td> <td>326-328</td> <td>3</td> <td>168-170</td> <td>(ON TILES)</td> <td>ssnow%ssdn</td>
+        <td>0</td> <td>332-334</td> <td>3</td> <td>159-161</td> <td>SNOW DEPTH LAYER 1-3 (ON TILES)</td> <td>ssnow%sdepth</td> <td>temp_23 to temp_25</td>
     </tr>
     <tr>
-        <td>0</td> <td>329</td> <td>3</td> <td>171</td> <td>SNOW MEAN DENSITY (ON TILES)</td> <td>ssnow%ssdnn</td>
-    </tr>
-    <tr>
-        <td>0</td> <td>330</td> <td>3</td> <td>172</td> <td>SNOW AGE (ON TILES)</td> <td>ssnow%snage</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>FLAG FOR 3 LEVEL SNOW SCHEME</td> <td>&nbsp;</td>
-    </tr>
-    <tr>
-        <td>0</td> <td>331</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>(ON TILES)</td> <td>ssnow%isflag</td>
-    </tr>
-    <tr>
-        <td>0</td> <td>332-334</td> <td>3</td> <td>159-161</td> <td>SNOW DEPTH LAYER 1-3 (ON TILES)</td> <td>ssnow%sdepth</td>
-    </tr>
-    <tr>
-        <td>0</td> <td>335-337</td> <td>3</td> <td>162-164</td> <td>SNOW MASS LAYER 1-3 (ON TILES)</td> <td>ssnow%smass</td>
+        <td>0</td> <td>335-337</td> <td>3</td> <td>162-164</td> <td>SNOW MASS LAYER 1-3 (ON TILES)</td> <td>ssnow%smass</td> <td>temp_26 to temp_28</td>
     </tr>
     <tr>
         <td>0</td> <td>24</td> <td>3</td> <td>24</td> <td>Surface Temperature After Timestep</td> <td>rad%trad</td>
@@ -478,19 +463,16 @@ reason.
         <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>205</td> <td>Sub-Sfc Runoff Amt:Land Mn kg/m2/ts</td> <td>ssnow%rnof2</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>209</td> <td>Canopy Water Content</td> <td>canopy%cansto</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>209</td> <td>Canopy Water Content</td> <td>canopy%cansto</td> <td>field271</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>223</td> <td>Soil Moisture Content in a Layer</td> <td>ssnow%wb</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>223</td> <td>Soil Moisture Content in a Layer</td> <td>ssnow%wb</td> <td>sm</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>225</td> <td>Deep Soil Temp after Hydrology degk</td> <td>ssnow%tgg</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>225</td> <td>Deep Soil Temp after Hydrology degk</td> <td>ssnow%tgg</td> <td>soiltemp</td>
     </tr>
     <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>ssnow%wb-</td>
-    </tr>
-    <tr>
-        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>229</td> <td>Unfrozen Soil Moisture Fraction</td> <td>ssnow%wbice</td>
+        <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>229</td> <td>Unfrozen Soil Moisture Fraction</td> <td>ssnow%wb-ssnow%wbice</td>
     </tr>
     <tr>
         <td>&nbsp;</td> <td>&nbsp;</td> <td>8</td> <td>230</td> <td>Frozen Soil Moisture Fraction</td> <td>ssnow%wbice</td>
