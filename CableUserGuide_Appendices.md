@@ -66,7 +66,7 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>bch</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>2 - 15</td> <td>parameter b in Campbell equation</td> 
         </tr>
         <tr>
-            <td>css</td> <td>real</td> <td>(mp)</td> <td>kJ/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> 
+            <td>css</td> <td>real</td> <td>(mp)</td> <td>J/kg/K</td> <td>700 - 2200</td> <td>soil specific heat capacity</td> 
         </tr>
         <tr>
             <td>hyds</td> <td>real</td> <td>(mp)</td> <td>m/s</td> <td>5e-7 - 8.5e-4</td> <td>hydraulic conductivity @ saturation</td> 
