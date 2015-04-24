@@ -3,6 +3,7 @@ If you have authored a paper published in 2012 that uses CABLE and is not on the
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
 ### Journal papers 2015
+ * Ahlstrom A, Raupach MR, Schurgers G, Smith B, Arneth A, Jung M, Reichstein M, Canadell JG, Friedlingstein P, Jain Ak, Kato E, Poulter B, Sitch S, Stocker BD, Viovy N, Wang YP, Wiltshire A, Zaehle S, Zeng Z (2015). The dominant role of semi-arid ecosystems in the trend and variability of the land CO2 sink. Science, accepted.
  * Prentice, IC, Liang, X, Medlyn, BE and Wang, YP (2015) Reliable, robust and realistic: the three R’s of next-generation land surface modelling. Atmospheric Chemistry and Physics. Accepted.
  * Le Quere, C., Moriarty, R., Andrew, RM. Wang, YP . et al. (2015) Global carbon budget 2014. Earths System Science Data Discuss, 6:1-90.
  * Huang, M., Piao, SL, Sun, Y., Ciais, P., Cheng, L., Mao, JF, Poulter, B, Shi, XY, Zeng, Z, Wang, YP, (2015). Change in terrestrial ecosystem water-use efficiency over the last three decades. Global Change Biology, accepted.doi:101111/gcb.12873.
