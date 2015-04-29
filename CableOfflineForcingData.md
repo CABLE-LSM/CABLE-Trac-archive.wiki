@@ -40,7 +40,26 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
   * Zhao, M., and P. A. Dirmeyer, 2003: Production and analysis of GSWP-2 near-surface meteorology data sets. COLA Tech. Rep. 159, Center for Land Ocean Atmosphere Studies, Calverton, MD, 38 pp
   * Dirmeyer, P. A., X. Gao, M. Zhao, Z. Guo, T. Oki, and N. Hanasaki (2006), GSWP-2: Multimodel analysis and implications for our perception of the land surface, Bull. Am. Meteorol. Soc., 87, 1381–1397
 
-### 2. More input forcings will be added as they become available
+### 2.  Global Soil Wetness Project 3 (GSWP3) Forcing
+ * Description: GSWP3 is the new global forcing data derived from the 20th century reanalysis
+ * Location: /g/data1/ua8/GSWP3/Corr.20C2.05
+ * Spatial Resolution: 0.5x0.5 degrees
+ * Temporal Resolution: 3 hourly from 1901-2010
+ * Website: http://hydro.iis.u-tokyo.ac.jp/GSWP3/exp1.html#boundary-conditions
+ * Citations: http://hydro.iis.u-tokyo.ac.jp/GSWP3/refs.html
+ * How to use:
+   * In run directory, make symbolic link to the data:
+```
+cd run_directory
+ln -s /g/data1/ua8/GSWP3/Corr.20C2.05 gswp
+```
+   * Sample scripts: To be Added
+ * Surface Data: To be added to CABLE-AUX
+ * Model Version: Code available in mrd561 repo at https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-trunk
+ * For GSWP3 data issues contact Paola Petrelli (Paola.Petrelli@utas.edu.au)
+ * For CABLE code issues with GSWP3 input and surface data file contact Mark Decker (m.decker@unsw.edu.au)
+
+### 3. More input forcings will be added as they become available
 
 ## Regional meteorological forcings
 ### 1.	BIOS2 Weather Generator
@@ -48,4 +67,6 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
   * The di-urnalized data is not currently available/ready for direct use in stand-alone offline CABLE, but the weather generation code is available here (https://trac.nci.org.au/trac/cable/browser/branches/Share/scripts/metForcing/BIOS2-Weather-Generator).
    * Please read the README on how to compile and use
    * Users of this code should get in touch with Vanessa Haverd (Vanessa.Haverd@csiro.au)
+
+
 
