@@ -10,7 +10,7 @@ The following pages give brief answers to common CABLE questions and links to wh
 
 ### Getting started
  * [How do I register to use CABLE?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableGettingStarted#)
- * [Where can I find a copy of the CABLE licence? ](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableGettingStarted#)
+ * [Where can I find a copy of the CABLE open source licence? ](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableGettingStarted#)
 
 ### CABLE code
  * [Where is the CABLE code stored?](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCode#)
