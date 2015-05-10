@@ -12,7 +12,10 @@ CABLE registration is required
  * to contribute to the CABLE community and keep up to date with CABLE news. 
   * All registered users are subscribed to the CABLE email list.
 
-CABLE registration is not required if you are using CABLE as part of another model or platform, such as ACCESS or LIS, and, if any CABLE code changes are required these are for your local implementation only and are unlikely to be useful to the wider CABLE community.# Attachments
+CABLE registration is not required if you are using CABLE as part of another model or platform, such as ACCESS or LIS, and, if any CABLE code changes are required these are for your local implementation only and are unlikely to be useful to the wider CABLE community.
+
+Registration instructions to be added soon. If required now, contact cable_help@nf.nci.org.au
+# Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableRegistration/CSIRO BSD MIT License v2.0_CABLE.pdf)
 - [Registration_Form_CABLE_repository.doc](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableRegistration/Registration_Form_CABLE_repository.doc)
