@@ -15,7 +15,7 @@ CABLE registration is required
 CABLE registration is not required if you are using CABLE as part of another model or platform, such as ACCESS or LIS, and, if any CABLE code changes are required these are for your local implementation only and are unlikely to be useful to the wider CABLE community.
 
 To register for CABLE:
- 1. Complete the attached form and email it to cable_help@nf.nci.org.au
+ 1. Complete the [attachment:Registration_Form_CABLE_repository.doc CABLE registration form] and email it to cable_help@nf.nci.org.au
  2. If you do not have an NCI account already,[register as a new NCI user](http://nci.org.au/access/user-registration/register-new-user/)
  3. [Request connection to the 'cable' project](http://nci.org.au/access/user-registration/connect-to-existing-project/)
  # Attachments
