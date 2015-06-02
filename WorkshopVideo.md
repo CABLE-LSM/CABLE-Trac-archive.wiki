@@ -4,5 +4,6 @@
 
  * [October 2012 workshop](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations#) 
  * [November 2013 workshop](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2013#)
+ * [June and October 2014 video conferences](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2014#)
  * [December 2014 workshop](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableWorkshop#)
- * [May 2015 Video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoMay2015#)
+ * [May 2015 video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoMay2015#)
