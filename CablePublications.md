@@ -18,5 +18,5 @@ update any 'in press' to give the full citation and provide active links if poss
  * Conference proceedings: [CableProceedings](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableProceedings)
  * Submitted  and in preparation papers (not publically available): [CableInPrepPapers](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableInPrepPapers)
 
- * Presentations from CABLE related meetings: [CablePresentations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations), [CablePresentations2013](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2013#), [CablePresentations2014](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2014#)
+ * [Presentations from CABLE related meetings](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/WorkshopVideo#)
  * Posters about CABLE: [CablePosters](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePosters)
