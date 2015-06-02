@@ -1,6 +1,6 @@
 # CABLE video conference, May 21st 2015
 
- * Ned Haughton *Why are models performing so poorly?*
+ * [attachment:dissectingPLUMBER_slideshow.pdf Ned Haughton] *Why are models performing so poorly?*
  * [attachment:Ukkola.pdf Anna Ukkola] *Evaluating CABLE for simulating drought*
  * [attachment:Trudinger.pdf Cathy Trudinger] *Parameter estimation in CABLE-BIOS2*
  * [attachment:Haverd.pdf Vanessa Haverd] *A stand-alone tree demography and landscape structure module for Earth system models: integration with Australian savanna and global forest data*
