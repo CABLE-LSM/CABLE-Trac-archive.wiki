@@ -15,9 +15,6 @@ The program for October was:
 
 
 
-Back to [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications)
-
-
 # Attachments
 
 - [CABLE_June_2014_Time_Table_revised.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CablePresentations2014/CABLE_June_2014_Time_Table_revised.pdf)
