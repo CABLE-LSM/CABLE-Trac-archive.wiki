@@ -69,7 +69,7 @@ releases are available in the *tags* branch, while user development occurs in th
 
 Standard practice is to copy the branch from the repository into which you envisage your
 developments returning, which is generally the trunk. Initially however, users might want to start with
-the v2.0 tagged release of CABLE. The following examples assume this. The first step is to copy the tag
+the latest tagged release of CABLE. The following examples assume using v2.0. The first step is to copy the tag
 to your own branch (otherwise you will be unable to commit any changes you make back into the
 repository). Using user **NCI_login** as an example
 
