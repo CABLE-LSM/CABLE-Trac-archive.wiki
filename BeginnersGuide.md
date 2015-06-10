@@ -1,3 +1,5 @@
+Please read the Guidelines for use and development of CABLE first. This page provides more specific technical details.
+
 # General tips
  * The Linux/UNIX grep command is very useful when doing model development. For example, you want to add a namelist switch. The easiest way would be to find out how existing switches are defined. Doing a recursive grep for an existing switch name would give you this information, for example:
  * If the project involves several people, it is generally easier to have the code under share rather than your own user branch, as only you have write permission on your user branch, although this can be changed. Under share, anyone can write, which is easier (remember that any change can be un-done, so this is not an issue)
@@ -7,11 +9,13 @@
 # Modifying build.ksh and build_mpi.ksh if your machine option is not already there
 
 # Some differences between git and svn
+For users who use git but have never used svn, please read the CABLE svn documentation first here.
 
 # I want to:
  * Add a new switch
  * Add new vegetation parameters to veg_param file 
+ * Read a new 2D static parameter from a netcdf file
+ * Read a new 2D time-varying parameter from a netcdf file (e.g., a daily varying LAI) 
  * Add a new prognostic variable
  * Output something which is not output by default
- * I have my own gridded forcing data, and i want to run CABLE offline with it
-
+ * Run CABLE with my own gridded forcing data
