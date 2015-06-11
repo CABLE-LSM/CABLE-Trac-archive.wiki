@@ -3,6 +3,9 @@ Please read the [Guidelines for use and development of CABLE](https://trac.nci.o
 
 # General tips
  * The Linux/UNIX grep command is very useful when doing model development. For example, you want to add a namelist switch. The easiest way would be to find out how existing switches are defined. Doing a recursive grep for an existing switch name would give you this information, for example:
+```
+grep -ri 'cable_user%FWSOIL_SWITCH' .
+```
  * If the project involves several people, it is generally easier to have the code under share rather than your own user branch, as only you have write permission on your user branch, although this can be changed. Under share, anyone can write, which is easier (remember that any change can be un-done, so this is not an issue)
  * After modifying CABLE, it is worth doing a compile with both Intel (ifort) and GNU (gfortran). Intel generally has better performance, but lets you get away with being a bit slack, whereas GNU genrally is a bit more strict.
  * Un-initialized variables in Fortran will result in head-aches, be careful to Not introduce any! 
