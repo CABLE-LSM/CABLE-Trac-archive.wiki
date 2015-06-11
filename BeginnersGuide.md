@@ -31,7 +31,7 @@ Also note that there is a clean option within the build script, which will do a 
 ```
 
 # Some differences between git and svn
-For users who use git but have never used svn, please read the CABLE svn documentation first here.
+For users who use git but have never used svn, most command are the same, e.g., the equivalent of "git status" is simply "svn status". Note that while "git status" can be run anywhere within the repo, "svn status" should be run at the root of the repo or given full path.
 
 # I want to:
  * Add a new switch
