@@ -23,8 +23,9 @@ known_hosts()
    set -A kh cher burn shin raij mons
 }
 ```
-And then define the various environment variables as per existing examples
+And then define the various environment variables as per existing examples.
 
+Also note that there is a clean option within the build script, which will do a clean re-compile.
 
 # Some differences between git and svn
 For users who use git but have never used svn, please read the CABLE svn documentation first here.
