@@ -12,6 +12,20 @@ grep -ri 'cable_user%FWSOIL_SWITCH' .
 
 # Modifying build.ksh and build_mpi.ksh if your machine option is not already there
 
+The build scripts starts near the end of the script and gets the first 4 characters of the hostname:
+```
+HOST_MACH=`uname -n | cut -c 1-4`
+```
+If your machine is not already defined, let's say it's called monsoon, then you would need to add at the top:
+```
+known_hosts()
+{
+   set -A kh cher burn shin raij mons
+}
+```
+And then define the various environment variables as per existing examples
+
+
 # Some differences between git and svn
 For users who use git but have never used svn, please read the CABLE svn documentation first here.
 
