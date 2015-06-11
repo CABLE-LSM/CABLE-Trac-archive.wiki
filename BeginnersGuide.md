@@ -25,7 +25,10 @@ known_hosts()
 ```
 And then define the various environment variables as per existing examples.
 
-Also note that there is a clean option within the build script, which will do a clean re-compile.
+Also note that there is a clean option within the build script, which will do a clean re-compile:
+```
+./build_mpi.ksh clean
+```
 
 # Some differences between git and svn
 For users who use git but have never used svn, please read the CABLE svn documentation first here.
