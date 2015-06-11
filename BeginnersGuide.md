@@ -1,5 +1,5 @@
 # Beginner's guide to CABLE development
-Please read the Guidelines for use and development of CABLE first. This page provides more specific technical details.
+Please read the [Guidelines for use and development of CABLE](https://trac.nci.org.au/trac/cable/wiki/DevelopmentGuidelines) first. This page provides more specific technical details.
 
 # General tips
  * The Linux/UNIX grep command is very useful when doing model development. For example, you want to add a namelist switch. The easiest way would be to find out how existing switches are defined. Doing a recursive grep for an existing switch name would give you this information, for example:
