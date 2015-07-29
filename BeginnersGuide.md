@@ -35,6 +35,9 @@ For users who use git but have never used svn, most command are the same, e.g., 
 
 # I want to:
  * Add a new switch
+  * Single-site offline
+  * Global MPI offline
+  * Coupled ACCESS
  * Add new vegetation parameters to veg_param file 
  * Read a new 2D static parameter from a netcdf file
  * Read a new 2D time-varying parameter from a netcdf file (e.g., a daily varying LAI) 
