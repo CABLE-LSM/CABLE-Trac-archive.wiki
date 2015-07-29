@@ -35,12 +35,27 @@ For users who use git but have never used svn, most command are the same, e.g., 
 
 # I want to:
  * Add a new switch
-  * Single-site offline
+  * Single-site serial offline
   * Global MPI offline
   * Coupled ACCESS
  * Add new vegetation parameters to veg_param file 
+  * Single-site serial offline
+  * Global MPI offline
+  * Coupled ACCESS
  * Read a new 2D static parameter from a netcdf file
+  * Single-site serial offline
+  * Global MPI offline
+  * Coupled ACCESS
  * Read a new 2D time-varying parameter from a netcdf file (e.g., a daily varying LAI) 
+  * Single-site serial offline
+  * Global MPI offline
+  * Coupled ACCESS
  * Add a new prognostic variable
+  * Single-site serial offline
+  * Global MPI offline
+  * Coupled ACCESS
  * Output something which is not output by default
+  * Single-site serial offline
+  * Global MPI offline
+  * Coupled ACCESS
  * Run CABLE with my own gridded forcing data
