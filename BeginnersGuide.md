@@ -23,7 +23,23 @@ known_hosts()
    set -A kh cher burn shin raij mons
 }
 ```
-And then define the various environment variables as per existing examples.
+And then define the various environment variables as per existing examples:
+```
+host_mons()
+{
+   export NCDIR='/share/apps/netcdf/intel/4.2.1/lib'
+   export NCMOD='/share/apps/netcdf/intel/4.2.1/include'
+   export FC=ifort
+   export CFLAGS='-O2 -fp-model precise'
+   export LD='-lnetcdf -lnetcdff'
+   export LDFLAGS='-L'$NCDIR' -O2'
+   build_build
+   cd ../
+   build_status
+}
+
+```
+
 
 Also note that there is a clean option within the build script, which will do a clean re-compile:
 ```
