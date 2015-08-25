@@ -1,6 +1,6 @@
 # CABLE video conference, August 26th 2015
 
- * [attachment: Jatin Kala] *Influence of an optimal stomatal conductance scheme in ACCESS1.3b under current and future climate*
+ * [attachment:Kala.pdf Jatin Kala] *Influence of an optimal stomatal conductance scheme in ACCESS1.3b under current and future climate*
  * [attachment:Chappell.pdf Adrian Chappell] *Modelling soil redistribution and its feedback mechanisms in Earth System Models*
  * [attachment:Law_ACCESS_CableVid_260815.pdf Rachel Law] *The carbon cycle in ACCESS-ESM1: Model description and pre-industrial simulation*
 # Attachments
