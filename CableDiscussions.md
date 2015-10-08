@@ -7,6 +7,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * Prentice, IC, Liang, X, Medlyn, BE and Wang Y-P (2014). Reliable, robust and realistic: the three R’s of next-generation land surface modeling. Atmos. Chemn. Phys Discuss, 14:24811-24861.
  * De Kauwe, M, Kala, J., Lin, YS, Pitman, AJ, Medlyn, BE, Duursma, RA, Abramowitz, G, Wang, YP and Miralles, DG (2014) A test of an optimal stomatal conductance scheme within the CABLE land surface model. Geosci. Model Dev. Discuss, 7:6845-6891.
  * Haverd, V., Smith, B.; Nieradzik, L.; Briggs, P. R. (2014) A stand-alone tree demography and landscape structure module for Earth system models: integration with global forest data. Biogeosciences Discuss., 11, 2343-2382
+ * [Law, R. M., Ziehn, T., Matear, R. J., Lenton, A., Chamberlain, M. A., Stevens, L. E., Wang, Y. P., Srbinovsky, J., Bi, D., Yan, H., and Vohralik, P. F.: The carbon cycle in the Australian Community Climate and Earth System Simulator (ACCESS-ESM1) – Part 1: Model description and pre-industrial simulation, Geosci. Model Dev. Discuss., 8, 8063-8116, doi:10.5194/gmdd-8-8063-2015, 2015.](http://www.geosci-model-dev-discuss.net/8/8063/2015/gmdd-8-8063-2015.html)
 
 
 ----
