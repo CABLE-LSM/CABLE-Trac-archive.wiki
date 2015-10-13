@@ -22,7 +22,7 @@ PFT changing in time - input file
 Need delta pft - 2nd input file offset 1 yr
 Pass delta pft through to subroutine
 Pass output e.g. carbon removed back to UM
-Or run outside code but integration with UMUI?|Done
+Or run outside code but integration with UMUI?|Done - update?
 Done
 CSIRO-Asp
 CSIRO-Asp
