@@ -31,12 +31,16 @@ Datasets may be only primary/secondary| CSIRO-Asp
 NESP? |
 | Land-use change in ACCESS-ESM2
 CMIP6 cases
-Assume land-use change dataset provided|CSIRO-Asp| | |
+Assume land-use change dataset provided|CSIRO-Asp|Initial implementation as ACCESS-ESM1
+Add POP to incorporate age distribution | |
 |CABLE/ACCESS participation in LUMIP | | | |
 |Assessing alternate land-use change scenarios
 Global, offline and/or ACCESS| | | |
 |Assessing alternate land-use change scenarios
 Australia, BIOS framework | | | |
+|*Multiple applications*
+*Not strictly land-use but related*| |*DGVM* 
+*Based on POP?*| | |
 # Attachments
 
 - [LeafAreaIndex_standard_and_perPFT.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//LandUse/LeafAreaIndex_standard_and_perPFT.pdf)
