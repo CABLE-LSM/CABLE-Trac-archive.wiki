@@ -18,8 +18,10 @@ CMIP5 cases|CSIRO-Asp|Code for shifting carbon as Mk3L
 PFT changing in time - input file
 Need delta pft - 2nd input file offset 1 yr
 Pass delta pft through to subroutine
+Pass output e.g. carbon removed back to UM
 Or run outside code but integration with UMUI?|Done
 Done
+CSIRO-Asp
 CSIRO-Asp
 CSIRO-Asp
 Decision required |
