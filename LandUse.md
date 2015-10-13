@@ -23,6 +23,18 @@ Done
 CSIRO-Asp
 CSIRO-Asp
 Decision required |
+|Multiple applications| |Mapping of land-use change datasets
+to CABLE pft distribution
+Datasets may be only primary/secondary| CSIRO-Asp
+NESP? |
+| Land-use change in ACCESS-ESM2
+CMIP6 cases
+Assume land-use change dataset provided|CSIRO-Asp| | |
+|CABLE/ACCESS participation in LUMIP | | | |
+|Assessing alternate land-use change scenarios
+Global, offline and/or ACCESS| | | |
+|Assessing alternate land-use change scenarios
+Australia, BIOS framework | | | |
 # Attachments
 
 - [LeafAreaIndex_standard_and_perPFT.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//LandUse/LeafAreaIndex_standard_and_perPFT.pdf)
