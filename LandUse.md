@@ -2,7 +2,7 @@
 
 This page aims to summarise any applications that are underway or proposed with CABLE which are focussed on or require CABLE to manage land use change. Different applications may need more or less comprehensive land use capability. By capturing the capability needs here, there is the opportunity to coordinate who does what and prevent duplication of effort.
 
-| **Application** | **User** | **Capability** | **Developer** |
+| **Application** | **User** | **Capability** | **Status/Developer** |
 | --- | --- | --- | --- |
 | C20C historical simulations 
 ACCESS1.4 or ACCESS-ESM1
