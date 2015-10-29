@@ -17,7 +17,7 @@ The following scientific literature is of fundamental relevance to CABLE
 
 and other documents/resources
 
- * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/publications/technicalreports/CTR_057.pdf)
+ * [CABLE Roadmap 2012-2017](http://www.cawcr.gov.au/static/technical-reports/CTR_057.pdf)
  * [CableSvn](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSvn) describes some issues using Subversion and CABLE
 
                             1. How to keep your working copy/branch up to date using Subversion
