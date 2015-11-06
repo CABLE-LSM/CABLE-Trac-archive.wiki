@@ -9,7 +9,7 @@ This page aims to summarise any applications that are underway or proposed with 
 ACCESS1.4 or ACCESS-ESM1
 Focus on biophysical not carbon | ARCCSS | PFT changing in time - input file 
 ACCESS code reads time-varying veg
-LAI defined for each pft
+[defined for each pft"](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/"LAI#)
 Audit of other variables for pft dependence |Available for CMIP5 cases
  Code available in UM
 ARCCSS
