@@ -6,13 +6,13 @@
 
    i) Medlyn stomatal conductance, #56. Minor fixes based on review by BP.
  
-   ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms)
+   ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms), #66 (initialisation bug)
 
    ii) SLI and POP, #18, #61, #93, #94. Progress on remaining issues from last minutes? Query #90/#91/#73?
  
    iii) #95
 
-  b) Update still to come  #66, #68, #70 - waiting on JS/RL to review tickets and prioritise
+  b) Update still to come  #68, #70 - waiting on JS/RL to review tickets and prioritise
 
  2. End of year ticket review
 
