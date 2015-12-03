@@ -10,7 +10,7 @@
 
    ii) SLI and POP, #18, #61, #93, #94. Progress on remaining issues from last minutes? Query #90/#91/#73?
  
-   iii) #95
+   iii) #95 (and #44)
 
   b) Update still to come #70 (BP to check backwards-compatibility)
 
