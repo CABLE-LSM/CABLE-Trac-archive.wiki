@@ -7,6 +7,8 @@
    i) Medlyn stomatal conductance, #56. Minor fixes based on review by BP.
 
    ii) SLI and POP, #18, #61, #93, #94. Progress on remaining issues from last minutes?
+ 
+   iii) #95
 
   b) Update still to come #62, #66, #68, #70 - waiting on JS/RL to review tickets and prioritise
 
