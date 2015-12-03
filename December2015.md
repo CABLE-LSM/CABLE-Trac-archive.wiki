@@ -6,7 +6,7 @@
 
    i) Medlyn stomatal conductance, #56. Minor fixes based on review by BP.
  
-   ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms), #66 (initialisation bug)
+   ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms), #66 (initialisation bug), #89
 
    ii) SLI and POP, #18, #61, #93, #94. Progress on remaining issues from last minutes? Query #90/#91/#73?
  
