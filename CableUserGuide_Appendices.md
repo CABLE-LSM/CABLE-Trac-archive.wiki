@@ -278,6 +278,10 @@ Some carbon variables are output for all tiles from CABLE (where MOSES only outp
 vegetated tiles). The stashmaster files sresp.stash and gpp.stash are required for this
 reason.
 
+Notes(Shaoxiu Ma 4/12/2015): The output variable (SNOW MEAN DENSITY ON TILES) in ACCESS1.4 was moved to section:3, item:831 from section:3,171 in ACCESS1.3. 
+For more details,Please check this file "~access/umui_jobs/userstash/access1.4/cable_800_new.stash".  
+
+
 ```
 #!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
