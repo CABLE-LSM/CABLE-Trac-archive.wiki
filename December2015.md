@@ -12,7 +12,7 @@
  
    iii) #95
 
-  b) Update still to come  #68, #70 - waiting on JS/RL to review tickets and prioritise
+  b) Update still to come  #68, #70 (BP to check backwards-compatibility)
 
  2. End of year ticket review
 
