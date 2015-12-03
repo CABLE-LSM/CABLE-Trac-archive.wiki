@@ -12,7 +12,7 @@
  
    iii) #95
 
-  b) Update still to come  #68, #70 (BP to check backwards-compatibility)
+  b) Update still to come #70 (BP to check backwards-compatibility)
 
  2. End of year ticket review
 
