@@ -4,3 +4,4 @@
  * [July 2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/July2015#)
  * [September 2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/September2015#)
  * [October 2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/October2015#)
+ * [December 2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/December2015#)
