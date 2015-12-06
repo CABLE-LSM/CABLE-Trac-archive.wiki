@@ -16,7 +16,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * [De Kauwe, MG, Kala, J., Lin, YS, Pitman, AJ, Medlyn, BE, Duursma, RA, Abramowitz, G, Wang, YP and Miralles, DG (2015) A test of an optimal stomatal conductance scheme within the CABLE land surface model. Geosci. Model Dev. 8:431-452,doi:10.5194/gmd-8-431-2015](http://www.geosci-model-dev.net/8/431/2015/gmd-8-431-2015.html)
  * Medlyn, BE, Zaehle, S, De Kauwe, MG, Walker, AP, Dietze, MC, Hanson, P, Hickler, T., Jain, A, Parton, W, Prentice, IC, Wang, S, Wang YP, Weng, E, Iversen, CM, McCathy, H, Warren, J, Oren, R and Norby, R. (2015). Using ecosystem experiments to improve vegetation models. Nature Climate Change, 5, 528-534.
  * [Best, M; Abramowitz, G; Johnson, H; Pitman, A; Balsamo, G; Boone, A; Cuntz, M; Decharme, B; Dirmeyer, P; Dong, J; Ek, M; Guo, Z; Haverd, V; van den Hurk, B; Nearing, G; Pak, B; Peters-Lidard, C; Santanello, J; Stevens, L; Vuichard, N. (2015) The plumbing of land surface models: benchmarking model performance. Journal of Hydrometeorology; 16:1425-1442. doi:10.1175/JHM-D-14-0158.1](http://journals.ametsoc.org/doi/full/10.1175/JHM-D-14-0158.1)
-
+ * Lorenz, R.; Pitman, A.J.; Hirsch, A.L., Srbinovsky, J (2015) Intraseasonal versus Interannual Measures of Land–Atmosphere Coupling Strength in a Global Climate Model: GLACE-1 versus GLACE-CMIP5 Experiments in ACCESS1.3b. Journal of Hydrometeorology; 16:2276–2295. doi: 10.1175/JHM-D-14-0206.1 [http://journals.ametsoc.org/doi/abs/10.1175/JHM-D-14-0206.1](http://journals.ametsoc.org/doi/abs/10.1175/JHM-D-14-0206.1)
 ----
 
 View papers from other years
