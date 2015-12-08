@@ -65,6 +65,8 @@ GS_SWITCH
     Switches can also be logicals.  
     To use the switch somewhere else, you would need something like:
 ```
+USE cable_common_module
+
 IF (cable_user%GS_SWITCH == 'leuning') THEN
    ! do something
 ELSEIF(cable_user%GS_SWITCH == 'medlyn') THEN
