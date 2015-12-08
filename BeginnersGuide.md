@@ -118,6 +118,10 @@ INTEGER :: g0,g1
 ```
 DEALLOCATE(vegin%g0, vegin%g1)
 ```
+    In offline/cable_mpicommon.F90, you must update nparam to the new total number of input fields, in this case, nparam was 293, we added 2 new params, so we now need to change it to 295:
+```
+  INTEGER, PARAMETER :: nparam = 295
+```
     In offline/cable_mpimaster.F90, at the right spot:
 ```
   bidx = bidx + 1
