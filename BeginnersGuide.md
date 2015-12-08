@@ -99,11 +99,11 @@ ENDIF
            g0 = (/-0.5,0.5/),                  
            g1 = (/0.0,20.0/),                 
 ```
-     In offline/cable_iovars.F90, for parameter IDs for writing the parameters to netcdf file, under TYPE parID_type
+    In offline/cable_iovars.F90, for parameter IDs for writing the parameters to netcdf file, under TYPE parID_type
 ```
 INTEGER :: g0,g1
 ```
-      and further down at the right spot:
+    and further down at the right spot:
 ```
         g0   = .FALSE.,           
         g1   = .FALSE.,     
