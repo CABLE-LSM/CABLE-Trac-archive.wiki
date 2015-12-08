@@ -75,8 +75,8 @@ ELSE
    STOP 'gs_model_switch failed.'
 ENDIF
 ```
- * Add new vegetation parameters to veg_param file 
-    Suppose we need to read two new PFT parameters we have added to the veg_parameter_file defined by filename%veg. We call these two new parameters, g0 and g1.
+ * Add new vegetation parameters to vegetation parameter file 
+    Suppose we need to read two new PFT parameters we have added to the vegetation parameter file defined by filename%veg. We call these two new parameters, g0 and g1.
 
     In offline/cable_initialise.F90, we would need at the right spot:
 ```
@@ -187,6 +187,11 @@ DEALLOCATE(vegin%g0, vegin%g1)
 ```
       DEALLOCATE(vegin%g0)
       DEALLOCATE(vegin%g1)
+```
+    Now, to use these parameters in the code elsewhere, for example:
+```
+gswmin = veg%g0(i)
+g1 = veg%g1(i)
 ```
  * Read a new 2D static parameter from a netcdf file
   * Single-site serial offline
