@@ -108,6 +108,16 @@ INTEGER :: g0,g1
         g0   = .FALSE.,           
         g1   = .FALSE.,     
 ```
+    In offline/cable_parameters.F90, inside the DO loop:
+```
+          veg%g0(h)       = vegin%g0(veg%iveg(h)) 
+          veg%g1(h)       = vegin%g1(veg%iveg(h)) 
+
+```
+    and these should be deallocated later:
+```
+DEALLOCATE(vegin%g0, vegin%g1)
+```
 
   * Coupled ACCESS
  * Read a new 2D static parameter from a netcdf file
