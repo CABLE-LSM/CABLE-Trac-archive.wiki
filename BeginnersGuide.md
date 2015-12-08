@@ -63,6 +63,16 @@ CHARACTER(LEN=20) ::                                                     &
 GS_SWITCH
 ```
     Switches can also be logicals.  
+    To use the switch somewhere else, you would need something like:
+```
+IF (cable_user%GS_SWITCH == 'leuning') THEN
+! do something
+ELSEIF(cable_user%GS_SWITCH == 'medlyn') THEN
+! do something else
+ELSE
+                STOP 'gs_model_switch failed.'
+ENDIF
+```
  * Add new vegetation parameters to veg_param file 
   * Single-site serial offline
   * Global MPI offline
