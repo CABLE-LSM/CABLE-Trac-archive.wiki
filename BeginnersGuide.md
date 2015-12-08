@@ -77,12 +77,36 @@ ENDIF
 ```
  * Add new vegetation parameters to veg_param file 
     Suppose we need to read two new PFT parameters we have added to the veg_parameter_file defined by filename%veg. We call these two new parameters, g0 and g1.
+
     In offline/cable_initialise.F90, we would need at the right spot:
 ```
    CALL readpar(ncid_rin,'g0',dummy,veg%g0,filename%restart_in,            &
                 max_vegpatches,'def',from_restart,mp) ! Ticket #56
    CALL readpar(ncid_rin,'g1',dummy,veg%g1,filename%restart_in,            &
                 max_vegpatches,'def',from_restart,mp) ! Ticket #56
+```
+
+    In offline/cable_input.F90, we would need at the right spot:
+```
+   CALL readpar(ncid_met,'g0',completeSet,veg%g0,filename%met,            &
+                nmetpatches,'def') ! Ticket #56
+   CALL readpar(ncid_met,'g1',completeSet,veg%g1,filename%met,             &
+                nmetpatches,'def') ! Ticket #56
+```
+
+    In offline/cable_checks.F90, define a reasonable max and min range:
+```
+           g0 = (/-0.5,0.5/),                  
+           g1 = (/0.0,20.0/),                 
+```
+     In offline/cable_iovars.F90, for parameter IDs for writing the parameters to netcdf file, under TYPE parID_type
+```
+INTEGER :: g0,g1
+```
+      and further down at the right spot:
+```
+        g0   = .FALSE.,           
+        g1   = .FALSE.,     
 ```
 
   * Coupled ACCESS
