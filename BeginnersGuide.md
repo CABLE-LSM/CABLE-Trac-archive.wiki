@@ -57,9 +57,10 @@ For users who use git but have never used svn, most command are the same, e.g., 
 
 # I want to:
  * Add a new switch
-  * Single-site serial offline
-  * Global MPI offline
-  * Coupled ACCESS
+    switches of the type cable_user%some_switch_name are defined in core/biogeophys/cable_common.F90 under:
+```
+TYPE kbl_user_switches
+```  
  * Add new vegetation parameters to veg_param file 
   * Single-site serial offline
   * Global MPI offline
