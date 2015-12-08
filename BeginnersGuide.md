@@ -39,11 +39,17 @@ host_mons()
 }
 
 ```
-
-
+To find out the path to NCDIR and NCMOD, you may try something like:
+```
+which ncdump
+```
 Also note that there is a clean option within the build script, which will do a clean re-compile:
 ```
 ./build_mpi.ksh clean
+```
+When debugging, one should usually compile without optimization and inlucde the traceback:
+```
+export CFLAGS='-O0 -traceback -g -fp-model precise -ftz -fpe0'
 ```
 
 # Some differences between git and svn
