@@ -66,11 +66,11 @@ GS_SWITCH
     To use the switch somewhere else, you would need something like:
 ```
 IF (cable_user%GS_SWITCH == 'leuning') THEN
-! do something
+   ! do something
 ELSEIF(cable_user%GS_SWITCH == 'medlyn') THEN
-! do something else
+   ! do something else
 ELSE
-                STOP 'gs_model_switch failed.'
+   STOP 'gs_model_switch failed.'
 ENDIF
 ```
  * Add new vegetation parameters to veg_param file 
