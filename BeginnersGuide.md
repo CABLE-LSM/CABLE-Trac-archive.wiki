@@ -76,8 +76,15 @@ ELSE
 ENDIF
 ```
  * Add new vegetation parameters to veg_param file 
-  * Single-site serial offline
-  * Global MPI offline
+    Suppose we need to read two new PFT parameters we have added to the veg_parameter_file defined by filename%veg. We call these two new parameters, g0 and g1.
+    In offline/cable_initialise.F90, we would need at the right spot:
+```
+   CALL readpar(ncid_rin,'g0',dummy,veg%g0,filename%restart_in,            &
+                max_vegpatches,'def',from_restart,mp) ! Ticket #56
+   CALL readpar(ncid_rin,'g1',dummy,veg%g1,filename%restart_in,            &
+                max_vegpatches,'def',from_restart,mp) ! Ticket #56
+```
+
   * Coupled ACCESS
  * Read a new 2D static parameter from a netcdf file
   * Single-site serial offline
