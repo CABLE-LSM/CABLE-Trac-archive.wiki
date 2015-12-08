@@ -177,7 +177,17 @@ DEALLOCATE(vegin%g0, vegin%g1)
 
 ```
 
-  * Coupled ACCESS
+   For coupled ACCESS simulations, you need to add to UM/cable_um_init_subrs.F90:
+```
+    veg%g0 = vegin%g0(veg%iveg)
+    veg%g1 = vegin%g1(veg%iveg)
+
+```
+   and to UM/cable_um_tech.F90:
+```
+      DEALLOCATE(vegin%g0)
+      DEALLOCATE(vegin%g1)
+```
  * Read a new 2D static parameter from a netcdf file
   * Single-site serial offline
   * Global MPI offline
