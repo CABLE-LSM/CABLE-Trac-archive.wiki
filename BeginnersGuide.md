@@ -57,11 +57,12 @@ For users who use git but have never used svn, most command are the same, e.g., 
 
 # I want to:
  * Add a new switch
-    Switches of the type cable_user%some_switch_name are defined in core/biogeophys/cable_common.F90 under:
+    Suppose we want to add a new cable_user switch called cable_user%GS_SWITCH which is either set to 'leuning' or 'medlyn'. This would be defined in core/biogeophys/cable_common.F90 under TYPE kbl_user_switches as:
 ```
-TYPE kbl_user_switches
+CHARACTER(LEN=20) ::                                                     &
+GS_SWITCH
 ```
-    Switches are usually either defined as logicals or characters  
+    Switches can also be logicals.  
  * Add new vegetation parameters to veg_param file 
   * Single-site serial offline
   * Global MPI offline
