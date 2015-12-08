@@ -118,6 +118,60 @@ INTEGER :: g0,g1
 ```
 DEALLOCATE(vegin%g0, vegin%g1)
 ```
+    In offline/cable_mpimaster.F90, at the right spot:
+```
+  bidx = bidx + 1
+  CALL MPI_Get_address (veg%g0(off), displs(bidx), ierr)
+  blen(bidx) = r1len
+
+  bidx = bidx + 1
+  CALL MPI_Get_address (veg%g1(off), displs(bidx), ierr)
+  blen(bidx) = r1len
+```
+    
+    In offline/cable_mpiworker.F90, at the right spot:
+```
+  bidx = bidx + 1
+  CALL MPI_Get_address (veg%g0, displs(bidx), ierr)
+  blen(bidx) = r1len
+
+  bidx = bidx + 1
+  CALL MPI_Get_address (veg%g1, displs(bidx), ierr)
+  blen(bidx) = r1len
+```
+    In offline/cable_output.F90, at the right spots:
+```
+    IF(output%params .OR. output%g0) CALL define_ovar(ncid_out, opid%g0,   &
+                          'g0', '-', 'g0 term in Medlyn Stom Cond. Param', &
+                          patchout%g0, 'real', xID, yID, zID, landID, patchID)
+    IF(output%params .OR. output%g1) CALL define_ovar(ncid_out, opid%g1,   &
+                          'g1', '-', 'g1 term in Medlyn Stom Cond. Param', &
+                          patchout%g1, 'real', xID, yID, zID, landID, patchID)
+```
+    Further down:
+```
+    IF(output%params .OR. output%g0) CALL write_ovar(ncid_out, opid%g0,    &
+                   'g0', REAL(veg%g0, 4),ranges%g0, patchout%g0, 'real')
+    IF(output%params .OR. output%g1) CALL write_ovar(ncid_out, opid%g1,    &
+                   'g1', REAL(veg%g1, 4),ranges%g1, patchout%g1, 'real')
+```
+    Further down:
+```
+    CALL define_ovar(ncid_restart, rpid%g0, 'g0', '-',                     &
+                     'g0 term in Medlyn Stomatal Cond. Param', .TRUE.,'real',&
+                     0, 0, 0, mpID, dummy, .TRUE.) ! Ticket #56
+    CALL define_ovar(ncid_restart, rpid%g1, 'g1', '-',                     &
+                     'g1 term in Medlyn Stomatal Cond. Param', .TRUE.,'real',&
+                     0, 0, 0, mpID, dummy, .TRUE.)  ! Ticket #56
+```
+    Further down:
+```
+    CALL write_ovar (ncid_restart, rpid%g0, 'g0', REAL(veg%g0, 4),       &
+                     ranges%g0, .TRUE., 'real', .TRUE.) ! Ticket #56
+    CALL write_ovar (ncid_restart, rpid%g1, 'g1', REAL(veg%g1, 4),       &
+                     ranges%g1, .TRUE., 'real', .TRUE.) ! Ticket #56
+
+```
 
   * Coupled ACCESS
  * Read a new 2D static parameter from a netcdf file
