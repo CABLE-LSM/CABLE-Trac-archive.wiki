@@ -81,17 +81,17 @@ ENDIF
     In offline/cable_initialise.F90, we would need at the right spot:
 ```
    CALL readpar(ncid_rin,'g0',dummy,veg%g0,filename%restart_in,            &
-                max_vegpatches,'def',from_restart,mp) ! Ticket #56
+                max_vegpatches,'def',from_restart,mp) 
    CALL readpar(ncid_rin,'g1',dummy,veg%g1,filename%restart_in,            &
-                max_vegpatches,'def',from_restart,mp) ! Ticket #56
+                max_vegpatches,'def',from_restart,mp) 
 ```
 
     In offline/cable_input.F90, we would need at the right spot:
 ```
    CALL readpar(ncid_met,'g0',completeSet,veg%g0,filename%met,            &
-                nmetpatches,'def') ! Ticket #56
+                nmetpatches,'def') 
    CALL readpar(ncid_met,'g1',completeSet,veg%g1,filename%met,             &
-                nmetpatches,'def') ! Ticket #56
+                nmetpatches,'def') 
 ```
 
     In offline/cable_checks.F90, define a reasonable max and min range:
@@ -159,17 +159,17 @@ DEALLOCATE(vegin%g0, vegin%g1)
 ```
     CALL define_ovar(ncid_restart, rpid%g0, 'g0', '-',                     &
                      'g0 term in Medlyn Stomatal Cond. Param', .TRUE.,'real',&
-                     0, 0, 0, mpID, dummy, .TRUE.) ! Ticket #56
+                     0, 0, 0, mpID, dummy, .TRUE.) 
     CALL define_ovar(ncid_restart, rpid%g1, 'g1', '-',                     &
                      'g1 term in Medlyn Stomatal Cond. Param', .TRUE.,'real',&
-                     0, 0, 0, mpID, dummy, .TRUE.)  ! Ticket #56
+                     0, 0, 0, mpID, dummy, .TRUE.)  
 ```
     Further down:
 ```
     CALL write_ovar (ncid_restart, rpid%g0, 'g0', REAL(veg%g0, 4),       &
-                     ranges%g0, .TRUE., 'real', .TRUE.) ! Ticket #56
+                     ranges%g0, .TRUE., 'real', .TRUE.)
     CALL write_ovar (ncid_restart, rpid%g1, 'g1', REAL(veg%g1, 4),       &
-                     ranges%g1, .TRUE., 'real', .TRUE.) ! Ticket #56
+                     ranges%g1, .TRUE., 'real', .TRUE.) 
 
 ```
 
