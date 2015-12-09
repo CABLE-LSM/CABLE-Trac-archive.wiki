@@ -1,6 +1,8 @@
 # CABLE committee meeting, 10th December 2015, 2.00pm 
 
- 1. Trunk updates:
+ 1. End of year ticket review 
+
+ 2. Trunk updates:
 
   a) Updates in progress
 
@@ -14,7 +16,6 @@
 
   b) Update still to come #70 (BP to check backwards-compatibility)
 
- 2. End of year ticket review
 
  3. CABLE for CMIP6, [ACCESS-CM2](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/ACCESS-CM2#)
 
