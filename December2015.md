@@ -31,31 +31,41 @@
  5. CABLE-JULES coupling
 
   a) Progress with coupling into UM8.5 for ACCESS-CM2. 
+*Identifying issues with the runs, but not yet many causes. Post meeting update: change in dynamics to ENDGAME means part of atmospheric code is iterated which was not before. Need to work out what the implications are for how/when CABLE is called.*
 
   b) CABLE in JULES4.2/UM10.1, RL meeting with Martin B
+*RL visited Met Office in November. No replacement for JULES technical position yet. Some progress with removing land variables from UM dump but proving more challenging than initially expected.*
  
  6.	Benchmarking/test suite
 
   a)	CABLE technical test suite – other test users?, document on wiki? CASA-CNP test?
+*No progress. Having difficulty getting BP set up to run ACCESS.*
 
   b)	PALS
+*Some progress. Might try and build CABLE science testing suite into PALS.*
 
   c) Promotion/use of other bench-marking tools e.g. iLambs, ESMValTool
+*Discussion of ESMValTool, given CRESCENDO project (EU) continued development of this tool. PLUME experiment (including CABLE submission) will be evaluated using iLambs.*
 
  7. Technical support
 
  a) Possible role for Ned - follow-up?
+*Three areas of interest to Ned. (1) Science testing suite (encouraged by GA), (2) Transition to Git, (3) standardise code for multiple compilers etc. Committee strongly supports (1) and (3) but has concerns about the community impact of (2) and do not see this as a high priority. Science testing suite would likely be script based, taking a particular revision of the code and running through optional number of increasing complex test cases. The aim is to have a tool which can be used to easily test the range of options available in CABLE for compatibility etc. Next steps are to confirm possible funding with AP, Ned to revise proposal document and speak to us at next meeting.*
 
  8. Meetings
 
  a) LandMIP meeting (October, Zurich), GA to report
+*GA found meeting useful. Discussion of different global forcing datasets. Three sets considered equally good, ??, GSWP3, Princeton but noted that could give quite different results when driving a land model. Potential use in LS3MIP. Would be good to set up CABLE to easily switch between these datasets. GA has a student working towards this (?). Link with BP on potential I/O clean-up.*
 
  b) OzeWex (December, Gold Coast), report
+*Small and short session. Not much directly relevant to CABLE.*
 
  c) AMOS (special session, land/CABLE, February, Melbourne)
+*Those requesting oral presentations were all able to be accommodated.*
 
 
  9.	Next meeting date:  January or February?
+*February 4th, 2pm*
 
 10.	Any other business
 
