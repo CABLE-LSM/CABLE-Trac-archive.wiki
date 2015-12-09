@@ -38,7 +38,7 @@
 
  a) Possible role for Ned - follow-up?
 
- 8. Upcoming meetings
+ 8. Meetings
 
  a) LandMIP meeting (October, Zurich), GA to report
 
