@@ -55,7 +55,7 @@
  8. Meetings
 
  a) LandMIP meeting (October, Zurich), GA to report
-*GA found meeting useful. Discussion of different global forcing datasets. Three sets considered equally good, ??, GSWP3, Princeton but noted that could give quite different results when driving a land model. Potential use in LS3MIP. Would be good to set up CABLE to easily switch between these datasets. GA has a student working towards this (?). Link with BP on potential I/O clean-up.*
+*GA found meeting useful. Discussion of different global forcing datasets. Three sets considered essentially equally good, WFDEI (WATCH-Forcing-Data-ERA-Interim), GSWP3, Princeton but noted that could give quite different results when driving a land model. CRUNCEP also worth considering for investigation since it has been used widely as well (e.g. for MsTMIP). Potential use in LS3MIP. Would be good to set up CABLE to easily switch between these datasets. GA has a student potentially working towards this (Sanaa Hobeichi), and also might be something Ned might engage with regarding CABLE science testing. Link with BP and Lars on potential I/O clean-up.*
 
  b) OzeWex (December, Gold Coast), report
 *Small and short session. Not much directly relevant to CABLE.*
