@@ -68,5 +68,6 @@
 *February 4th, 2pm*
 
 10.	Any other business
+
 *JK has added extra information to the Beginner's Guide*
 
