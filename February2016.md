@@ -10,7 +10,7 @@
    ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms), #66 (initialisation bug), #89
 *These relatively simple changes were checked as part of the ticket review and can be bundled together to go into the trunk after #56*
 
-   ii) SLI and POP, #18, #61, #73, #93, #90, #94. Progress on remaining issues from last minutes? Query #73?
+   ii) SLI and POP, #18, #61, #73, #93, #90, #94. Progress on remaining issues from last minutes? 
 * Need to start testing impact of any of the minor changes (#90, #93, #73) on ACCESS cases (i.e. if switched on). Need to alert BP to #94 work that is I/O related to avoid duplication of effort. In particular, there is useful capability to run a subset of the globe using a global input file.*
  
    iii) #95 (and #44)
