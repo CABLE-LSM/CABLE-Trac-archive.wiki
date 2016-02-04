@@ -2,22 +2,21 @@
 
 This is the most recent monthly message sent to the CABLE email list. To see older messages, [subscribe to the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) and view the [List archive](https://lists.csiro.au/mailman/private/cable-users/).
 
-## CABLE news: October 2015
+## CABLE news: February 2016
 
 ### Trunk updates
-No trunk updates to report, but the Medlyn stomatal conductance (#56) and SLI-POP (#18, #61) are currently being tested for inclusion in the trunk.
+There has been a recent trunk update, which implements the Medlyn stomatal conductance scheme. 
+Details are in #56 and the record of changes is here: acd695654ac820ab424e77a98f02e3f48521b377
+https://trac.nci.org.au/trac/cable/changeset/3417
+
+### AMOS/ARCCSS conference, 8-11 February
+For those attending the conference, I hope you can join us for the land sessions on Tuesday in Breakout room 3.
+
+### Tickets
+If you are working on CABLE developments, please create a ticket describing the work that you are undertaking or planning. This is helpful for coordinating plans across the CABLE community.
 
 ### CABLE video conference
-Presentations from the 26th August video conference are available at [VideoAug2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoAug2015#).
-
-### Meetings
- * CAWCR 9th annual workshop, 19-22 October. The [program](http://cawcr.gov.au/events/AWS9/index.php) is now available, with land-atmosphere sessions on Monday afternoon and Wednesday morning.
- * [OzeWEX 2nd national workshop](http://ozewex.org/workshop2015/), 2 December. Abstracts due 31 October. Gab is coordinating a session on water cycle processes in CABLE.
- * [AMOS/ARCCSS National Conference](http://www.imis100ap1.com.au/amos/AC2016), 8-11 February 2016, Melbourne Convention and Exhibition Centre. Please consider submitting CABLE-related abstracts to session S5.3 ‘The land surface: processes and their interactions with the atmosphere from minutes to millennium’. Abstracts due 31 October (no extensions). 
-
-Publications
-Please add any recently published papers to the CABLE publication lists e.g. [Published2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2015#). Also please update references as papers move from submitted (CableDiscussions) to accepted to having a complete reference (preferably add a link). [CableDiscussions](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDiscussions) now includes a link to the ACCESS-ESM1 model description paper, including CABLE2.2.3, now under review for GMD. This paper also includes a basic description of ACCESS1.4.
-
+We are proposing to hold a CABLE video conference on March 16th at 2pm. If you have work that you would like to present, please let me know.
 
 ----
 
