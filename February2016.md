@@ -45,12 +45,17 @@
  4. Technical support
 
  a) Possible role for Ned - meeting 3/2/16
+* Meeting held 3/2/16 between GA, NH, JS and RL. Discussed proposed work plan by Ned. Likely to be available for 6 month from March to work on a test suite for CABLE (basic run tests as well as science bench-marking) and code clean up.  Plenty of possible work tasks and extra technical support for the code is appreciated at this time.  Agreed to ask NH to send around work plan to committee. VH needs to be included in discussions on code clean up.*
 
  5. Meetings
 
  a) AMOS (special session, land/CABLE, February, Melbourne) - lunch??
+*Organising a lunch seems impractical but should encourage conversation between the land sessions.*
 
- 6.	Next meeting date:  March 10th, 2pm?
+*VH attended a GCP organised land-use meeting. Will report back. Suggest a CABLE video conference for March 16th for this and other updates.*
+
+ 6.	Next meeting date:  March 10th, 2pm
+*Confirmed*
 
  7.	Any other business
 
