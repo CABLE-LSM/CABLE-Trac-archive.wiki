@@ -1,13 +1,19 @@
-## CABLE news: August 2015
+## CABLE news: October 2015
+
+### Trunk updates
+No trunk updates to report, but the Medlyn stomatal conductance (#56) and SLI-POP (#18, #61) are currently being tested for inclusion in the trunk.
 
 ### CABLE video conference
-We would like to hold another CABLE video conference in conjunction with the ARCCSS land group meeting on Wednesday afternoon, 26th August. If you have work (or just ideas) you would like to present, please send Rachel Law a title and an indication of how long you would like to speak for (10-20 minutes). Suggested discussion topics would also be welcome.
+Presentations from the 26th August video conference are available at [VideoAug2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoAug2015#).
 
-### CABLE development beginner’s guide
-Jatin has started to compile some tips for those starting out on CABLE development (BeginnersGuide). Please have a look and think about whether there are any helpful hints you would like to share. In particular, if you have experience with any of the ‘I want to’ tasks at the bottom of the page, feel free to add information to the page.
+### Meetings
+ * CAWCR 9th annual workshop, 19-22 October. The [program](http://cawcr.gov.au/events/AWS9/index.php) is now available, with land-atmosphere sessions on Monday afternoon and Wednesday morning.
+ * [OzeWEX 2nd national workshop](http://ozewex.org/workshop2015/), 2 December. Abstracts due 31 October. Gab is coordinating a session on water cycle processes in CABLE.
+ * [AMOS/ARCCSS National Conference](http://www.imis100ap1.com.au/amos/AC2016), 8-11 February 2016, Melbourne Convention and Exhibition Centre. Please consider submitting CABLE-related abstracts to session S5.3 ‘The land surface: processes and their interactions with the atmosphere from minutes to millennium’. Abstracts due 31 October (no extensions). 
 
-### CABLE registration
-A reminder that if you have any new students or colleagues who want to register to use CABLE, then please direct them to the [CableRegistration](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableRegistration) page. This page has up to date information (we are still working to get other pages updated following the CABLE license change).
+### Publications
+Please add any recently published papers to the CABLE publication lists e.g. [Published2015](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Published2015#). Also please update references as papers move from submitted (CableDiscussions) to accepted to having a complete reference (preferably add a link). [CableDiscussions](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableDiscussions) now includes a link to the ACCESS-ESM1 model description paper, including CABLE2.2.3, now under review for GMD. This paper also includes a basic description of ACCESS1.4.
+
 
 
 ----
