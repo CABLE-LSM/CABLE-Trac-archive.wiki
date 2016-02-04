@@ -7,7 +7,6 @@ This is the most recent monthly message sent to the CABLE email list. To see old
 ### Trunk updates
 There has been a recent trunk update, which implements the Medlyn stomatal conductance scheme. 
 Details are in #56 and the record of changes is here: acd695654ac820ab424e77a98f02e3f48521b377
-https://trac.nci.org.au/trac/cable/changeset/3417
 
 ### AMOS/ARCCSS conference, 8-11 February
 For those attending the conference, I hope you can join us for the land sessions on Tuesday in Breakout room 3.
