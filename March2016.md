@@ -1,4 +1,4 @@
-# CABLE committee meeting, 10th March 2016, 2.00pm 
+# CABLE committee meeting, 10th March 2016, 1.30pm 
 
  1. Trunk updates:
 
@@ -12,7 +12,7 @@
 
   b) Update still to come #70 (BP to check backwards-compatibility)
 
-  c) Development work tickets (RL request in CABLE news, also email to MD)
+  c) Development work tickets (RL request in CABLE news, #97 now created for hydrology work)
 
  2. CABLE-JULES coupling
 
@@ -36,7 +36,7 @@
 
   b) Land use change
 
- 6.	Next meeting date:  
+ 6.	Next meeting date:  Week of April 25-29.
 
 
  7.	Any other business
