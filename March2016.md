@@ -9,6 +9,12 @@
    ii) SLI and POP and other VH/LN enhancements, #18, #61, #73, #93, #90, #94. Proposed meeting between VH, JS, BP, RL, (LN)
  
    iii) #95 (and #44)
+   
+   iv) Comments on Ticket #15 have been updated (CABLE-JULES).
+
+   v) Ticket #85 (refl/taul) has been marked resolved, the code changes having been uploaded to the trunk some time ago. 
+
+   vi) Ticket #69 has been resolved.
 
   b) Update still to come #70 (BP to check backwards-compatibility)
 
