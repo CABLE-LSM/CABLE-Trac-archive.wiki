@@ -16,7 +16,7 @@
 
    vi) Ticket #69 has been resolved.
 
-  b) Update still to come #70 (BP to check backwards-compatibility)
+ b) Update still to come #70 (BP to check backwards-compatibility)
 
   c) Development work tickets (RL request in CABLE news, #97 now created for hydrology work)
 
