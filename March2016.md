@@ -50,18 +50,32 @@
 
   b)	PALS
 
+* On track for early May to be back online *
+
   c) Jenkins etc (NH)
 
+* Making good progress. What should focus be after testing suite? Documentation using Doxygen of interest. Also need to collate/seek contributions on code clean-up that people would like to see addressed. *
+
  4. CABLE video conference - March 16th, 2pm
+
+* Up to 30 minutes each for VH and LN. 10 minutes for NH to introduce Jenkins and LS to update on UM8.5 coupling. Some time available for general discussion. *
 
  5. CABLE development work
 
   a) CABLE for CMIP6
 
+* Nothing to report *
+
   b) Land use change
+
+* VH to update as part of video conference *
 
  6.	Next meeting date:  Week of April 25-29.
 
+* Friday 29th April, 2pm (or Tuesday 3rd May if date change required) *
+
 
  7.	Any other business
+
+* Discussion on how to handle different versions of parameter files in the repository e.g. def_veg_params, choice of format to something more self-describing e.g. namelist or netcdf (but netcdf not so easy for parameter estimation via PEST). JK noted that we need to make code fail if it does not get a parameter file that is appropriate to the case being run. *
 
