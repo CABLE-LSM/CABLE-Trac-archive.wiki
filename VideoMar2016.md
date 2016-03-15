@@ -2,8 +2,8 @@
 
  * [attachment: Vanessa Haverd] *Global PLUME simulations and land-use change in CABLE-POP*
  * [attachment: Lars Nieradzik] *The BLAZE fire module and technical developments in CABLE*
- * [attachment: Ned Haughton] *Using Jenkins for testing CABLE code developments*
- * [attachment: Lauren Stevens] *Update on coupling CABLE to UM8.5/UM10 for ACCESS-CM2*
+ * [attachment:Haughton_CABLE_testing_20160316.pdf Ned Haughton] *Using Jenkins for testing CABLE code developments*
+ * [attachment:Stevens_UpdateCABLEUM8p5.pptx Lauren Stevens] *Update on coupling CABLE to UM8.5/UM10 for ACCESS-CM2*
 # Attachments
 
 - [160316_BLAZE_CABLE_vidconf_Nieradzik.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//VideoMar2016/160316_BLAZE_CABLE_vidconf_Nieradzik.pdf)
