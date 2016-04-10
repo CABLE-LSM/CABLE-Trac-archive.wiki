@@ -2,7 +2,8 @@ If you have authored a paper published in 2012 that uses CABLE and is not on the
 * [http:ADDRESS_OF_PAPER PAPER_CITATION] NB. If you have an author with a capital within the 
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
 
- *  Kala J, De Kauwe MG, Pitman AJ, Medlyn BE, Wang YP, Lorenz R and Perkins-Kirkpatrick SE (2016) Impact of the representation of stomatal conductance on model projections of heatwave intensity. Scientific Report, Accepted.
+ * Haughton N, Abramowitz G, Pitman AJ, Or D, Best MJ, Johnson HR, Balsamo G, Boone A, Cuntz M, Decharme B, Dirmeyer PA, Dong J, Ek M, Guo Z, Haverd V, van den Hurk BJJ, Nearing GS, Pak B, Santanello JA Jr, Stevens LE and Vuichard N (2016) The plumbing of land surface models: is poor performance a result of methodology or data quality? Journal of Hydrometeorology, Accepted.
+ * Kala J, De Kauwe MG, Pitman AJ, Medlyn BE, Wang YP, Lorenz R and Perkins-Kirkpatrick SE (2016) Impact of the representation of stomatal conductance on model projections of heatwave intensity. Scientific Report, Accepted.
  *  Kowalczyk, E. A., Stevens, L. E., Law, R. M., Harman, I. N., Dix, M., Franklin, C. N., and Wang, Y.-P.: (2016) The impact on the surface climatology from changing the land surface scheme in the ACCESS(v1.0/1.1) climate model, Geosci. Model Dev. Discuss., doi:10.5194/gmd-2016-35.
  *  Rasmussen M, Hastings A, Smith MJ, Agusto FB, Chen-Charpentier M, Hoffman FM, Jiang J, Todd-Brown KEO, Wang Y, Wang YP, Luo YQ (2016) Residence times and mean ages for nonautonomous and autonomous compartmental systems. Journal of Mathematical Biology, accepted.
  *  Whitley R, Beringer J, Hutley L, Abramowitz G, De Kauwe MG, Duursma R, Evans B, Haverd V, Li L, Ryu Y, Smith B, Wang Y-P., Williams M and Yu Q (2016). A model inter-comparison study to examine limiting factors in modelling Australian tropical savannas. Biogeosciences, accepted. 
