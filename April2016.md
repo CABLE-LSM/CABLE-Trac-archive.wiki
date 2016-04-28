@@ -36,7 +36,7 @@
 
  a) AMOS conference 2017, special sessions
 
- 6.	Next meeting date:  Week of April 25-29.
+ 6.	Next meeting date:  Friday May 27th?
 
  7.	Any other business
 
