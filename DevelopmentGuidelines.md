@@ -12,16 +12,16 @@ questions about these procedures should be directed to the CABLE coordinator ( r
 This document should be read alongside other CABLE documentation available at
 https://trac.nci.org.au/trac/cable/wiki/CableDocuments , including:
 
- * The **CABLE user guide**, that describes how to download, compile and execute the CABLE code. This
+ * The **[CableUserGuide CABLE user guide]**, that describes how to download, compile and execute the CABLE code. This
    includes descriptions of initialisation, parameter selection and other model control procedures.
  * **Technical description** documents that outline the derivation and implementation of equations
    describing the physical processes that CABLE represents
-    * Kowalczyk et al., 2006, http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf
-    * Wang et al., 2010 describes CASA-CNP
-    * Wang et al., 2011 describes CABLE in the appendix.
- * **Guidelines for the use and development of CABLE** describes how CABLE is being managed
- * **Coding standards** – a description of the standards that CABLE code should aim to adhere to
- * **Basic benchmarking results from CABLE-2.0**
+    * [Kowalczyk et al., CMAR tech report, 2006.](http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf)
+    * [Wang et al., BG, 2010](http://www.biogeosciences.net/7/2261/2010/) describes CASA-CNP
+    * [Wang et al., JGR, 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml) describes CABLE in the appendix.
+ * **Guidelines for the use and development of CABLE** (this page) describes how CABLE is being managed
+ * **[CableCodingConvention Coding standards]** – a description of the standards that CABLE code should aim to adhere to
+ * **[CableBenchmarking Basic benchmarking results from CABLE-2.0]**
 
 ## CABLE users
 
