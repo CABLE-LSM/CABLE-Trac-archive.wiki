@@ -1,7 +1,8 @@
 If you have authored a paper published in 2016 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as
 * [http:ADDRESS_OF_PAPER PAPER_CITATION] NB. If you have an author with a capital within the 
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
-
+ * Jiang J, Wang YP, Yu MX, Li K, Shao YJ, Yan JH (2016). Responses of soil buffering capacity to acid treatment in three typical subtropical forests. Sciences of the Total Environment. Accepted 29th April 2016.
+ * Zhuang W, Cheng L, Whitley R, Shi H, Bering J, Wang Y, He L, Cleverly J, Eamus D and Y Q (2016) How energy and water availability constrain vegetation water-use along the North Australian Tropical Transect. International Journal of Plant Production, 10(3):403-434.
  * Haughton N, Abramowitz G, Pitman AJ, Or D, Best MJ, Johnson HR, Balsamo G, Boone A, Cuntz M, Decharme B, Dirmeyer PA, Dong J, Ek M, Guo Z, Haverd V, van den Hurk BJJ, Nearing GS, Pak B, Santanello JA Jr, Stevens LE and Vuichard N (2016) The plumbing of land surface models: is poor performance a result of methodology or data quality? Journal of Hydrometeorology, Accepted.
  * [Kala J, De Kauwe MG, Pitman AJ, Medlyn BE, Wang YP, Lorenz R and Perkins-Kirkpatrick SE (2016) Impact of the representation of stomatal conductance on model projections of heatwave intensity. Scientific Report, 6, 23418](http://www.nature.com/articles/srep23418).
  * Ukkola, AM, Pitman AJ, Decker M, De Kauwe MG, Abramowitz G, Kala J and Wang YP (2016) Modelling evapotranspiration during precipitation deficits: identifying critical processes in a land surface model. Hydrol. Earth Syst Sci. 20:2403-2419, doi:10.5194/hess-20-2403-2016.
