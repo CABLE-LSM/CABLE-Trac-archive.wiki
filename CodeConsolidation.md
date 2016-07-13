@@ -27,7 +27,7 @@ netcdf related routines (potential overlap with anyone else?)
 
 Branch(es): 
 
-Tickets:
+Tickets: #95 (transpiration, evaporation and run-off)
 
 Documentation:
 
@@ -35,13 +35,31 @@ Status:
 
 ### Mark's work
 
-Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-trunk 
+Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-trunk
 
-Tickets: #86
+CABLE-2.2.3-GW-Medlyn 
 
-Documentation:
+CABLE-2.2.3-GW-Medlyn-new-testing
 
-Status:
+Tickets: #86 (GSWP3 forcing capability), #97 (hydrology)
+
+Documentation: Decker 2015
+
+Status: cable_user%GSWP3 = .true.
+
+### Ruth's GLACE work
+
+Branch: https://trac.nci.org.au/trac/cable/browser/branches/Users/rzl561/CABLE-2.3.4_r2961_GLACE-typeForcing
+
+UM changes - https://access-svn.nci.org.au/trac/um/browser/branches/dev/rzl561/ACCESS-1.3_CABLE-2.0_repl_GLACE 
+
+Ticket: #96 (GLACE capability)
+
+Documentation: Word file in ticket, paper
+
+Status: On switch
+
+
 
 ### Long-standing tickets - potential bugs
 
@@ -63,7 +81,11 @@ Status:
 
 #70 Initialisation of owetfac
 
+#89 Issue with input filenames (solution tested but not yet in trunk?)
 
+#92 accounting for leap years
+
+#104 calcalbedosoil and patchout in namelist declaration but not namelist
 
 ### Long-standing tickets - potential improvements
 
@@ -82,3 +104,5 @@ Status:
 #74 initialisation of ktau counters in offline MPI version
 
 #82 carbon conservation. Both VH and YPW have potential fixed this but VH version improves but doesn't completely resolve problems in ACCESS runs and YPW version yet to be tested for ACCESS.
+
+#88 General land-use ticket - need more clarity over who has done/is doing what
