@@ -2,6 +2,7 @@ This page contains
  * plans for CABLE configurations in different applications e.g. [ACCESS-CM2](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/ACCESS-CM2#)
  * [land use change](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/LandUse#) plans for CABLE
  * slides (see attachments) from CABLE video conference meetings held on 25 March 2013 and 7 August 2013. The March meeting focussed on planned work with CABLE (generally single slide contributions) while the August meeting provided updates on CABLE related work. 
+ * [Code consolidation status and plans](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CodeConsolidation#), July 2016
 
 # Attachments
 
