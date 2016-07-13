@@ -35,9 +35,9 @@ Status:
 
 ### Mark's work
 
-Branch:
+Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-trunk 
 
-Tickets:
+Tickets: #86
 
 Documentation:
 
@@ -75,4 +75,10 @@ Status:
 
 #44 typo in FWSOIL_SWITCH name
 
-#55 single/double precision consistency
+#55, #83 single/double precision consistency
+
+#71 initialisation in soilsnow
+
+#74 initialisation of ktau counters in offline MPI version
+
+#82 carbon conservation. Both VH and YPW have potential fixed this but VH version improves but doesn't completely resolve problems in ACCESS runs and YPW version yet to be tested for ACCESS.
