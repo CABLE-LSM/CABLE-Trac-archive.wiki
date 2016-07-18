@@ -35,17 +35,30 @@ Status:
 
 ### Mark's work
 
-Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-trunk
+Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-2.2.3-GW-Medlyn/ (hydrology and GSWP3)
+
+Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-trunk/  (GSWP3 forcing ability only)
 
 CABLE-2.2.3-GW-Medlyn 
 
-CABLE-2.2.3-GW-Medlyn-new-testing
+Aside from IO and variables changes to cable_canopy (for surface wetness calculation and the Medlyn stomatal conductance) and an additional file (cable_soilsnow_GW.F90).
+Requires data for subgrid scale mean and standard deviation of slope (GSWP3_elevation_slope_mean_stddev.nc) in https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE_AUX-dev/ for offline GSWP3 runs.
+
+For use in ACCESS the files on a different grid are available on raijin.
 
 Tickets: #86 (GSWP3 forcing capability), #97 (hydrology)
 
 Documentation: Decker 2015
 
-Status: cable_user%GSWP3 = .true.
+Status: cable_user%GSWP3 = .true.   (GSWP3 forcing)
+Status: cable_user%GW_MODEL = .true. (New Hydrology)
+
+
+Branch: https://trac.nci.org.au/svn/cable/branches/Users/mrd561/CABLE-2.2.3-GW-Medlyn-Or-testing/
+
+Includes a switch (cable_user%or_evap = .true.) to use the pore model diffusion based resistance from Hanhigni and Or 2013, 2015.  Manuscript in process.
+
+
 
 ### Ruth's GLACE work
 
