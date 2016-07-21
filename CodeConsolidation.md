@@ -18,6 +18,18 @@ SLI: code isolated by switch, cable_user%SOIL_STRUC = 'sli', confirmed [?] no im
 
 POP: code isolated by switch, cable_user%CALL_POP, to confirm [?] that no impact if set to FALSE, then can go into trunk
 
+=### Vanessa's Work
+
+Branch: https://trac.nci.org.au/trac/cable/browser/branches/Users/vxh599/tr1714b_LU
+
+Tickets : # 109 Land-use Module, including gross LUC transitions and distinction between primary and secondary forest contributions to carbon balance
+# 110 Climate-dependent phenology, Climate-dependent spatial distribution of PFTs, Temperature acclimation of autotrophic respiration
+# 111 Daily CRU-NCEP forcing (down-scaled using weather generator), and applied to TRENDY experiments
+# 108 Fixes for negative carbon and nitrogen pools.
+
+
+======================================================================================================================
+
 Bug fixes/general CABLE code improvements (#73, #90, #93): compatibility/overlap/issues for other developments, implications across all applications
 
 Technical capability: See notes in ticket. Generally additional capability and tried not to impact functioning of original code. Has 'resurrected' some of the 
