@@ -23,13 +23,13 @@ POP: code isolated by switch, cable_user%CALL_POP, to confirm [?] that no impact
 Branch: https://trac.nci.org.au/trac/cable/browser/branches/Users/vxh599/tr1714b_LU
 
 Tickets : 
-# 109 Land-use Module, including gross LUC transitions and distinction between primary and secondary forest contributions to carbon balance
+#109 Land-use Module, including gross LUC transitions and distinction between primary and secondary forest contributions to carbon balance
 
-# 110 Climate-dependent phenology, Climate-dependent spatial distribution of PFTs, Temperature acclimation of autotrophic respiration
+#110 Climate-dependent phenology, Climate-dependent spatial distribution of PFTs, Temperature acclimation of autotrophic respiration
 
-# 111 Daily CRU-NCEP forcing (down-scaled using weather generator), and applied to TRENDY experiments
+#111 Daily CRU-NCEP forcing (down-scaled using weather generator), and applied to TRENDY experiments
 
-# 108 Fixes for negative carbon and nitrogen pools.
+#108 Fixes for negative carbon and nitrogen pools.
 
 
 ======================================================================================================================
