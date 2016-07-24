@@ -1,6 +1,7 @@
 If you have authored a paper published in 2016 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as
 * [http:ADDRESS_OF_PAPER PAPER_CITATION] NB. If you have an author with a capital within the 
 name e.g. McGregor, you need to prepend with an `!` to avoid the name being interpreted as a new Trac Page.
+ * Li JD, Wang YP,  Duan QY, Lu XJ, Pak B, Wiltshire A, Robertson E and Ziehn T (2016). Quantification and attribution of errors in the simulated annual gross primary production and latent heat fluxes by two global land surface models. Journal of Advances in Modeling Earth Systems, accepted.
  * Kowalczyk, E. A., Stevens, L. E., Law, R. M., Harman, I. N., Dix, M., Franklin, C. N., and Wang, Y.-P.: (2016) The impact on the surface climatology from changing the land surface scheme in the ACCESS(v1.0/1.1) climate model, Geosci. Model Dev., accepted.
  * Jiang J, Wang YP, Yu MX, Li K, Shao YJ, Yan JH (2016). Responses of soil buffering capacity to acid treatment in three typical subtropical forests. Sciences of the Total Environment. Accepted 29th April 2016.
  * Zhuang W, Cheng L, Whitley R, Shi H, Bering J, Wang Y, He L, Cleverly J, Eamus D and Y Q (2016) How energy and water availability constrain vegetation water-use along the North Australian Tropical Transect. International Journal of Plant Production, 10(3):403-434.
