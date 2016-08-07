@@ -60,6 +60,9 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>froot</td> <td>real</td> <td>(mp,ms)</td> <td>-</td> <td>0 - 1</td> <td>fraction of root in each soil layer</td> 
         </tr>
         <tr>
+            <td>betaroot</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 1</td> <td>beta parameter (Jackson et al. 1996) to calc. froot</td> 
+        </tr>
+        <tr>
             <td>albsoil</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0.0 – 0.9</td> <td>snow free shortwave soil reflectance (fraction)</td> 
         </tr>
         <tr>
@@ -108,13 +111,22 @@ being simulated. CABLE has “mp” land points/patches and “ms” soil layers
             <td>hc</td> <td>real</td> <td>(mp)</td> <td>m</td> <td>0 - 100</td> <td>height of canopy</td> 
         </tr>
         <tr>
+            <td>rholeaf (refl)</td> <td>real</td> <td>(mp,3)</td> <td>-</td> <td>0.0 – 0.5</td> <td>leaf reflectance</td> 
+        </tr>
+        <tr>
+            <td>tauleaf (taul)</td> <td>real</td> <td>(mp,3)</td> <td>-</td> <td>0.0 – 0.3</td> <td>leaf transmittance</td> 
+        </tr>
+        <tr>
             <td>shelrb</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1 – 3</td> <td>sheltering factor</td> 
         </tr>
         <tr>
-            <td>vbeta</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1- 20</td> <td>stomatal sensitivity to soil water</td> 
+            <td>vbeta</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>1 - 20</td> <td>stomatal sensitivity to soil water</td> 
         </tr>
         <tr>
-            <td>vcmax</td> <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>5e-6 - 1.5e-4</td> <td>maximum RuBP carboxylation rate top leaf</td> 
+            <td>extkn</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>0 - 10</td> <td>extinction coefficient for vertical profile of N</td> 
+        </tr>
+        <tr>
+            <td>vcmax</td> <td>real</td> <td>(mp)</td> <td>mol/m2/s</td> <td>1e-5 - 3e-4</td> <td>maximum RuBP carboxylation rate top leaf</td> 
         </tr>
         <tr>
             <td>xfang</td> <td>real</td> <td>(mp)</td> <td>-</td> <td>-1.0 - 0.5</td> <td>leaf angle parameter</td> 
