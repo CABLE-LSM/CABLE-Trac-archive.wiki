@@ -32,7 +32,11 @@
 
 For offline simulations, parameters in the table below need to be set to represent the site(s)/region(s) 
 being simulated. CABLE has “mp” land points/patches and “ms” soil layers. The ranges listed are 
-“physically possible” and mostly correspond to the optional checks in the CABLE offline code.
+“physically possible” and mostly correspond to the optional checks in the CABLE offline code. 
+They are mainly found in def_soil_params.txt and def_veg_params.txt or their latest versions. 
+Please note that some of the vegetation parameters are there for historical reasons and are not 
+used any more and are therefore absent in the following table. Please check the cable_common.F90 file 
+where these parameters are read in.
 
 ```
 #!html
