@@ -10,7 +10,7 @@
 
    ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms), #66 (initialisation bug), #89 - Jenkins tests?
 
-   iii) SLI and POP and other VH/LN enhancements, #18, #61, #73, #93, #90, #94. RL reminded BP.
+   iii) SLI and POP and other VH/LN enhancements, #18, #61, #73, #93, #90, #94. 
  
    iv) #95 (and #44)
 
