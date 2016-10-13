@@ -41,7 +41,7 @@
 
  a) AMOS conference 2017, abstract deadline passed
 
- 7. CABLE committee role, priorities, scope of coordinator's role  (see https://jules.jchmr.org/community/management for JULES management)
+ 7. CABLE committee role, priorities, scope of coordinator's role  (see https://jules.jchmr.org/community/management for JULES management, code management for CLM: https://trello.com/b/yzLcXkAx/cesm-clm-and-rtm-development )
 
  8.	Next meeting date:  Wednesday November 30th, 2pm?
 
