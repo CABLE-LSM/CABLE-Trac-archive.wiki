@@ -41,9 +41,10 @@
 
  a) AMOS conference 2017, abstract deadline passed
 
+ 7. CABLE committee role, priorities, scope of coordinator's role
 
- 7.	Next meeting date:  Wednesday November 30th, 2pm?
+ 8.	Next meeting date:  Wednesday November 30th, 2pm?
 
 
- 8.	Any other business
+ 9.	Any other business
 
