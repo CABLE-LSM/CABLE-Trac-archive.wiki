@@ -3,6 +3,7 @@
  1. Trunk updates:
 
  a) Updates this month (JS to add information)
+   1) See #128
 
  b) Updates in progress - JS to revise this list
 
