@@ -89,3 +89,14 @@
 
 
  9.	Any other business
+
+*Action items - September 2016*
+
+## Action items - October 2016
+ * Finalise documentation for trunk update (VH)
+ * Determine method for getting trunk to compile/run for ACCESS (JS)
+ * Merge #86 GSWP3 to current trunk (JS) 
+ * Work through remaining tickets at agenda 1b to assess status (JS)
+ * Advertise video conference and confirm program/speakers/discussion leads (RL)
+ * Initiate meeting of writing group for issues paper and circulate draft when available (RL)
+ * Set-up of 1000 points C-cycle test for general use (VH)
