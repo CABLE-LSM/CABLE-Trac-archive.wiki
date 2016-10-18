@@ -2,7 +2,7 @@
 
  1. Trunk updates:
 
- a) Updates this month (JS to add information)
+ a) Updates this month 
    1) See #128
    
    2) logs of updates @ https://trac.nci.org.au/trac/cable/log/trunk?action=stop_on_copy&rev=3825&stop_rev=3824&mode=stop_on_copy&verbose=on
@@ -15,25 +15,43 @@
    
    6)  I suggest we spam cable_users re: Jenkins usage once this is finalised.
 
- b) Updates in progress - JS to revise this list
+*Changes include bug fixes and addition of VH modules. Extra changes in progress to ensure backwards-compatibility of I/O. This version should be tagged but would be good to have a solution on ACCESS compiling and running first. Issue is associated with use of netcdf. Need to assess need for any further documentation. *
+
+ b) Updates in progress
 
    i) GSWP3 #86 - had approved but does this need new merge with trunk?
 
+*Yes*
+
    ii) #62 (radiation/albedo bug fix, ASAP), #92 (if BP confirms), #66 (initialisation bug), #89 - Jenkins tests? - are any of these included in the trunk update?
 
+*#66 done in this months update. #89 can be closed.*
+
    iii) SLI and POP and other VH/LN enhancements, #18, #61, #73, #93, #90, #94.  - presumably these all now in, but work still required for ACCESS applications??
+
+*Incorporated under #128 and have gone into trunk.*
  
    iv) #95 (and #44) - ??
 
+*#95 will overlap with Haverd2013 option. Needs to be switchable.*
+
    v) #70 - ready to go in - ??
+
+*JS to work through remaining tickets on this list and resolve where appropriate with input from BP.*
 
  2. CABLE community activities
 
  a) Trunk consolidation/priorities. See notes: [CodeConsolidation](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CodeConsolidation). Next steps (including action items from last meeting)?
 
+*MD hydrology to be next merge, then need to assess BP/YPW branch against trunk and consolidate.*
+
  b) CABLE video conference, October 26th. Program?
 
+*VH talk, then mostly discussion around bench-marking (YPW and GA to lead), I/O (CC and BP), role of CABLE committee and coordinator (RL).*
+
  3. Land-surface modelling issues paper (2 pages) for ACCESS roadmap planning meeting
+
+*Brief discussion as input to writing team for issues paper due Nov 14 (RL, HZ or ID and GA). Issue of CABLE pathway for NWP, DA. Draft document to be circulated when written (also to be circulated to ACCESS RLG group around Nov 7).*
 
  4. CABLE-JULES coupling
 
