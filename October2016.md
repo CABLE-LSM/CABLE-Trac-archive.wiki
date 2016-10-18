@@ -37,6 +37,8 @@
 
  b)	PALS
 
+ c)     C-cycle addition to test suite: 1000 pts TRENDY experiment?
+
  6. Meetings
 
  a) AMOS conference 2017, abstract deadline passed
