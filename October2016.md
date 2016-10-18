@@ -53,7 +53,7 @@
 
 *Brief discussion as input to writing team for issues paper due Nov 14 (RL, HZ or ID and GA). Issue of CABLE pathway for NWP, DA. Draft document to be circulated when written (also to be circulated to ACCESS RLG group around Nov 7).*
 
- 4. CABLE-JULES coupling
+ 4. CABLE-JULES coupling *not discussed*
 
  a) Progress with coupling into UM8.5 for ACCESS-CM2. 
 
@@ -63,17 +63,29 @@
 
  a)	CABLE technical test suite – Jenkins work (NH), ACCESS tests
 
+*Jenkins - helpful to differentiate between technical tests (compile/run/bitwise reproducible) with benchmarking tests. Is it feasible for Jenkins to be running simple quick tests as one process and longer set of tests as a batch job? Need to consider storage requirements and how many sets of test output are kept/archived. *
+
  b)	PALS
 
+*Not discussed.*
+
  c)     C-cycle addition to test suite: 1000 pts TRENDY experiment?
+
+*Need for a test with full C cycle. VH offering to set up and make available her 1000 pts test but needs to have Trendy data in common data area. VH to follow-up with BP about organising this and what documentation/permissions might be required. Not sure about feasibility of running this under Jenkins as takes a few hours. May be worth setting up a single-site test as well as an initial test.*
 
  6. Meetings
 
  a) AMOS conference 2017, abstract deadline passed
 
+*Proposal is to combine atmosphere-land sessions due to limited abstract submissions. Number of oral spots still to be confirmed.*
+
  7. CABLE committee role, priorities, scope of coordinator's role  (see https://jules.jchmr.org/community/management for JULES management, code management for CLM: https://trello.com/b/yzLcXkAx/cesm-clm-and-rtm-development )
 
+*Need to consider if we want to update the CABLE committee and coordinators role. Also note that CABLE roadmap proposed a technical support group. Currently just JS and BP fulfilling most of the function of that group. Suggest make this a discussion item at video conference.*
+
  8.	Next meeting date:  Wednesday November 30th, 2pm?
+
+*To be confirmed. *
 
 
  9.	Any other business
