@@ -90,7 +90,9 @@
 
  9.	Any other business
 
-*Action items - September 2016*
+## Action items - September 2016
+ * Documentation of namelist file (README?) (Who?)
+ * Update of user guide on wiki (Who?)
 
 ## Action items - October 2016
  * Finalise documentation for trunk update (VH)
