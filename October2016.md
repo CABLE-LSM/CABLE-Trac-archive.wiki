@@ -4,6 +4,11 @@
 
  a) Updates this month (JS to add information)
    1) See #128
+   2) logs of updates @ https://trac.nci.org.au/trac/cable/log/trunk?action=stop_on_copy&rev=3825&stop_rev=3824&mode=stop_on_copy&verbose=on
+   3) A part III of this series of updates will be made this afternoon once corresponding ".trunk_sumbal" files have been generated. However, these are largely obsolete as Jenkins testing is online.
+   4) ACCESS is at present unusable with the head of the trunk. Ad hoc modifications to the trunk to run in ACCESS can be made. Updating the trunk so that these are not necessary is in progress.
+   5) As this is such a large update, as well as removing immediate ACCESS capability, I suggest we spam cable_users?
+   6)  I suggest we spam cable_users re: Jenkins usage once this is finalised.
 
  b) Updates in progress - JS to revise this list
 
@@ -49,4 +54,3 @@
 
 
  9.	Any other business
-
