@@ -13,6 +13,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * Haverd, V., Smith, B., and Trudinger, C. M.: Process contributions of Australian ecosystems to interannual variations in the carbon cycle, Environmental Research Letters, 11, 054013, 2016.
  * Haverd, V., Smith, B., and Trudinger, C. (2016) Dryland vegetation response to wet episode, not inherent shift in sensitivity to rainfall, behind Australia's role in 2011 global carbon sink anomaly, Global Change Biology, doi: 10.1111/gcb.13202.
  * Ukkola, AM, Pitman AJ, Decker M, De Kauwe MG, Abramowitz G, Kala J and Wang YP (2016) Modelling evapotranspiration during precipitation deficits: identifying critical processes in a land surface model. Hydrol. Earth Syst Sci. 20:2403-2419, doi:10.5194/hess-20-2403-2016.
+ * [Ukkola A M, De Kauwe M G, Pitman A J, Best M J, Abramowitz G, Haverd V, Decker M, Haughton N (2016), Land surface models systematically overestimate the intensity, duration and magnitude of seasonal-scale evaporative droughts, Environmental Research Letters, 11, 104014.](http://iopscience.iop.org/article/10.1088/1748-9326/11/10/104012)
  * Zhu Z, Piao SL, Myneni RB, Huang M, Zeng Z, Canadell JG, Ciais P, Sitch S, Friedlingstein P, Arneth A, Stocker BD, Poulter B, Koven C, Cai C, Kate E, Yang H, Mao J, Penuelas J, Cheng L, Viovy N, Zeng N, Peng S, Zaehle S, Pugh T, Wang X, Pan Y, Wang YP and Li Y (2016) Greening of the Earth and its drivers. Nature Climate Change, published on line 25 April 2016, DOI:10.1038/NCLIMATE3004.
  * Whitley R, Bering J, Hutley LB, Abramowitz A, De Kauwe MG, Evans B, Haverd V, Li LH, Moore C, Ryu Y, Scheiter S, Schymanski SJ, Smith B, Wang YP, Williams M and Yu Q (2016) Challenges and opportunities in modelling savanna ecosystems. Biogeosciences Discuss, doi:10.5194/bg-2016-190.
  * Rasmussen M, Hastings A, Smith MJ, Agusto FB, Chen-Charpentier M, Hoffman FM, Jiang J, Todd-Brown KEO, Wang Y, Wang YP, Luo YQ (2016) Residence times and mean ages for nonautonomous and autonomous compartmental systems. Journal of Mathematical Biology, DOI:10.1007/s00285-016-0990-8.
@@ -25,6 +26,7 @@ name e.g. McGregor, you need to prepend with an `!` to avoid the name being inte
  * Trudinger, C. M., Haverd, V., Briggs, P. R., and Canadell, J. G.: Interannual variability in Australia's terrestrial carbon cycle constrained by multiple observation types, Biogeosciences Discuss., 2016, 1-29, 2016.
  *  Wang, Y. P., Jiang, J., Chen-Charpentier, B., Agusto, F. B., Hastings, A., Hoffman, F., Rasmussen, M., Smith, M. J., Todd-Brown, K., Wang, Y., Xu, X., and Luo, Y. Q.: 2016. Responses of two nonlinear microbial models to warming or increased carbon input, Biogeosciences, 13:887-902, doi:10.5194/bg-13-887-2016.
  *  Zhang, Yongqiang, Peña-Arancibia JL, McVicar TR, Chiew FHS, Vaze J, Liu L, Lu Xingjie, Zheng Z, Wang Yingping, Liu YY, Miralles D, Pan M (2016) Multi-decadal trends in terrestrial evapotranspiration and its components. Scientific Report, 6:19124, doi: 10.1038/srep19124. 
+
 
 
 
