@@ -9,5 +9,5 @@
  * [May 2015 video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoMay2015#)
  * [August 2015 video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoAug2015#)
  * [March 2016 video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoMar2016#)
- * [October 2016 video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VidoeOct2016#)
+ * [October 2016 video conference](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/VideoOct2016#)
  * [Other presentations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/OtherPresentations#)
