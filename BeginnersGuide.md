@@ -99,6 +99,20 @@ ENDIF
            g0 = (/-0.5,0.5/),                  
            g1 = (/0.0,20.0/),                 
 ```
+    Since the veg parameters are read in for both offline and online runs, changes are required in core/biogeophys/cable_common.F90, under TYPE vegin_type, add the new parameters to the list under the correct dimension
+```
+      REAL, DIMENSION(:),ALLOCATABLE ::           &
+         g0,       &
+         g1,       &
+```
+    and further down in the ALLOCATE block:
+```
+         vegin%g0( mvtype ), vegin%g1( mvtype ),             &
+```
+    and further down in the READ statements, add this at the right spot:
+```
+         READ(40,*) vegin%g0(jveg), vegin%g1(jveg)
+```
     In offline/cable_iovars.F90, for parameter IDs for writing the parameters to netcdf file, under TYPE parID_type
 ```
 INTEGER :: g0,g1
@@ -188,7 +202,7 @@ DEALLOCATE(vegin%g0, vegin%g1)
       DEALLOCATE(vegin%g0)
       DEALLOCATE(vegin%g1)
 ```
-   Now, to use these parameters in the code elsewhere, for example:
+   Now, to use these parameters in the code elsewhere, for example, add these lines to core/biogeophys/cable_canopy.F90:
 ```
 gswmin = veg%g0(i)
 g1 = veg%g1(i)
