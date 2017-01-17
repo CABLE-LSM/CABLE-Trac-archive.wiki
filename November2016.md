@@ -22,7 +22,7 @@
  a) Updates this month 
    1) See #128, #130
 
-*Covered under action items*
+*VH to close sub-tickets of #128. Cable canopy bug found by TZ/VH. Confirm fixed in trunk and add to ticket.*
   
  b) Updates in progress
 
@@ -41,6 +41,8 @@
 4. CABLE community activities
 
  a) I/O working group
+
+*BP joined the meeting to report on the I/O working group. Two detailed submissions (from Saudi Arabia and South Africa) were received following an email request for comments on CABLE I/O. Also comments from JK. AP also offered summer student project support. Working group met 30 Nov (MdK, BP, CC, JS). Discussed/defined potential issues/projects. Initialisation sequence - is better documentation sufficient? GA suggested flowchart. Potential project on met forcing interpolation of GSWP3, 3 hourly to 1 hourly. VH suggested use of weather generator. Sensitivity to temporal down-scaling method generally. Potential project on multiple tiles per grid-cell even for higher resolutions. S Africans want 30 pft. Initialisation would need a generalised format. VH noted that output currently limited to patch or grid-cell but not both. CC to share code/capability for pfts from hi-res MODIS. Could make a collection of different resolution pft maps. VH noted that potential veg also now available in code.*
 
  b) Trunk consolidation/priorities. See notes: [CodeConsolidation](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CodeConsolidation). 
 
