@@ -53,13 +53,13 @@
 10.	Any other business
 
 ## Action items - September 2016
- * Documentation of namelist file (README?) (Who?)
- * Update of user guide on wiki (Who?)
+ * Documentation of namelist file (README?) (Who?) **VH has/will put additional comments in namelist file.  JS considering namelist file split e.g. met forcing separate from switches. LN/VH already doing this e.g. luc.nml and cru.nml. CC possible concerns with this approach.**
+ * Update of user guide on wiki (Who?) **Assess need.**
 
 ## Action items - October 2016
- * Finalise documentation for trunk update (VH)
- * Determine method for getting trunk to compile/run for ACCESS (JS)
- * Merge #86 GSWP3 to current trunk (JS) 
- * Work through remaining tickets at agenda 1b to assess status (JS)
- * Initiate meeting of writing group for issues paper and circulate draft when available (RL)
- * Set-up of 1000 points C-cycle test for general use (VH)
+ * Finalise documentation for trunk update (VH) **RL to review #128**
+ * Determine method for getting trunk to compile/run for ACCESS (JS) **Trunk for ACCESS done, #130**
+ * Merge #86 GSWP3 to current trunk (JS) **Started. Check against Mark's branch**
+ * Work through remaining tickets at agenda 1b to assess status (JS) **Still to do**
+ * Initiate meeting of writing group for issues paper and circulate draft when available (RL) **Paper written**
+ * Set-up of 1000 points C-cycle test for general use (VH) **Some progress. Trendy forcing data made available.**
