@@ -4,7 +4,7 @@
  * Documentation of namelist file (VH/JS) 
  * Assess need for update of user guide on wiki
  * Review #128 documentation for trunk update (RL)
- * Merge #86 GSWP3 to current trunk (JS) 
+ * Merge #86 GSWP3 to current trunk (JS) **Discussed. Likely will be incorporated when MD submits his changes for trunk.**
  * Work through remaining tickets at agenda 1b to assess status (JS) 
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings (JS)
