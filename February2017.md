@@ -4,8 +4,7 @@
  * Documentation of namelist file (VH/JS) 
  * Assess need for update of user guide on wiki
  * Review #128 documentation for trunk update (RL)
- * Merge #86 GSWP3 to current trunk (JS) **Discussed. Likely will be incorporated when MD submits his changes for trunk.**
- * Work through remaining tickets at agenda 1b to assess status (JS) 
+ * Merge #86 GSWP3 to current trunk (JS) **Discussed. Likely will be incorporated when MD submits his changes for trunk.** 
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings (JS)
  * Close sub-tickets of #128 (VH) **Done**
@@ -40,8 +39,7 @@
  * Documentation of namelist file (VH/JS) 
  * Assess need for update of user guide on wiki
  * Review #128 documentation for trunk update (RL)
- * Merge #86 GSWP3 to current trunk (JS) 
- * Work through remaining tickets at agenda 1b to assess status (JS) 
+ * Merge #86 GSWP3 to current trunk (JS)  
  * Set-up of 1000 points C-cycle test for general use (VH) 
- * Start producing Ticket Reports for review at committee meetings (JS)
+ * Start producing Ticket Reports for review at committee meetings. Comprehensive report needed for March meeting (JS/RL)
  * Follow-up of CASA-CNP merge (JS/RL) 
