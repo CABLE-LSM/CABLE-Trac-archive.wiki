@@ -8,9 +8,9 @@
  * Work through remaining tickets at agenda 1b to assess status (JS) 
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings (JS)
- * Close sub-tickets of #128 (VH)
- * Check documentation for fix of canopy bug (VH/JS)
- * Follow-up of CASA-CNP merge (JS/RL)
+ * Close sub-tickets of #128 (VH) **Done**
+ * Check documentation for fix of canopy bug (VH/JS) **Done, ticket #129 **
+ * Follow-up of CASA-CNP merge (JS/RL) **JS started but looks difficult **
 
 2. [CABLE committee role and restructure, CABLE coordinator](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure#)
 
