@@ -35,3 +35,13 @@
 9. Next meeting: 1st or 8th March, 2pm
 
 10. Any other business
+
+### New and ongoing action items
+ * Documentation of namelist file (VH/JS) 
+ * Assess need for update of user guide on wiki
+ * Review #128 documentation for trunk update (RL)
+ * Merge #86 GSWP3 to current trunk (JS) 
+ * Work through remaining tickets at agenda 1b to assess status (JS) 
+ * Set-up of 1000 points C-cycle test for general use (VH) 
+ * Start producing Ticket Reports for review at committee meetings (JS)
+ * Follow-up of CASA-CNP merge (JS/RL) 
