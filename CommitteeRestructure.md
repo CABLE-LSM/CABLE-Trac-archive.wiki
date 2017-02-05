@@ -10,15 +10,17 @@ A proposal would be to have the committee made up of the leads of a number of wo
 
 Possible working groups could include
  * Strategy and resourcing
- * Core code management (trunk updates and code consolidation)
+ * Science (core) code management (trunk updates and code consolidation, biogeophysics and biogeochemistry)
  * CABLE offline (primarily I/O issues so could be the current I/O working group)
- * CABLE in ACCESS (primarily interface/coupling issues)
+ * CABLE coupled (primarily interface/coupling issues for ACCESS but could also include LIS/WRF, CCAM)
  * Benchmarking (development of tools/test cases and/or assessment of a code improvement against the agreed benchmarks)
 
 The working groups could initiate tasks relevant to their groups but the committee could also pass tickets to different working groups for action. Thus a committee agenda might include
  * ticket review: resolve or pass to relevant working group
  * reports from each working group, including progress on allocated tickets  - some tickets may need to pass through more than one working group e.g. code management and benchmarking
  * Community and communication activities (video conferences, workshops etc) 
+
+One aim of this restructure would be to resolve tickets more quickly than is currently being achieved.
 
 Should the coordinator be one of the working group leads or not?
 
