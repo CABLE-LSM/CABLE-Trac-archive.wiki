@@ -2,9 +2,15 @@
 
 1. Review action items
  * Documentation of namelist file (VH/JS) 
- * Assess need for update of user guide on wiki
+ * Assess need for update of user guide on wiki, including what is covered in [BeginnersGuide](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BeginnersGuide) and FAQs in [CableHelp](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHelp)
  * Review #128 documentation for trunk update (RL)
  * Merge #86 GSWP3 to current trunk (JS)  
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings. Comprehensive report needed for March meeting (JS/RL)
- * Follow-up of CASA-CNP merge (JS/RL) 
+ * Follow-up of CASA-CNP merge (JS/RL)
+ * Email CABLE list with information about committee restructure and request for feedback (RL)
+ * Update [CommitteeRestructure](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure) wiki page based on committee discussion (RL) 
+ * Follow-up MD progress with potential trunk contribution (VH?)
+ * Follow-up on Jenkins work (JS/GA)
+ * Make data location column for [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) table (RL)
+ * Instructions for adding a vegetation type to be documented on wiki (JK/JS)
