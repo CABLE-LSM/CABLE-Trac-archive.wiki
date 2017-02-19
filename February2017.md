@@ -13,6 +13,8 @@
 
 2. [CABLE committee role and restructure, CABLE coordinator](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure#)
 
+*General agreement that a restructure based around working groups was worth pursuing.  Email to be sent to CABLE list by RL for comment/feedback and to gauge interest in being involved. Discussed who committee should report to. Suggested that a regular update to key people (those with resource allocation roles) would be sufficient. Noted that communication is important for getting resources recognised and time allocations formalised. Discussed pros and cons of having coordinator also lead a working group, a more neutral vs a more invested coordinator. Agreed it needed someone passionate about CABLE and thinking holistically. JK raised CABLE LIS/WRF versions and whether they were more aligned to CABLE offline or CABLE coupled working groups. Agreed needed 'CABLE coupled' working group to be broader than just 'CABLE ACCESS'. Noted that 'Core code management' WG would be focussed on the science code and needed to include biophysics and biogeochemistry. Discussed what we are trying to improve through a restructure and noted a faster through-put of tickets and less reliance on JS for all technical implementation (of trunk updates).  RL to update [CommitteeRestructure](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure) wiki page to reflect discussion.*
+
 3. Ticket report
 
 4. Code consolidation and trunk updates
