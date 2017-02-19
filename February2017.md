@@ -17,31 +17,56 @@
 
 3. Ticket report
 
+*Not available. Quick check of new tickets showed #135 and #136 coming out of IH's work to check code in relation to coupling needs. Agreed that a comprehensive ticket report required for next meeting (JS).*
+
 4. Code consolidation and trunk updates
+
+*Need to clarify status of MD work. VH has updates to come and will ticket. CASA-CNP consolidation to continue to be pursued by Aspendale.*
 
 5. CABLE offline
 
  a) I/O working group 
+
+*UNSW student project worked on I/O interpolation. Tested spline code by aggregating flux tower data. Sensitivity to half, one, three, six hourly data etc.*
  
+
 6. CABLE in ACCESS
 
  a) Coupling
 
+*UM10.5 code is crashing early. Memory overwrite??*
+
 7. Benchmarking
+
+*Need to follow up on the Jenkins work to make sure it can be run by anyone and gets used.  GA visited ORNL and discussed linking of iLambs to PALS - seems workable.  Another 1-2 weeks to get basic PALS stable and then can try adding iLambs scripts.*
 
 8. Meetings
 
  a) AMOS conference including M. Raupach celebration
 
+*GA attending GEWEX meeting in China.*
+
 9. Next meeting: 1st or 8th March, 2pm
+
+*1st March*
 
 10. Any other business
 
+*Discussed where to locate and how to share CABLE output, particularly so people can assess a new model version against output from a previous version. NCI best option for accessibility. Short-term solution is to store in project space and make readable to everyone. Location can be noted in the table of CABLE simulations on the [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) page. RL to make extra column in table and advertise on the CABLE email list. Need to consider what needs we have for longer-term data curation. PALS may have some capacity.*
+
+*VH questioned the best way to add a vegetation type (wanting to split broadleaf evergreen into tropical and extra-tropical.  JK happy to share his notes on doing this, but should also be added to [BeginnersGuide](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BeginnersGuide).*
+
 ### New and ongoing action items
  * Documentation of namelist file (VH/JS) 
- * Assess need for update of user guide on wiki
+ * Assess need for update of user guide on wiki, including what is covered in [BeginnersGuide](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BeginnersGuide) and FAQs in [CableHelp](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHelp)
  * Review #128 documentation for trunk update (RL)
  * Merge #86 GSWP3 to current trunk (JS)  
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings. Comprehensive report needed for March meeting (JS/RL)
- * Follow-up of CASA-CNP merge (JS/RL) 
+ * Follow-up of CASA-CNP merge (JS/RL)
+ * Email CABLE list with information about committee restructure and request for feedback (RL)
+ * Update [CommitteeRestructure](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure) wiki page based on committee discussion (RL) 
+ * Follow-up MD progress with potential trunk contribution (VH?)
+ * Follow-up on Jenkins work (JS/GA)
+ * Make data location column for [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) table (RL)
+ * Instructions for adding a vegetation type to be documented on wiki (JK/JS)
