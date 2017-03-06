@@ -1,4 +1,6 @@
-# CABLE committee meeting, 1st March 2017, 2.00pm (AEST) 
+# CABLE committee meeting, 10th March 2017, 1.30pm (AEST) 
+
+Apologies: JK
 
 1. Review action items
  * Documentation of namelist file (VH/JS) 
@@ -8,9 +10,29 @@
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings. Comprehensive report needed for March meeting (JS/RL)
  * Follow-up of CASA-CNP merge (JS/RL)
- * Email CABLE list with information about committee restructure and request for feedback (RL)
- * Update [CommitteeRestructure](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure) wiki page based on committee discussion (RL) 
+ * Email CABLE list with information about committee restructure and request for feedback (RL) **Done**
+ * Update [CommitteeRestructure](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommitteeRestructure) wiki page based on committee discussion (RL) **Done**
  * Follow-up MD progress with potential trunk contribution (VH?)
  * Follow-up on Jenkins work (JS/GA)
- * Make data location column for [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) table (RL)
+ * Make data location column for [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) table (RL) **Done**
  * Instructions for adding a vegetation type to be documented on wiki (JK/JS)
+
+2. Committee restructure, feedback received, next steps
+
+3. Ticket review
+
+4. Cable consolidation and trunk updates
+
+5. Cable offline (I/O working group)
+
+6. Cable online
+
+ a) Coupling for ACCESS
+
+7. Benchmarking
+
+8. Meetings / conferences / workshops / video-conferences
+
+9. Next committee meeting
+
+10. Any other business
