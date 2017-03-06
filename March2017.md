@@ -33,6 +33,6 @@ Apologies: JK
 
 8. Meetings / conferences / workshops / video-conferences
 
-9. Next committee meeting
+9. Next committee meeting, Friday April 21st, 1.30pm
 
 10. Any other business
