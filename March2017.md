@@ -5,7 +5,7 @@ Apologies: JK
 1. Review action items
  * Documentation of namelist file (VH/JS) 
  * Assess need for update of user guide on wiki, including what is covered in [BeginnersGuide](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BeginnersGuide) and FAQs in [CableHelp](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHelp)
- * Review #128 documentation for trunk update (RL)
+ * Review #128 documentation for trunk update (RL) **Done. Reformatted for easier reading and to fix two links.**
  * Merge #86 GSWP3 to current trunk (JS)  
  * Set-up of 1000 points C-cycle test for general use (VH) 
  * Start producing Ticket Reports for review at committee meetings. Comprehensive report needed for March meeting (JS/RL)
