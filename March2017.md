@@ -19,7 +19,15 @@ Apologies: JK
 
 2. Committee restructure, feedback received, next steps
 
+*RL noted feedback received by email. Contributions from CC, AP, MdK, YPW, TZ, JK, BP, with EOI for coordinators position from VH and JS. Most feedback was mostly positive but noted the potential difficulty of finding enough people willing to contribute to a relatively large number of working groups. Need to have flexibility around working groups. Suggest having a committee member as contact point for each area and form working-groups as required. Initial contacts could be RL strategy/resourcing, VH science code, GA bench-marking, IH/JS CABLE coupling. Possibility of splitting coordinator role into science and technical and share between VH and JS. VH/JS/RL to meet and refine this idea. Next committee meeting to be relatively open, with email invite to potential new members of committee or those who could contribute to a working group. MdK, IH, PB, CC suggested.*
+
 3. Ticket review
+
+*As part of reviewing tickets, JS had redefined the milestones to 6 Report (the default), 5 Validation, 4 Low priority, 3 Implementation, 2 Submission, 1 Closed. Validation (5) would be when the committee make an initial assessment/allocate tickets to individuals/working groups to implement (3) or to leave for now (4). Submission (2) would be for code changes that are ready for review and to be approved for inclusion in the trunk.*
+
+*GA noted that this is different from a traditional use of milestones to define which changes are anticipated for which future releases. Unless/until we have a more defined release schedule this probably isn't a problem. May need to explore range of flags that can be attached to a ticket, e.g. version number is available and not generally used.*
+
+*Recent tickets, #134, #135, #136, #137 are all code inconsistencies reported by IH.*
 
 4. Cable consolidation and trunk updates
 
