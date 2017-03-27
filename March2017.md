@@ -35,18 +35,34 @@ Apologies: JK
  * *Merge of VH/MD code branches including SLI and hydrology*
  * *CASA-CNP merge - need to check what tickets are in the system and their status*
  * *Bug fixes from IH and others *
-* #84 *
+* JS noted that #84 was related to CASA-CNP. It is documentation on spin-up rather than a code issue. VH to combine with her current documentation and put onto the wiki. *
 
 5. Cable offline (I/O working group)
+
+*The summer student project produced some interesting results comparing 3 hourly and half-hourly timestep simulations. Any interest in continuing this? What impact for carbon? Is there a cumulative effect?*
+
+*A meeting is scheduled to discuss CABLE through LIS and future coupling plans given JULES-LIS coupling.*
 
 6. Cable online
 
  a) Coupling for ACCESS
 
+*UM10.5 running with CABLE, ~ 3 years. Output still to be checked. JS to follow up with MD.*
+
+*UM10.6 crashing after ~ 2 days.*
+
+*For CMIP6, need basic fixes then improved configuration. RL to check with TZ whether ACCESS-ESM1 has been run with Haverd flag.*
+
 7. Benchmarking
+
+*PALS up on web for internal testing, not at official domain name yet.  Aiming for switchable analysis engines e.g. iLambs (but slow to run). GA at meeting in May which will discuss use of PALS/iLambs for GSWP3 analysis. M Best keen to have LVT included.*
 
 8. Meetings / conferences / workshops / video-conferences
 
+*Not urgent. Discuss a video conference at next meeting.*
+
 9. Next committee meeting, Friday April 21st, 1.30pm
+
+*Agreed. RL to book webex and meeting rooms.*
 
 10. Any other business
