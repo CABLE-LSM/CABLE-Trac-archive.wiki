@@ -66,3 +66,16 @@ Apologies: JK
 *Agreed. RL to book webex and meeting rooms.*
 
 10. Any other business
+
+### Action items
+ * Documentation of namelist file (VH/JS) 
+ * Assess need for update of user guide on wiki, including what is covered in [BeginnersGuide](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/BeginnersGuide) and FAQs in [CableHelp](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHelp)
+ * Progress MD trunk contribution including #86 GSWP3 to current trunk (VH/JS)  
+ * Set-up of 1000 points C-cycle test for general use (VH) 
+ * Follow-up of CASA-CNP merge (JS/RL) 
+ * Follow-up on Jenkins work (JS/GA) 
+ * Instructions for adding a vegetation type to be documented on wiki (JK/JS) 
+ * Organise open committee meeting (RL)
+ * Define shared coordinator role (VH/JS/RL)
+ * Review CASA-CNP spin-up document (#84) and put onto wiki (VH)
+ * ACCESS-ESM1 test with Haverd flag (RL)
