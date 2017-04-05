@@ -1,8 +1,14 @@
 If you have authored a paper published in 2016 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
-•Kowalczyk, E. A., Stevens, L. E., Law, R. M., Harman, I. N., Dix, M., Franklin, C. N., and Wang, Y.-P.: The impact of changing the land surface scheme in ACCESS(v1.0/1.1) on the surface climatology, Geosci. Model Dev., 9, 2771-2791, doi:10.5194/gmd-9-2771-2016, 2016. 
+•Lu XJ, Wang YP, Reich PB, Wright IJ, Shi Z and Dai YJ (2017) variations in plant traits explain global biogeographic variations in areas covered major forest functional types. Global Ecology and Biogeography, 26, 304-317, doi:10.1111/geb.12535.
 
-•Li JD, Wang YP, Duan QY, Lu XJ, Pak B, Wiltshire A, Robertson E and Ziehn T (2016). Quantification and attribution of errors in the simulated annual gross primary production and latent heat fluxes by two global land surface models. Journal of Advances in Modeling Earth Systems, accepted. 
-•Jiang J, Wang YP, Yu MX, Li K, Shao YJ, Yan JH (2016). Responses of soil buffering capacity to acid treatment in three typical subtropical forests. Sciences of the Total Environment. Accepted 29th April 2016. 
+•Luo YQ, Shi Z, Xia JY, Liang JY, Jiang J, Wang Y, Manjo KC, Smith MJ, Ahlstrom A, Chen B, Hararuk O, Hastings Al, Hoffman F, Medlyn B, Niu SL, Rasmussen M, Todd-Brown K, Wang YP (2017). Transient Dynamics of Terrestrial Carbon Storage: Mathematical foundation and Numeric Examples. Biogeosciences, 14:145-161, doi:10.5194/bg-14-145-2017.
 
-•Zhuang W, Cheng L, Whitley R, Shi H, Bering J, Wang Y, He L, Cleverly J, Eamus D and Y Q (2016) How energy and water availability constrain vegetation water-use along the North Australian Tropical Transect. International Journal of Plant Production, 10(3):403-434. 
+•Jung M, Reistein M, Schwalm, CR, Huntingford C, Sitch S, Ahlstrom A, Arneth A, Camps-Valls G, Ciais P, Friedlingstein P, Gans F, Ichii K, Jain AK, Kato E, Papale D, Poulter B, Raduly B, Rodenbeck C, Tramontana G, Viovy N, Wang YP, Weber U, Zaehle S, Zeng N. (2017) Compensatory water effects link yearly global land CO2 sink changes to temperature. Nature. Doi:10.1038/nature20780.
+
+•Kauwe MDG, Medlyn BE, Walker AP, Zaehle S, Asao S, Guenet B, Harper A, Hickler T, Jain A, Luo YQ, Lu XJ, Luus K, Parton WJ, Shu S, Wang YP, Werner C, Xia JY, Pendall E, Morgan JA, Ryan EM, Carrillo Y, Dijkstra FA, Norby RJ (2017) Using multi-factor global change experiments to inform models: a model-data intercomparison at the semi-arid Prairie Heating and carbon dioxide enrichment experiment. Global Change Biology, doi:10.1111/gcb.13643.
+
+•Schimel D, Sellers P, Moore III B, Baker D, Berry J, Bowman K, Ciais P, Crisp FD, Denning S, Duren R, Friedlingstein P, Gierach M, Gurney K, Houghton RA, Huntzinger D, Hurtt G, Jucks K, Koster R, Koven C, Masek J, Miller JB, Moorcroft P, Nassar R, O’Dell C, Ott L, Pawson S, Quaife T, Riris H, Romanou N, Rousseaux C, Schuh A, Shevliakova E, Tucker J, Wang YP, Williams C, Xiao X and Yokota T (2016) Observing the carbon-climate system. arXiv:160.02106.
+
+•Zhang Q, Chen JM, Wang HM, Yang FT, Fan WL, Huang Q, Wang YP, Qiu F, Feng YK, Wang XJ and Zhang FM (2017). Improving the ability of the photochemical reflectance index to track canopy light use efficiency through differentiating sunlit and shaded leaves. Remote Sensing of Environment. 194,1-15.
+
