@@ -1,12 +1,14 @@
 If you have authored a paper published in 2017 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
+•De Kauwe MG, Medlyn BE, Walker AP, Zaehle S, Asao S, Guenet B, Harper A, Hickler T, Jain A, Luo YQ, Lu XJ, Luus K, Parton WJ, Shu S, Wang YP, Werner C, Xia JY, Pendall E, Morgan JA, Ryan EM, Carrillo Y, Dijkstra FA, Norby RJ (2017) Using multi-factor global change experiments to inform models: a model-data intercomparison at the semi-arid Prairie Heating and carbon dioxide enrichment experiment. Global Change Biology, doi:10.1111/gcb.13643.
+
 •Lu XJ, Wang YP, Reich PB, Wright IJ, Shi Z and Dai YJ (2017) variations in plant traits explain global biogeographic variations in areas covered major forest functional types. Global Ecology and Biogeography, 26, 304-317, doi:10.1111/geb.12535.
 
 •Luo YQ, Shi Z, Xia JY, Liang JY, Jiang J, Wang Y, Manjo KC, Smith MJ, Ahlstrom A, Chen B, Hararuk O, Hastings Al, Hoffman F, Medlyn B, Niu SL, Rasmussen M, Todd-Brown K, Wang YP (2017). Transient Dynamics of Terrestrial Carbon Storage: Mathematical foundation and Numeric Examples. Biogeosciences, 14:145-161, doi:10.5194/bg-14-145-2017.
 
 •Jung M, Reistein M, Schwalm, CR, Huntingford C, Sitch S, Ahlstrom A, Arneth A, Camps-Valls G, Ciais P, Friedlingstein P, Gans F, Ichii K, Jain AK, Kato E, Papale D, Poulter B, Raduly B, Rodenbeck C, Tramontana G, Viovy N, Wang YP, Weber U, Zaehle S, Zeng N. (2017) Compensatory water effects link yearly global land CO2 sink changes to temperature. Nature. Doi:10.1038/nature20780.
 
-•De Kauwe MG, Medlyn BE, Walker AP, Zaehle S, Asao S, Guenet B, Harper A, Hickler T, Jain A, Luo YQ, Lu XJ, Luus K, Parton WJ, Shu S, Wang YP, Werner C, Xia JY, Pendall E, Morgan JA, Ryan EM, Carrillo Y, Dijkstra FA, Norby RJ (2017) Using multi-factor global change experiments to inform models: a model-data intercomparison at the semi-arid Prairie Heating and carbon dioxide enrichment experiment. Global Change Biology, doi:10.1111/gcb.13643.
+•Ryan, E., Ogle, K., Peltier, D., Walker, A. P., De Kauwe, M. G., Medlyn, B. E., Williams, D. G., Parton, W., Asao, S., Guenet, B., Harper, A., Lu, X., Luus, K. A., Shu, S., Werner, C., Xia, J., Zaehle, S., Pendall, E. (2017) Gross primary production responses to warming, elevated CO2, and irrigation: quantifying the drivers of ecosystem physiology in a semiarid grassland. Global Change Biology, doi: 10.1111/gcb.13602.
 
 •Schimel D, Sellers P, Moore III B, Baker D, Berry J, Bowman K, Ciais P, Crisp FD, Denning S, Duren R, Friedlingstein P, Gierach M, Gurney K, Houghton RA, Huntzinger D, Hurtt G, Jucks K, Koster R, Koven C, Masek J, Miller JB, Moorcroft P, Nassar R, O’Dell C, Ott L, Pawson S, Quaife T, Riris H, Romanou N, Rousseaux C, Schuh A, Shevliakova E, Tucker J, Wang YP, Williams C, Xiao X and Yokota T (2016) Observing the carbon-climate system. arXiv:160.02106.
 
