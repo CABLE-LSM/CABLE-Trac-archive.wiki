@@ -1,5 +1,7 @@
 If you have authored a paper published in 2017 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
+•Zeng ZZ, Piao SL, Li LZX, Zhou LM, Ciais P, Wang T, Li Y, Lian X, Friedlingstein P, Mao JF, Myneni RB, Shi XY, Seneviratne SI and Wang YP (2016) Climate mitigation from vegetation biophysical feedbacks during the past three decades. Nature Climate Change, Accepted.
+
 •De Kauwe MG, Medlyn BE, Walker AP, Zaehle S, Asao S, Guenet B, Harper A, Hickler T, Jain A, Luo YQ, Lu XJ, Luus K, Parton WJ, Shu S, Wang YP, Werner C, Xia JY, Pendall E, Morgan JA, Ryan EM, Carrillo Y, Dijkstra FA, Norby RJ (2017) Using multi-factor global change experiments to inform models: a model-data intercomparison at the semi-arid Prairie Heating and carbon dioxide enrichment experiment. Global Change Biology, doi:10.1111/gcb.13643.
 
 •Lu XJ, Wang YP, Reich PB, Wright IJ, Shi Z and Dai YJ (2017) variations in plant traits explain global biogeographic variations in areas covered major forest functional types. Global Ecology and Biogeography, 26, 304-317, doi:10.1111/geb.12535.
