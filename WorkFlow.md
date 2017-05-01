@@ -28,7 +28,7 @@
 
  b) Any tickets that report a small change that has been sufficiently documented and tested may be immediately approved for inclusion in the trunk.
 
- c) Most tickets will be allocated to the appropriate working group (core science code, offline interface and I/O, ACCESS interface) for assessment and monitoring. *How do we want to handle changes that have impacts across code e.g. where initialisation is handled differently in offline and online?*
+ c) Most tickets will be allocated to the appropriate working group (core science code, offline interface and I/O, ACCESS interface) for assessment and monitoring. 
 
 5. Working group assessment of tickets should include
 
@@ -40,7 +40,7 @@
 
  d) Confirming that code change passes Jenkins-based technical integrity tests [including no impact when switch is off]
 
- e) Reviewing impact of code change across applications [as provided by developer in collaboration with key users??]
+ e) Reviewing impact of code change across applications [as provided by developer in collaboration with key users??. Need benchmarking tests as part of Jenkins suite]
 
 6. When a working group is satisfied that a ticketed change meets all requirements, the ticket is returned to the committee for approval to be implemented into the trunk
 
@@ -49,3 +49,4 @@
 ISSUES:
 
  * Trunk is updated while another development is in progress. Whose responsibility is it to keep up to date with trunk? Developer?
+ * How do we want to handle changes that have impacts across code e.g. where initialisation is handled differently in offline and online?
