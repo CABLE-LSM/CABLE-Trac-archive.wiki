@@ -46,7 +46,9 @@
 
 7. Trunk is updated by the technical coordinator and ticket is closed.
 
-ISSUES:
+ISSUES / QUESTIONS:
 
  * Trunk is updated while another development is in progress. Whose responsibility is it to keep up to date with trunk? Developer?
  * How do we want to handle changes that have impacts across code e.g. where initialisation is handled differently in offline and online?
+ * What size working group is desirable, 2-3 people of whom at least 1 needs to be a committee member?
+ * Is this the right set of working groups?
