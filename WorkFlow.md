@@ -22,10 +22,30 @@
 
  d) The branch that has been set up for the work to be done in, and the name of the switch that will be used.
 
-4. Each committee meeting with include a ticket review
+4. Each committee meeting will include a ticket review
 
  a) New tickets will be assessed. 
 
  b) Any tickets that report a small change that has been sufficiently documented and tested may be immediately approved for inclusion in the trunk.
 
- c) Most tickets will be allocated to the appropriate working group (core science code, offline interface and I/O, ACCESS interface) for assessment and monitoring.
+ c) Most tickets will be allocated to the appropriate working group (core science code, offline interface and I/O, ACCESS interface) for assessment and monitoring. *How do we want to handle changes that have impacts across code e.g. where initialisation is handled differently in offline and online?*
+
+5. Working group assessment of tickets should include
+
+ a) Identifying potential conflicts with other in-progress tickets
+
+ b) Checking coding standards [automated as per Met Office?]
+
+ c) Ensuring documentation is adequate 
+
+ d) Confirming that code change passes Jenkins-based technical integrity tests [including no impact when switch is off]
+
+ e) Reviewing impact of code change across applications [as provided by developer in collaboration with key users??]
+
+6. When a working group is satisfied that a ticketed change meets all requirements, the ticket is returned to the committee for approval to be implemented into the trunk
+
+7. Trunk is updated by the technical coordinator and ticket is closed.
+
+ISSUES:
+
+ * Trunk is updated while another development is in progress. Whose responsibility is it to keep up to date with trunk? Developer?
