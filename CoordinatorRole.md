@@ -1,6 +1,6 @@
 # Proposed coordinator role split between science and technical
 
-1. Ensure reporting needs on CABLE are met via a biennial report which will serve as (i) communication to managers (Helen, Andy, Rachel) and (ii) a record of code developments and acknowledgement of contributors, based on closed Tickets. (Science Coordinator). 
+1. Ensure reporting needs on CABLE are met via a biennial (6 monthly) report which will serve as (i) communication to managers (CSIRO e.g.CSC director and/or group leader, Unis e.g. ARCCSS/CE director , BoM) and (ii) a record of code developments and acknowledgement of contributors, based on closed Tickets. (Science Coordinator). 
 
 2.       Chair and document monthly Committee meetings (chairing and documenting to alternate between Science and Technical Coordinators)
 
