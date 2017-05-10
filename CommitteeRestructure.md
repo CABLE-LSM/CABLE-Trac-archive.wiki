@@ -44,3 +44,5 @@ Is this too large a departure from current practice?
 ## Committee comments from 10th March
 *RL noted feedback received by email. Contributions from CC, AP, MdK, YPW, TZ, JK, BP, with EOI for coordinators position from VH and JS. Most feedback was mostly positive but noted the potential difficulty of finding enough people willing to contribute to a relatively large number of working groups. Need to have flexibility around working groups. Suggest having a committee member as contact point for each area and form working-groups as required. Initial contacts could be RL strategy/resourcing, VH science code, GA bench-marking, IH/JS CABLE coupling. Possibility of splitting coordinator role into science and technical and share between VH and JS. VH/JS/RL to meet and refine this idea. Next committee meeting to be relatively open, with email invite to potential new members of committee or those who could contribute to a working group. MdK, IH, PB, CC suggested. *
 
+----
+[Back to agenda](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/May2017#)
