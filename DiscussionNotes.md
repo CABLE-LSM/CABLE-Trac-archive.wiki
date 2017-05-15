@@ -19,3 +19,7 @@ RL proposed two main roles for committee, managing trunk updates and community b
 ### Community building / communication
  * 3 monthly updates of what everyone is doing would be useful. Via video?
  * The ticketing system provides a mechanism for communication if everyone is using it.
+
+----
+
+Back to [agenda/minutes](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/May2017#)
