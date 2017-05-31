@@ -1,5 +1,3 @@
-Place holder for a document outlining priorities for code consolidation with regards to updating the trunk for ACCESS-CM2 and CMIP6.  This includes plans to address bug fixes and science enhancements.  wiki formatting is not yet complete
-
 **Foreward**
 The following is a (personal - INH) review of the current CABLE tickets in an attempt to scope and prioritise the effort needed to “finalise” a version of CABLE for use within CMIP6.  This is a necessary pre-cursor, but separate, step to the work needed to determine a configuration for CABLE in ACCESS. The prioritisation is based on an (incomplete) understanding of the requirements for CABLE within ACCESS as committed to the NESP projects (i.e. GCM simulations in contrast to ESM simulations).  Consequently aspects which
 
