@@ -1,28 +1,55 @@
 Place holder for a document outlining priorities for code consolidation with regards to updating the trunk for ACCESS-CM2 and CMIP6.  This includes plans to address bug fixes and science enhancements
 
-The following is a (personal) review of the current CABLE tickets in an attempt to scope and prioritise the effort needed to “finalise” a version of CABLE for use within CMIP6.  The prioritisation is based on an (incomplete) understanding of the requirements for CABLE within ACCESS as committed to the NESP projects (i.e. GCM simulations in contrast to ESM simulations).  Consequently aspects which
-•	involve identified bugs in the science code, 
-•	involve the coupled model or coupling between CABLE and the UM, or
-•	involve capability enhancements to the biophysics of the CABLE,
-are given more weight than enhancement affecting the offline code or the biochemistry.  This review/proposed development line is understood to be a first step in confirming the version of CABLE to be used in CMIP6 and a prerequisite for future work on determining a suitable CABLE configuration.
-An attempt has been made to identify clear connections between Tickets (numbers in brackets).  The areas of work have been grouped into aspects which are “trivial” (e.g. one-line bug fixes) requiring minimal testing, stand-alone developments (which require more extensive testing but should be implemented easily) and complex science developments (where multiple lines of development need to assessed for mutual compatibility prior to implementation).
+**Foreward**
+The following is a (personal - INH) review of the current CABLE tickets in an attempt to scope and prioritise the effort needed to “finalise” a version of CABLE for use within CMIP6.  This is a necessary pre-cursor, but separate, step to the work needed to determine a configuration for CABLE in ACCESS. The prioritisation is based on an (incomplete) understanding of the requirements for CABLE within ACCESS as committed to the NESP projects (i.e. GCM simulations in contrast to ESM simulations).  Consequently aspects which
 
-Recommendation 1:  A call to the community for new/urgent Tickets is undertaken to ensure that the community is fully aware of current work, imminent developments and expected time lines.  
 
-Trivial updates:
-The following is list of easy modifications to the current trunk.  These can (?) be implemented without the need for switches.  In the biophysics code
-67	An order of operations issue in the screen level calculations (addressed in #139).
-117	initialisation of variables in photosynthesis code for numerical/compiler reasons.
-120	Bugs within the soil moisture code using the default soil-snow scheme.
-122	Fix to correction term evaluation in cable_cbm (duplicated by #135, addressed in #137, #139)
-136	consistency of conditions of usage of latent heats between cable_canopy and cable_soilsnow (addressed in #137, #139)
-138	bug fix on the calculation of u* (covered in #139 and #152)
-147	bug fix to the diffuse albedo
-154	science refinement to the calculation of screen level variables over tall canopies.
+    * involve identified bugs in the science code, 
+
+    * involve the coupled model or coupling between CABLE and the UM, or
+
+    * involve capability enhancements to the biophysics of the CABLE,
+
+
+are given more weight than enhancement affecting the offline code or the biochemistry.  
+
+
+An attempt has been made to identify clear connections between Tickets.  The areas of work have been grouped into aspects which are **trivial** (e.g. one-line bug fixes) requiring minimal testing, **stand-alone developments** (which require more extensive testing but should be implemented easily) and **complex developments** (where multiple lines of development need to assessed for mutual compatibility prior to implementation).
+
+**Recommendation 1:**  A call to the community for new/urgent Tickets is undertaken to ensure that the community and consolidation effort is fully aware of current work, imminent developments and expected time lines.  
+
+
+## Trivial updates: known solutions
+The following is list of easy modifications to the current trunk.  These can (?) be implemented without the need for switches.  
+
+
+In the biophysics code
+
+#67	An order of operations issue in the screen level calculations (addressed in #139).
+
+#117	initialisation of variables in photosynthesis code for numerical/compiler reasons.
+
+#120	Bugs within the soil moisture code using the default soil-snow scheme.
+
+#122	Fix to correction term evaluation in cable_cbm (duplicated by #135, addressed in #137, #139)
+
+#136	consistency of conditions of usage of latent heats between cable_canopy and cable_soilsnow (addressed in #137, #139)
+
+#138	bug fix on the calculation of u* (covered in #139 and #152)
+
+#147	bug fix to the diffuse albedo
+
+#154	science refinement to the calculation of screen level variables over tall canopies.
+
+
 
 In the biochemistry code
-142	POP and PO-LUC updates
-144	CASA and SLI updates
+
+#142	POP and PO-LUC updates
+
+#144	CASA and SLI updates
+
+
 Recommendation 2:  9 of these 10 Tickets should form the focus of the initial stage of the next trunk update/merge process.  The exception is #136 which should wait until #137 is addressed.
 
 The following are CABLE code issues which are trivial in nature but need further discussion as to the appropriate way forward (switches may be needed for testing/backwards compatibility):
