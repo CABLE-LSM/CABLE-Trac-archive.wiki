@@ -146,7 +146,7 @@ This collection of code updates all involve CASA and associated land-cover attri
 
 
 ## GLACE configuration
-#96 noted the need for a particular non-standard capability for ACCESS arising from the GLACE-type experiments envisaged in LS3MIP (links to #106).  A proposed solution was devised for ACCESS1.4 however with the update to v10.6/JULES this needs to be revisited.  This is a primarily a technical development but one which deserves specific mention as it is tied to ACCESS and CMIP.  Whether such a development is required as part of the configuration for the main CMIP6 experiments, or can wait, is a matter for discussion.
+#96 noted the need for a particular non-standard capability for ACCESS arising from the GLACE-type experiments envisaged in LS3MIP (links to #106).  A proposed solution was devised for ACCESS1.4 however with the update to v10.6/JULES this needs to be revisited.  This is a primarily a technical development but one which deserves specific mention as it is tied to ACCESS and CMIP.  Whether such a development is required as part of the consolidation for the main CMIP6 experiments, or can wait, is a matter for discussion.
 
 
 
