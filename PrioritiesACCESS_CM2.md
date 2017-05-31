@@ -1,4 +1,4 @@
-Place holder for a document outlining priorities for code consolidation with regards to updating the trunk for ACCESS-CM2 and CMIP6.  This includes plans to address bug fixes and science enhancements
+Place holder for a document outlining priorities for code consolidation with regards to updating the trunk for ACCESS-CM2 and CMIP6.  This includes plans to address bug fixes and science enhancements.  wiki formatting is not yet complete
 
 **Foreward**
 The following is a (personal - INH) review of the current CABLE tickets in an attempt to scope and prioritise the effort needed to “finalise” a version of CABLE for use within CMIP6.  This is a necessary pre-cursor, but separate, step to the work needed to determine a configuration for CABLE in ACCESS. The prioritisation is based on an (incomplete) understanding of the requirements for CABLE within ACCESS as committed to the NESP projects (i.e. GCM simulations in contrast to ESM simulations).  Consequently aspects which
@@ -50,20 +50,38 @@ In the biochemistry code
 #144	CASA and SLI updates
 
 
-Recommendation 2:  9 of these 10 Tickets should form the focus of the initial stage of the next trunk update/merge process.  The exception is #136 which should wait until #137 is addressed.
+**Recommendation 2:**  9 of these 10 Tickets should form the focus of the initial stage of the next trunk update/merge process.  The exception is #136 which should wait until #137 is addressed.
 
+
+## Trivial updates: non-certain solutions
 The following are CABLE code issues which are trivial in nature but need further discussion as to the appropriate way forward (switches may be needed for testing/backwards compatibility):
-70	 initialisation of wetness factors %owetfac and %wetfac (has links to #97)
-106	initialisation of soil moisture variables (see also #96).  While addressing this issue we should also make frozen_limit (and other terms) a C% type parameter (#141)
-134	consistency and usage of canopy wetness factor %fwet
-148	heights used to force CABLE - with implications for dust and aerosol sources/sinks in Earth system simulations. 
-Discussions with Haverd suggest that issue #148 could be extended to consider whether offline forcing needs to be modified depending on canopy height etc (as per BIOS2) – but this is out of scope at the current time.  A one or two line code bug fix is suggested by #148 and is the minimum needed to be implemented.
 
-The following are important CABLE-ACCESS coding and/or configuration issues which should be trivial in nature to address but need further discussion as to the appropriate way forward:
-37	hardwired indices for lakes, glaciers etc. –  also the hardwired biome indices in the LUC code.
-40	hardwired root distribution in coupled CABLE.
-68	hardwired soil type and hence other soil parameter fields in coupled CABLE (see #125)
-81	updates to the PFT look-up table.
+
+#70	 initialisation of wetness factors %owetfac and %wetfac (has links to #97)
+
+#106	initialisation of soil moisture variables (see also #96).  While addressing this issue we should also make frozen_limit (and other terms) a C% type parameter (#141)
+
+#134	consistency and usage of canopy wetness factor %fwet
+
+#148	heights used to force CABLE - with implications for dust and aerosol sources/sinks in Earth system simulations.
+
+ 
+Discussions with Haverd suggest that issue #148 could be extended to consider whether the forcing for offline simulations needs to be modified depending on canopy height etc (as per BIOS2) – but this is out of scope at the current time.  A one or two line code bug fix is suggested within #148 and is the minimum needed to be implemented.
+
+
+## Trivial updates: configuration/capability extensions
+The following are important CABLE-ACCESS coding and/or configuration issues which should be trivial in nature to address but need further discussion as to the appropriate way forward
+
+
+#37	hardwired indices for lakes, glaciers etc. –  also the hardwired biome indices in the LUC code.
+
+#40	hardwired root distribution in coupled CABLE.
+
+#68	hardwired soil type and hence other soil parameter fields in coupled CABLE (see #125)
+
+#81	updates to the PFT look-up table (see also the PFT table changes suggested alongside #147)
+
+
 CABLE can probably accommodate #37 and #40 for CMIP6 (but not for implementation in the JULES repository).  #68, #81 and #125 will be needed for ACCESS CM2.
 
 Important stand-alone development(s):
