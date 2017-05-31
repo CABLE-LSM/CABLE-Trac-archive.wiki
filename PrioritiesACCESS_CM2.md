@@ -137,7 +137,7 @@ The consolidation and merge process, in particular switches and the order of imp
 
 **CASA and other ESM updates**
 This collection of code updates all involve CASA and associated land-cover attributes within CABLE.  It includes issues/code developments raised in #82 carbon conservation (and offline/online code differences); #114 a new nitrogen module; #115 negative NPP fixes; and #116 a fix to address oscillatory behaviour in the carbon pools.  Much of these developments are captured in #146.  
-(Perhaps) The primary reason for caution here surrounds ensuring internal consistency with other parts of CABLE and the plans for CASA within ACCESS for CMIP6 and as part of ACCESS-ESM.  In the latter case this includes the use (or not) of endogenous phenology and the land-cover change methodology (either through POP-LUC #128/#142 or the existing code #88).
+(Perhaps) The primary reason for caution here surrounds ensuring internal consistency with other parts of CABLE and the plans for CASA within ACCESS-ESM for CMIP6.  In the latter case this includes the use (or not) of prognostic LAI, endogenous phenology and the land-cover change methodology (either through POP-LUC #128/#142 or the existing code #88).
 
 
   
