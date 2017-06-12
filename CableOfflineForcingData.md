@@ -41,6 +41,9 @@ ln -s /g/data1/wd9/MetForcing/Global/GSWP2/*.nc .
   * Dirmeyer, P. A., X. Gao, M. Zhao, Z. Guo, T. Oki, and N. Hanasaki (2006), GSWP-2: Multimodel analysis and implications for our perception of the land surface, Bull. Am. Meteorol. Soc., 87, 1381–1397
 
 ### 2.  Global Soil Wetness Project 3 (GSWP3) Forcing
+ * GSWP3 forcing data has not been 
+released to the public yet. For any purpose except internal use, please 
+contact Hyungjun Kim (hjkim@iis.u-tokyo.ac.jp) in advance.
  * Description: GSWP3 is the new global forcing data derived from the 20th century reanalysis
  * Location: /g/data1/wd9/MetForcing/Global/GSWP3/Corr.20C2.05
  * Spatial Resolution: 0.5x0.5 degrees
