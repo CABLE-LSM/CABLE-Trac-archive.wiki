@@ -51,6 +51,10 @@ In the biochemistry code
 **Recommendation 2:**  9 of these 10 Tickets should form the focus of the initial stage of the next trunk update/merge process.  The exception is #136 which should wait until #137 is addressed.
 
 
+
+EDIT (20/6/2017 - inh599): #140 addresses the photosynthesis code for C4 vegetation.  This self-contained science enhancement can also be implemented as an 'easy, known fix.'
+
+
 ## Trivial updates: non-certain solutions
 The following are CABLE code issues which are trivial in nature but need further discussion as to the appropriate way forward (switches may be needed for testing/backwards compatibility):
 
