@@ -1,6 +1,7 @@
 If you have authored a paper published in 2017 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
-•Cheng L, Zhang L, Chiew FHS, Canadell JG, Zhan F, Wang Y-P, HU XQ and Lin KR (2017) Quantifying the impacts of vegetation changes on catchment storage-discharge dynamics using paired catchment data. Water Resources Research, Accepted 25th June 2017.
+•Cheng L, Zhang L, Chiew FHS, Canadell JG, Zhan F, Wang Y-P, HU XQ and Lin KR (2017) Quantifying the impacts of vegetation changes on catchment storage-discharge dynamics using paired catchment data. Water Resources Research, 53,
+doi:10.1002/2017WR020600.
 
 •Xia, JZ, Yuan WP, Wang YP and Zhang QG (2017). Adaptive carbon allocation by plants enhances the terrestrial carbon sink. Nature Scientific Report. 7:3341, doi:10.1018/s41598-017-03574-3.
 
