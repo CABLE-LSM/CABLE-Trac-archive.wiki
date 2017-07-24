@@ -4,7 +4,7 @@ If you have authored a paper published in 2017 that uses CABLE and is not on the
 
 •Xia, JZ, Yuan WP, Wang YP and Zhang QG (2017). Adaptive carbon allocation by plants enhances the terrestrial carbon sink. Nature Scientific Report. 7:3341, doi:10.1018/s41598-017-03574-3.
 
-•Cheng L, Zhang L, Wang YP, Canadell JG, Chiew FHS, Li LH, Miralles DG, Piao SL, Zhang YQ (2017) Recent increases in terrestrial carbon uptake at little cost to the water cycle. Nature Communications, Accepted on 10th May 2017.
+•Cheng L, Zhang L, Wang YP, Canadell JG, Chiew FHS, Li LH, Miralles DG, Piao SL, Zhang YQ (2017) Recent increases in terrestrial carbon uptake at little cost to the water cycle. Nature Communications,110, doi:10.1038/s41467-017-00114-5. 
 
 •Zeng ZZ, Piao SL, Li LZX, Zhou LM, Ciais P, Wang T, Li Y, Lian X, Friedlingstein P, Mao JF, Myneni RB, Shi XY, Seneviratne SI and Wang YP (2017) Climate mitigation from vegetation biophysical feedbacks during the past three decades. Nature Climate Change, 7:432-436, doi:10.1038/nclimate3299.
 
