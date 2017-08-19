@@ -1,5 +1,7 @@
 If you have authored a paper published in 2017 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
+•Li LH, Wang YP, Beringer J, Shi H, Cleverly J, Cheng L, Eamus D, Huete A, Hutley L, Lu XJ, Piao SL, Zhang L, Zhang YQ and Q Yu. (2017). Responses of LAI to rainfall explain contrasting sensitivities to carbon uptake between forest and non-forest ecosystems in Australia. Scientific Reports. Accepted on 14th August 2017
+
 •Cheng L, Zhang L, Chiew FHS, Canadell JG, Zhan F, Wang Y-P, HU XQ and Lin KR (2017) Quantifying the impacts of vegetation changes on catchment storage-discharge dynamics using paired catchment data. Water Resources Research, 53,
 doi:10.1002/2017WR020600.
 
