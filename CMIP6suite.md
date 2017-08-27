@@ -10,10 +10,13 @@ All source code is extracted from  MOSRS. All source code relevant to CABLE is e
 **Note:** default CASA-CNP is switched on:
 
 
-Comparisson of walltime for first month (Caveat:assumed to be statistically indicative)
+Comparisson of walltime for first month: 
 
-icycle=0   Walltime Used: 00:XX:XX
-icycle=3   Walltime Used: 00:XX:XX
+icycle=0   Walltime Used: 00:43:09
+
+icycle=3   Walltime Used: 00:59:50
+
+Assuming this is roughly indicative of the relative times required by each model this likley gives us ~20 months per day with CASA on and ~26 months per day with CASA off.
 
 
 
