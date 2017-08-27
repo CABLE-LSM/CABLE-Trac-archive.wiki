@@ -32,8 +32,8 @@ icycle=3   Walltime Used: 00:XX:XX
 
 **Note:**Known issues (Ticketed with CABLE)
 
-* CASA pools are initialized to zero. Soil order = 4.0
+* #161 - CASA pools are initialized to zero. Soil order = 4.0
 
-* Soil/snow initializations still to be evaluated (I "think" they are reasonably OK)
+* #162 - Soil/snow initializations still to be evaluated (I "think" they are reasonably OK)
 
-* With CASA-CNP switched on it most land points seem to behaving as expected, however one point on the Norther Coast of Finland/Norway?? has very large values
+* #163 - With CASA-CNP switched on it most land points seem to behaving as expected, however one point on the Norther Coast of Finland/Norway?? has very large values
