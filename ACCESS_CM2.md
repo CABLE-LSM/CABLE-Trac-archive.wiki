@@ -26,7 +26,7 @@ Key metrics that should be checked include
  * #30, #48
 
 ### 3. FWSOIL parameterisation
- * CABLE provides 3 options for calculating soil water uptake efficiency, ‘standard’, ‘non-linear extrapolation’, ‘Lau and Ktaul’ (based on Lau and Katul 2000). ACCESS1.4 uses ‘standard’. Lau and Katul version performed better (especially combined with hydraulic redistribution for offline site tests, Li et al, JGR, 2012)
+ * CABLE provides 3 options for calculating soil water uptake efficiency, ‘standard’, ‘non-linear extrapolation’, ‘Lai and Ktaul’ (based on Lai and Katul 2000). ACCESS1.4 uses ‘standard’. Lai and Katul version performed better (especially combined with hydraulic redistribution for offline site tests, Li et al, JGR, 2012)
  * Coding: complete and in trunk
  * Switch: cable_user%FWSOIL_SWITCH
  * Testing: Need to confirm what offline testing has been done. No ACCESS tests to date.
