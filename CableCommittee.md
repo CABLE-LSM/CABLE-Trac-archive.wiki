@@ -10,6 +10,7 @@ The current CABLE committee comprises:
  * **Vanessa Haverd**. Vanessa is a land surface modeller from CSIRO O&A, Canberra. Her interests include Australian continental water, carbon and nutrient cycles; developing biophysical models; model-data fusion using multiple constraints.
  * **Jhan Srbinovsky**. Jhan is employed at CSIRO O&A, Aspendale as a software engineer in the CABLE group.
  * **Jatin Kala** is a [Lecturer in Atmospheric Science at Murdoch University](http://profiles.murdoch.edu.au/myprofile/jatin-kala/), Perth, Western Australia, and also an Associate Investigator with the [Centre of Excellence for Climate System Science](http://www.climatescience.org.au/). He is generally interested in land-atmosphere interactions and CABLE model development.
+ * **Martin De Kauwe**. Martin is researcher at the [Climate Change Research Centre](http://www.ccrc.unsw.edu.au/) at UNSW. He is broadly interested in vegetation responses to global change.
 
 The CABLE committee meets approximately monthly with minutes available at [CommiteeMinutes](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommiteeMinutes). 
 
