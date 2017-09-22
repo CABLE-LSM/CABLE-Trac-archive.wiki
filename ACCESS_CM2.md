@@ -35,7 +35,7 @@ Key metrics that should be checked include
  * description
  * Coding: in trunk but hard-wired to veg types 2 and 7. Generalise so that user selects which pfts applied to.
  * Switch: redistrb
- * Testing: ACCESS1.3 tests were promising. Need to repeat, checking more pfts, and interaction with FWSOIL parameterisation (3) and froot distribution (5)
+ * Testing: ACCESS1.3 tests were promising. Need to repeat, checking more pfts, and interaction with FWSOIL parameterisation (3) and froot distribution (5). NB. I (Martin) think a bit of care needs to be taken with testing here, there were some odd results when this was switched on in offline, single-point comparisons (EucFACE experiment).
   
 ### 5.	froot
  * froot is fixed in ACCESS across all pfts, offline calculates froot from rootbeta and soil depth (and may have problems for rootbeta>0.978). It would be good to reconcile across versions and have the ability for ACCESS to have pft dependent root depths
