@@ -1,5 +1,7 @@
 If you have authored a paper published in 2017 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
+•Wieder W, Hartman M, Sulman B, Wang YP and Bonan G (2017) Carbon cycle confidence and uncertainty: exploring variation among soil biogeochemical models. Global Change Biology. Accepted 8th November 2017.
+
 •Li LH, Wang YP, Beringer J, Shi H, Cleverly J, Cheng L, Eamus D, Huete A, Hutley L, Lu XJ, Piao SL, Zhang L, Zhang YQ and Q Yu. (2017). Responses of LAI to rainfall explain contrasting sensitivities to carbon uptake between forest and non-forest ecosystems in Australia. Nature Scientific Reports. 7: 11720 | DOI:10.1038/s41598-017-11063-w.
 
 •Cheng L, Zhang L, Chiew FHS, Canadell JG, Zhan F, Wang Y-P, HU XQ and Lin KR (2017) Quantifying the impacts of vegetation changes on catchment storage-discharge dynamics using paired catchment data. Water Resources Research, 53,
