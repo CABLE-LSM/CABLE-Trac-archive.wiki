@@ -32,3 +32,24 @@ rev_corr=.true.
 l_revised_coupling=.true.  !if possible
 ```
 
+
+### Default Configuration  *This is what is in the Coupled Run at present
+Jhan: 
+```
+cable_user%diag_soil_resp='ON '
+cable_user%fwsoil_switch='standard'
+cable_user%leaf_respiration='OFF'
+cable_user%run_diag_level='BASIC'
+redistrb=.false.
+satuparam=0.8
+wiltparam=0.5
+cable_user%cable_runtime_coupled=.TRUE.
+cable_user%l_new_reduce_soilevp=.FALSE.
+cable_user%l_new_roughness_soil=.FALSE.
+cable_user%l_new_runoff_speed=.FALSE.
+cable_user%ssnow_potev=''
+l_casacnp=.false.
+icycle=0
+```
+
+
