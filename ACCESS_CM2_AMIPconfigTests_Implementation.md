@@ -41,7 +41,7 @@ rev_corr=.true.
 ```
 
 ```
-# app/um/opt/rose-app-test_alpha.conf
+# app/um/opt/rose-app-test_beta.conf
 [namelist:cable]
 soil_struc=default
 gw_model=true
