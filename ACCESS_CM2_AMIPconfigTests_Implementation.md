@@ -1,4 +1,3 @@
-[[PageOutline]]
 ## Background
 
 
@@ -41,7 +40,7 @@ rev_corr=.true.
 ```
 
 ```
-# app/um/opt/rose-app-test_beta.conf
+# app/um/opt/rose-app-test_alpha.conf
 [namelist:cable]
 soil_struc=default
 gw_model=true
@@ -65,9 +64,9 @@ Say we define a parameter 'test_case' like so:
 [scheduling]
     [[dependencies]]
         [[[R1]]]
-            graph # "fcm_make> recon => atmos_main<test_case>
+            graph # "fcm_make> recon => atmos<test_case>
         [[[[RESUB]]]]
-            graph # "atmos_main<test_case>[-[RESUB]]> atmos_main<test_case>
+            graph # "atmos<test_case>[-[RESUB]]> atmos<test_case>
 ```
 
 There are now two separate 'atmos' jobs with identical graphs. The advantage is that more tests can be added by modifying the parameter definition, without having to look at the dependency graph any more.
@@ -75,7 +74,7 @@ There are now two separate 'atmos' jobs with identical graphs. The advantage is 
 In order to get the parameterised tasks to load the correct model configuration we add the parameter name to the environment variable '$ROSE_APP_OPT_CONF_KEYS' like so:
 ```
 [runtime]
-    [[atmos_main<test_case>]]
+    [[atmos<test_case>]]
         [[[environment]]]
             ROSE_APP_OPT_CONF_KEYS = ${CYLC_TASK_PARAM_test_case} ${ROSE_APP_OPT_CONF_KEYS}
 ```
@@ -85,93 +84,3 @@ The environment variable '${CYLC_TASK_PARAM_test_case}' gets expanded to the cur
 
  - Create 'opt config' files which specify the configuration changes to test
  - Add these test configs to Cylc using parameterised tasks
-
-### Post-processing stage
-
-To post-process the model outputs after each model CRUN we can create a new app, that just runs a simple script. If the model configuration option 'l_postp' is set to 'True', once the model has finished writing to an output file (which may take multiple CRUNS in the case of e.g. seasonal averages) the model will create an empty file '$OUTPUT.arch' showing that that file is safe to post-process [UMDP Y01 Sec. 2.2](https://code.metoffice.gov.uk/doc/um/latest/papers/umdp_Y01.pdf).
-
-A sample script that looks for these files, then converts them to NetCDF using the Iris library is
-```
-#!/bin/bash
-# app/nci_archive/bin/nci_archive.sh
-# Post-processing script using iris2netcdf
-set -eu
-
-module use /g/data3/hh5/public/modules  
-module load parallel
-module load conda/analysis3
-
-# Path to '.arch' files
-ARCH_PATH="${SUITE_WORK_DIR}/${CYCLE}/${TASK}"
-
-# Names of files we need to archive
-ARCH_FILES=$(find ${ARCH_PATH} -size 0 -type f -name \*.arch -printf '%f\n' | sed 's/\.arch$//')
-
-mkdir -p "${OUTPUT_DIR}"
-
-parallel --verbose --jobs ${PBS_NCPUS:-2} iris2netcdf "${INPUT_DIR}/{}" -o "${OUTPUT_DIR}/{}.nc" ::: ${ARCH_FILES}
-```
-Note the use of gnu parallel to run multiple conversions simultaneously. Some mucking about with paths is required because the '.arch' files are kept in the Cylc work directory, while the actual output files are kept under the data directory.
-
-The app config for this job is:
-```
-# app/nci_archive/rose-app.conf
-[command]
-default=nci_archive.sh
-[env]
-SUITE_WORK_DIR = ${CYLC_SUITE_WORK_DIR}
-TASK = atmos_main_${CYLC_TASK_PARAM_test_case}
-CYCLE = ${CYLC_TASK_CYCLE_POINT}
-INPUT_DIR = ${DATAM}
-OUTPUT_DIR = ${ROSE_DATA}/archive/${CYLC_TASK_PARAM_test_case}
-```
-
-The exact conversion script, as well as the correct output location for the processed files, will depend on what the analysis scripts need.
-
-The Cylc implementation is pretty simple, it also makes use of the parameterised tasks:
-```
-
-[scheduling]
-    [[dependencies]]
-        [[[[RESUB]]]]
-            graph # "atmos_main<test_case>> nci_archive<test_case>"
-[runtime]
-    [[nci_archive<test_case>]]
-        inherit = HPC
-        [[[directives]]]
-            -l ncpus = 4
-            -l mem = 8gb
-```
-
-#### Summary
-
- - The exact conversion will depend on the requirements of the analysis pipeline
- - Files to process can be spotted using the '*.arch' files
-
-## Current Status
-
- - [ ] Need a base configuration to apply these to.
-   Possible jobs are:
-    - u-ap747: Jhan's CABLE AMIP run
-    - u-ar180, u-ar560: Mark's CABLE AMIP runs, based off of u-ap747 with unspecified modifications & currently not working
- - [ ] Need the analysis scripts to run
-    - Mark has scripts to: evaluate annual and seasonal mean precipitation, terrestrial ET, long and short wave radiation at the surface (land), cloud fractions at low, mid, and high levels, 2m temperature, max 2m temperature, and min 2m temperature
-    - Unknown where these are
-
- - The configuration settings given by Mark and Ian have different names to the namelists used by Jhan's run - Have the variable names been changed over time?
-
-### Meeting 20180209
-
- - We will start from Jhan's AMIP run u-ap747
-     - There was a question about the vegetation parameters being different from those used in the coupled run - will this need to be corrected?
-
- - Martin will add in the STASH settings so that the CABLE variables are output, and add in a post-processing step to convert the output to netcdf
-
- - Mark will send his analysis scripts to Scott
-
- - Scott will integrate the output from the model with the analysis scripts
-
- - We will worry about the different test scenarios once the base configuration is working
-
- - The output from the analysis will go into /g/data/p66/accessdev-web, so that they can be seen from the web server
-     - This will include the namelist parameters etc. that were used for that run
