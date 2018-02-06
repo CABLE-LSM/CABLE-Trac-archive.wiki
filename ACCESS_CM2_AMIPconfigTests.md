@@ -54,4 +54,39 @@ l_casacnp=.false.
 icycle=0
 ```
 
+## * Ian: *
+
+### Default configuration
+Noting that this is just for the physical climate and attempting to minimise the science changes within CABLE between this default and ACCESS1.3
+```
+soil_struc=default
+fwsoil=Haverd2013
+gs_switch=default
+rev_corr=.true.
+l_revised_coupling=.true.  
+cable_user%ssnow_potev=''
+redistrb=.false.
+```
+
+The choice on gw_switch (i.e. medlyn or another) may come down to whether the dry asymptotic limit is critical.
+
+Use of cable_user%ssnow_potev='P-M' is better science-wise, but is incorrectly coded.
+
+### Alternate configurations to consider
+```
+gs_switch = medlyn
+gw_model - noting that we may have to consider inland water bodies in more detail
+litter and/or Or_model
+hydraulic redistribution
+```
+
+We should also follow up on
+```
+l_runoff_reduction
+l_reduce_soil_evap - in partnership with Or_model and litter
+fix_access_roots
+```
+
+
+
 
