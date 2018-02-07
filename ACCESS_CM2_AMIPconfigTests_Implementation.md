@@ -147,3 +147,13 @@ The Cylc implementation is pretty simple, it also makes use of the parameterised
 
  - The exact conversion will depend on the requirements of the analysis pipeline
  - Files to process can be spotted using the '*.arch' files
+
+## Current Status
+
+ - [ ] Need a base configuration to apply these to.
+   Possible jobs are:
+    - u-ap747: Jhan's CABLE AMIP run
+    - u-ar180, u-ar560: Mark's CABLE AMIP runs, based off of u-ap747 with unspecified modifications
+ - [ ] Need the analysis scripts to run
+    - Mark has scripts to: evaluate annual and seasonal mean precipitation, terrestrial ET, long and short wave radiation at the surface (land), cloud fractions at low, mid, and high levels, 2m temperature, max 2m temperature, and min 2m temperature
+    - Unknown where these are
