@@ -157,3 +157,5 @@ The Cylc implementation is pretty simple, it also makes use of the parameterised
  - [ ] Need the analysis scripts to run
     - Mark has scripts to: evaluate annual and seasonal mean precipitation, terrestrial ET, long and short wave radiation at the surface (land), cloud fractions at low, mid, and high levels, 2m temperature, max 2m temperature, and min 2m temperature
     - Unknown where these are
+
+ - The configuration settings given by Mark and Ian have different names to the namelists used by Jhan's run - Have the variable names been changed over time?
