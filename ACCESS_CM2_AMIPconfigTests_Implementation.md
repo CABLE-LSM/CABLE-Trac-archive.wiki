@@ -159,3 +159,19 @@ The Cylc implementation is pretty simple, it also makes use of the parameterised
     - Unknown where these are
 
  - The configuration settings given by Mark and Ian have different names to the namelists used by Jhan's run - Have the variable names been changed over time?
+
+### Meeting 20180209
+
+ - We will start from Jhan's AMIP run u-ap747
+     - There was a question about the vegetation parameters being different from those used in the coupled run - will this need to be corrected?
+
+ - Martin will add in the STASH settings so that the CABLE variables are output, and add in a post-processing step to convert the output to netcdf
+
+ - Mark will send his analysis scripts to Scott
+
+ - Scott will integrate the output from the model with the analysis scripts
+
+ - We will worry about the different test scenarios once the base configuration is working
+
+ - The output from the analysis will go into /g/data/p66/accessdev-web, so that they can be seen from the web server
+     - This will include the namelist parameters etc. that were used for that run
