@@ -88,5 +88,14 @@ fix_access_roots
 ```
 
 
+## * Anna: *
+
+Same switches as detailed by Mark (mrd561).
+
+Aside from general metrics (e.g. climatologies), also suggest:
+
+1) Rainfall variability at seasonal and interannual scales (e.g. coefficient of variation)
+
+2) Partitioning between sensible and latent heat at seasonal scales. Noting limited obs but known to be poorly simulated by default (offline) CABLE
 
 
