@@ -98,3 +98,12 @@ Aside from general metrics (e.g. climatologies), also suggest:
 2) Partitioning between sensible and latent heat at seasonal scales. Noting limited obs but known to be poorly simulated by default (offline) CABLE
 
 
+## * Bernard: *
+
+Initially, I have some confusion about the 'default configuration' mentioned all over the page. Jhan's default configuration is using the same ones as in ACCESS 1.3; we still need this run to compare with old results as a sanity check as we still have not solved the present-day run problem. Ian's default should better be named as 'CM2 basic configuration' to compare with the old default and other test configurations to finally decide on a 'CM2 default configuration'. Mark's default should better be named as 'Ticket#176 test configuration' which only differ from Ian's by one configuration - gs_switch. If you have enough side evidence to accept Haverd2013 into your basic configuration, it seems that the Medlyn gs_switch would fit the criteria as well. How about adopting 'Ticket#176 test configuration' as the 'CM2 basic configuration'? Then Ian's first alternate configuration is the same as Mark's which would be the 'Test1 configuration'; and Ian's second alternate configuration would be the 'Test2 configuration'. So, 4 simulations are needed up to this moment.
+
+Note to Ian - Ticket #97 is Mark's ticket and should not be confused with hydraulic redistribution (name of an existing subroutine) which is Longhui Li's work even though Mark might be doing something similar.
+
+
+
+ 
