@@ -59,11 +59,11 @@ icycle=0
 ### Default configuration
 Noting that this is just for the physical climate and attempting to minimise the science changes within CABLE between this default and ACCESS1.3
 ```
-soil_struc=default
-fwsoil=Haverd2013
+soil_struc=default - i.e. soilsnow
+fwsoil=Haverd2013  - Ticket #93 improved drought response and link between transpiration and photosynthesis
 gs_switch=default
-rev_corr=.true.
-l_revised_coupling=.true.  
+rev_corr=.true.    - Ticket #139 addressing completeness of the correction terms in ACCESS
+l_revised_coupling=.true.  - Ticket #132 correcting the meteorological forcing used on the implicit call to CABLE in ACCESS 
 cable_user%ssnow_potev=''
 redistrb=.false.
 ```
@@ -74,9 +74,9 @@ Use of cable_user%ssnow_potev='P-M' is better science-wise, but is incorrectly c
 
 ### Alternate configurations to consider
 ```
-gs_switch = medlyn
+gs_switch = medlyn    - #56 data derived functional form for the stomatal conductance
 gw_model - noting that we may have to consider inland water bodies in more detail
-litter and/or Or_model
+litter and/or Or_model - #97 
 hydraulic redistribution
 ```
 
