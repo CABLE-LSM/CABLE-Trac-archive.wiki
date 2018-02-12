@@ -76,8 +76,7 @@ Use of cable_user%ssnow_potev='P-M' is better science-wise, but is incorrectly c
 ```
 gs_switch = medlyn    - #56 data derived functional form for the stomatal conductance
 gw_model - noting that we may have to consider inland water bodies in more detail
-litter and/or Or_model - #97 
-hydraulic redistribution
+litter and/or Or_model - #97 hydraulic redistribution
 ```
 
 We should also follow up on
