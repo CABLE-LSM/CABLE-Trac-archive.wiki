@@ -105,6 +105,14 @@ Initially, I have some confusion about the 'default configuration' mentioned all
 
 Note to Ian - Ticket #97 is Mark's ticket and should not be confused with hydraulic redistribution (name of an existing subroutine) which is Longhui Li's work even though Mark might be doing something similar.
 
+## *Vanessa*
+Simple fixes to known problems of too much spring evap and decoupled photosynthesis/transpiration are resolved with fwsoil=Haverd2013 and litter=.true. If we run out of time for more complex configurations, my recommendation is to at least turn these two on. 
 
+### Default Configuration  tests
+```
+soil_struc=default
+fwsoil=Haverd2013
+litter=.true.
+```
 
  
