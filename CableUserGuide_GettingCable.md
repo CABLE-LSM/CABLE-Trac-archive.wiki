@@ -68,8 +68,8 @@ releases are available in the *tags* branch, while user development occurs in th
 *branches/Share* is for developments that are being undertaken by a group of people.
 
 Standard practice is to copy the branch from the repository into which you envisage your
-developments returning, which is generally the trunk. Initially however, users might want to start with
-the latest tagged release of CABLE. The following examples assume using v2.0. The first step is to copy the tag
+developments returning, which is generally the trunk. Initially however, users should start with
+the latest tagged release of CABLE as this is consistent with the corresponding files you will need from CABLE-AUX (discussed below). The following examples assume using v2.0. The first step is to copy the tag
 to your own branch (otherwise you will be unable to commit any changes you make back into the
 repository). Using user **NCI_login** as an example
 
