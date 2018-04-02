@@ -11,7 +11,7 @@ This page is a place to post various gotchas that may trip up users when running
  * It is recommended that a lower umin (0.1-0.5) value (turbulence param) is used in offline runs.
 
 
-   CABLE represents the turbulent exchange using bulk transfer relationships across a network of resistances/conductances which connects the soil and canopy to the atmospheric boundary-layer. 
+   [INH] CABLE represents the turbulent exchange using bulk transfer relationships across a network of resistances/conductances which connects the soil and canopy to the atmospheric boundary-layer. 
    The formulations for these resistances are based upon surface-layer theory (and extensions) and assume a quasi-linear dependence on wind speed and wind shear.
    If calm (or near-calm) conditions are experienced some resistances can become infinite (v. large) and CABLE crashes. 
  
