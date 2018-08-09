@@ -1,6 +1,17 @@
 If you have authored a paper published in 2017 that uses CABLE and is not on the list below, please add it (alphabetically by first author). If it is available online please add a hyperlink by formatting as * [PAPER_CITATION](http:ADDRESS_OF_PAPER) NB. If you have an author with a capital within the name e.g. McGregor, you need to prepend with an ! to avoid the name being interpreted as a new Trac Page. 
 
-•Wieder W, Hartman M, Sulman B, Wang YP and Bonan G (2017) Carbon cycle confidence and uncertainty: exploring variation among soil biogeochemical models. Global Change Biology. Accepted 8th November 2017.
+•Li, JD, Duan QY, Wang YP, Gong W, Gan YJ and Wang C (2018) Parameter optimization of carbon and water fluxes in two global land surface models based on surrogate modeling. International Journal of Climatology, 38(suppl.1):e1016-e1031, doi.10.1002/joc.5428
+ 
+•Li LH, Wang YP, Arora VK, Eamus D, Shi H, Li J, Cheng L, Cleverly J, Jajima T, Ji DY, Jones C, Kawamiya M, Li WP, Tjiputra J, Wiltshire A, Zhang L and Yu Q (2018) Evaluating global land surface models in CMIP5: analysis of ecosystem water- and light-use efficiency and water use partitioning. Journal of Climate, 31:2995:3008, doi:10.1175/JCLI-D-16-0177.1. 
+
+•Hu, ZM, Shi H, Cheng KL; Wang YP, Piao SL, Li Y, Zhang L, Xia JY, Zhou L, Yuan WP, Running SW, Li LH, Hao YB, He NP, Yu Q and Yu GR. (2018). Joint Structural and physiological determinant of inter-annual variation in productivity in a temperate grassland: a data-model comparison. Global Change Biology, 00:1-15, doi: 10.1111/gcb.14274.
+•Zhang XZ, Wang YP, Peng SS, Rayner PJ, De Silver J, Ciais P, Zhu ZC, Lu XJ and Zheng XG (2018) Attribution of temporal variation in the terrestrial carbon sink: dominant regions and their drivers. Global Change Biology, 00-1-15,doi: 10.1111/gcb.14275 
+
+•Wu DH, Ciais, P, Viovy N, Knapp, AK, Wilcox K, Bahn M, Smith MD, Vicca A, Fatichi S, Zscheischler J, He Y, Li XY, Ito A, Arneth A, Harper A, Ukkola An, Paschalis A, Poulter B, Peng CH, Ricciuto D, Reinthaler D, Chen GS, Tian HQ, Genet H, Mao JF, Ingrisch J, Nable JESM, Pngratz J, Boysen LR, Kautz M, Schmitt M, Meir P, Zhu Q, Hasibeder R, Sippel S, Dangal SRS, Sitch S, Shi XY, Wang Y-P, Luo YQ, Piao SL. (2018) Asymmetric Responses of Primary Productivity to Altered Precipitation Simulated by Ecosystem Models across Three Long-term Grassland Sites. Biogeosciences. 15, 3421-3437, https://www.biogeosciences.net/15/3421/2018/. 
+
+•Dass P, Houlton BZ, Wang YP and (2018) Grassland mitigates risk of terrestrial carbon losses with 21 century climate change. Environmental Research Letters. (13), 074027, Environ. Res. Lett. 13, 074027 https://doi.org/10.1088/1748-9326/aacb39. 
+
+•Wieder W, Hartman M, Sulman B, Wang YP and Bonan G (2018) Carbon cycle confidence and uncertainty: exploring variation among soil biogeochemical models. Global Change Biology. 24(4):1563-1579. doi:10.1111/gcb.13979.
 
 •Li LH, Wang YP, Beringer J, Shi H, Cleverly J, Cheng L, Eamus D, Huete A, Hutley L, Lu XJ, Piao SL, Zhang L, Zhang YQ and Q Yu. (2017). Responses of LAI to rainfall explain contrasting sensitivities to carbon uptake between forest and non-forest ecosystems in Australia. Nature Scientific Reports. 7: 11720 | DOI:10.1038/s41598-017-11063-w.
 
