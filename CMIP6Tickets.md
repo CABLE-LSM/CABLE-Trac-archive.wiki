@@ -40,4 +40,6 @@ Tickets resolved during CMIP6 development: Some of these were existing issues, o
 
 Tickets identified during CMIP6 development: 
 
+#149
+#150
 #198
