@@ -8,9 +8,11 @@ Both JULES and CABLE are complete LSMs in their own right. JULES has always exis
 The model JaC, is envisaged to eventually enable co-opting of various land-surface processes chosen from either the CABLE code or the JULES code. However, in the short to medium term we are focused on delivering CABLE as a self-contained, distinct, alternative choice of Land-Surface Model (LSM).
 [Here are some further clarifications of the extent to which CABLE will be completelty distinct from JULES.](https://trac.nci.org.au/trac/cable/wiki/JulesDependenciesOfCable)
 
-See here for a scientific review of JaC.
+[See here for a scientific review of JaC.](https://trac.nci.org.au/trac/cable/wiki/JacScienceReviewIan)
 
-See here for an ongoing technicalreview of JaC.
+[See here for an ongoing technicalreview of JaC.](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReviewJhan)
+
+
 
 
 As mentioned above JULES (formerly MOSES) was developed within the UM before it had a standalone option. Perhaps this is a contributing to factor as to why there are multiple calls to the LSM per timestep, even neglecting the further complicating role of ENDGAME dynamics (which calls the LSM twice per timestep [down the implicit pathway]).
