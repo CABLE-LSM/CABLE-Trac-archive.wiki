@@ -12,8 +12,5 @@ The model JaC, is envisaged to eventually enable co-opting of various land-surfa
 
 Whilst co-opting specific land-surface processes from either the CABLE or JULES might be the long term ambition of the project, the more immediate and achievable goal (albeit still complicated) is to:
 
-* get CABLE to work via the JULES interface, whether this be the offline or online interface 
+Via a simple namelist switch, enable CABLE to be the LSM executed instead of JULES (both standalone and online), whilst using either (standalone) the JULES I/O or (online) the JULES-UM coupling. 
 
-* enable the option to execute either CABLE or JULES exclusively
-
-*  
