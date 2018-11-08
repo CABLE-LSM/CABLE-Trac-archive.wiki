@@ -13,3 +13,21 @@ The model JaC, is envisaged to eventually enable co-opting of various land-surfa
 Whilst co-opting specific land-surface processes from either the CABLE or JULES might be the long term ambition of the project, the more immediate and achievable goal (albeit still complicated) is to:
 Via a simple namelist switch, enable CABLE to be the LSM executed instead of JULES (both standalone and online), whilst using either (standalone) the JULES I/O or (online) the JULES-UM coupling. 
 
+As mentioned above JULES (formerly MOSES) was developed within the UM before it had a standalone option. Perhaps this is a contributing to factor as to why there are multiple calls to the LSM per timestep, even neglecting the further complicating role of ENDGAME dynamics (which calls the LSM twice per timestep [down the implicit pathway]).
+
+
+
+
+Online, JULES points of contact with the UM atmospheric model have been simplified and comprise the surf_couple* routines;
+
+surf_couple_radiation
+surf_couple_explicit
+surf_couple_implicit
+surf_couple_extra
+
+which we also refer to as the radiation, explicit, implicit and hydrology (extra) pathways.
+
+ 
+
+
+
