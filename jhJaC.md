@@ -22,13 +22,10 @@ Online, JULES points of contact with the UM atmospheric model have been simplifi
 
 
 ```
-surf_couple_radiation
-
-surf_couple_explicit
-
-surf_couple_implicit
-
-surf_couple_extra
+surf_couple_radiation()
+surf_couple_explicit()
+surf_couple_implicit()
+surf_couple_extra()
 ```
 
 
