@@ -10,6 +10,8 @@ if( .NOT. first_timestep)
    call surf_couple_radiation()
 ```
 
-However,  
+A pre-requisite of the model being accepted into the JJULES repository is that reproducability be maintained. 
+i.e. A simulation of 2 days, whether the 2 days is done all at once or whether it is done as 1 day simullated, followed by a 2nd day, should give exactly the same results.   
+Therefore this previosly accepted oversight needs to be corrected and the radiation pathway to CABLE called on the first timestep.
 
-surf_couple_radiation()
+[ https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway_1 A technical description follows:]
