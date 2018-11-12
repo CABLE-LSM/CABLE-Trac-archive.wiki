@@ -12,9 +12,17 @@ The model JaC, is envisaged to eventually enable co-opting of various land-surfa
 
 [See here for an ongoing technical review of JaC.](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReviewJhan)
 
+Our plan is to: Using the JULES framework, make CABLE an available alternative LSM to JULES which can either be run:
 
+ 1) offline in standalone fashion where atmospheric forcing is provided via file input OR 
 
+ 2) online, providing the surace boundary conditions over land to the UKMO's Global Circulation Model(GCM), the Unified Model (UM)
 
+In the first instance we are working towards achieving 1) over the next few months.
+
+See our progress to date (#799).
+
+[ As yet unticketed work in progress.]
 
 
  
