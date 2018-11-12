@@ -31,10 +31,4 @@ end do
 
 
 
- to a Land Surface "model" which can either be run:
-
- * offline in standalone fashion where atmospheric forcing is provided via file input OR 
-
- * online, providing the surace boundary conditions over land to the UKMO's Global Circulation Model(GCM), the Unified Model (UM)
-
 
