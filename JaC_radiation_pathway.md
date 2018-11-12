@@ -1,1 +1,15 @@
-afwef
+CABLE uses the downward ShortWave (SW) in "4-bands". These are the both the direct and diffuse components of the VISible and NearInfraRed bannds. 
+
+Offline CABLE uses a Spitter() function to split the total SW forcing into these four bands.
+Coupled to the UM, we utiize the SW computed by the far more sophisticated radiation scheme used in the atmospheric model.
+
+To evaluate the net downward shortwave (the UM at least) the 4-band albedo is needed. CABLE computes this albedo explicitly, however the "state" of the land needs to be defined. In the UM, the land is not called until further along in the timestep, and so at the point where the downward SW is defined, the albedo relevant to CABLE cannot be. In ACCESS1.3 and ACCESS-CM2 we accepted this oversight as it only affects the first timestep of the simulation. Again using pseudo-code
+
+```
+if( .NOT. first_timestep)
+   call surf_couple_radiation()
+```
+
+However,  
+
+surf_couple_radiation()
