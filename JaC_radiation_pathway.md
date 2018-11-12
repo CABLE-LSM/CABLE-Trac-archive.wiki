@@ -14,4 +14,4 @@ A pre-requisite of the model being accepted into the JJULES repository is that r
 i.e. A simulation of 2 days, whether the 2 days is done all at once or whether it is done as 1 day simullated, followed by a 2nd day, should give exactly the same results.   
 Therefore this previosly accepted oversight needs to be corrected and the radiation pathway to CABLE called on the first timestep.
 
-[ https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway_1 A technical description follows:]
+[A technical description follows:](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway_1)
