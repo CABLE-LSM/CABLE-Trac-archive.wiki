@@ -29,6 +29,13 @@ end do
 
 ```
 
+Our approach is to tackle these in the same order in which they are executed:
 
 
+[surf_couple_radiation](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReview_surf_couple_rad)
 
+[surf_couple_explicit](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReview_surf_couple_expl)
+
+[surf_couple_implicit](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReview_surf_couple_impl)
+
+[surf_couple_extra](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReview_surf_couple_hyd)
