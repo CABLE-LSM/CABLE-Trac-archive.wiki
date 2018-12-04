@@ -1,4 +1,4 @@
-CABLE uses the downward ShortWave (SW) in "4-bands". These are the both the direct and diffuse components of the VISible and NearInfraRed bannds. 
+CABLE uses the downward shortwave (SW) in "4-bands". These are the both the direct and diffuse components of the VISible and Near-Infrared bands. 
 
 Offline CABLE uses a Spitter() function to split the total SW forcing into these four bands.
 Coupled to the UM, we utiize the SW computed by the far more sophisticated radiation scheme used in the atmospheric model.
