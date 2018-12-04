@@ -19,3 +19,6 @@ We want back the albedo:
 ```
    call surf_couple_radiation()
 ```
+
+
+[Previous  ](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway)[     Home](https://trac.nci.org.au/trac/cable/wiki/JaC)
