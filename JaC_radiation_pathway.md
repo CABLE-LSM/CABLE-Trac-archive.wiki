@@ -16,5 +16,5 @@ Therefore this previosly accepted oversight needs to be corrected and the radiat
 
 [A technical description follows:](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway_1)
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway)
+[Previous](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReview_surf_couple_rad)
 [     Home](https://trac.nci.org.au/trac/cable/wiki/JaC)
