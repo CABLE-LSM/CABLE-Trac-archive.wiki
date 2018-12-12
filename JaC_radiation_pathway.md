@@ -16,5 +16,7 @@ Therefore this previosly accepted oversight needs to be corrected and the radiat
 
 [A technical description follows:](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway_1)
 
+It is thought at this time that the Spitter() function can be employed again it was previously in UM(JULES)version 8.5 to split the forced downward shortwave.
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReview_surf_couple_rad)
 [     Home](https://trac.nci.org.au/trac/cable/wiki/JaC)
