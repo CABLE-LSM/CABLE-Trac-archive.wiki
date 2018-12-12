@@ -1,7 +1,9 @@
 Less the detail in entireity:
 
-In **surf_couple_radiation()** we call **tile_albedo_cable()**. 
-From here we call **cable_rad_main()**. 
+In versions from ACCESS1.3 to CMIP6 we call cable_rad_main()  from a CABLE version of  tile_albedo(),  tile_albedo_cable().
+
+In the JaC implementation we are planning to call cable_rad_main() directly from   
+surf_couple_radiation() and bypass  tile_albedo() completely. 
 
 We basically pass:
    * Zenith angle of the sun
@@ -11,10 +13,8 @@ We basically pass:
 We want back the albedo: 
    * land_albedo_ij 
    * alb_surft 
-   * land_alb
 
 **However,** 
-
 
 ```
    call surf_couple_radiation()
