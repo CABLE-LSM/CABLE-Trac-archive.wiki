@@ -20,12 +20,13 @@ Our plan is to: Using the JULES framework, make CABLE an available alternative L
 
 In the first instance we are working towards achieving 1) over the next few months.
 
-See our progress to date (#799).
+See our most recent submission; 
 
-[As yet unticketed work in progress.](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway)
+[Ticket # 799](https://code.metoffice.gov.uk/trac/jules/ticket/799)
+
+[As yet unticketed work in progress.](https://trac.nci.org.au/trac/wiki)
 
 
  
-
 
 
