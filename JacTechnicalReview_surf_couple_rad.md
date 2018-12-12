@@ -6,3 +6,5 @@ The submission includes the allocation and initialization of variables required 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/JacTechnicalReviewJhan)
 [     Home](https://trac.nci.org.au/trac/cable/wiki/JaC)
+
+[CommentsRadiation](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommentsRadiation)
