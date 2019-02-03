@@ -6,10 +6,11 @@ In Total, as at Monday, 210 Tickets.
   - 21 low priority
   - leaving 50
   - the earliest of these is Ticket #58 (revise namelist)
-  -  
+  - the earliest of these is Ticket #65 (remove trans)
+ 
 
 
-# Tickets per year
+# Tickets per year (last modified)
 
 2013-14. -  46
 2014-15. -  17
