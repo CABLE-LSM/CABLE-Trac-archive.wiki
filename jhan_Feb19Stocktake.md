@@ -54,3 +54,4 @@ Bernard 24
 
 mostly CSIRO people 
 
+[svnStatus](https://trac.nci.org.au/trac/cable/wiki/jhan/svnStatus)
