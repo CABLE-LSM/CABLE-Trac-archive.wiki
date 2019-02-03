@@ -6,19 +6,21 @@ In Total, as at Monday, 210 Tickets.
   - 21 low priority
   - leaving 49
   - the earliest of these is Ticket #58 (revise namelist)
-  - the earliest of these is Ticket #65 (remove trans)
- 
+  - the earliest of these is Ticket #65 (remove trans - reported by Rachel, assigned to Bernard)
+  - of the OPEN tickets, earliest "last modified" was 2017  
+  - 
+
+- most of the low priority tickets were from 2017
 
 
 # Tickets per year (last modified)
 
-2013-14. -  46
-
-2014-15. -  17
-
-2015-16. -  28
-
-2016-17. -  46
+  - 2013 - 22 
+  - 2014 - 8
+  - 2015 - 12
+  - 2016 - 16
+  - 2017 - 29
+  - 2018 - 47
 
 
 
