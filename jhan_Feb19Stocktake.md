@@ -22,6 +22,15 @@ In Total, as at Monday, 210 Tickets.
   - 2017 - 29
   - 2018 - 47
 
+# Tickets per year (reported)
+
+  - 2013 - 31 
+  - 2014 - 36
+  - 2015 - 20
+  - 2016 - 38
+  - 2017 - 40
+  - 2018 - 37
+
 
 
 
