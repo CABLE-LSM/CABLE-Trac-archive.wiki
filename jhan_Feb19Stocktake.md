@@ -39,6 +39,18 @@ Most recent Ticket NOT closed is #210 (November 18)
 
 ## Who?
 
+I'm the clear winner here with 
+
+80/210 Tickets OWNed by me
+
+16/49 Open
+
+Vanessa 24
+
+Bernard 24
+
+[here](https://trac.nci.org.au/trac/cable/query?groupdesc=1&group=owner&order=priority)
+
 
 
 
