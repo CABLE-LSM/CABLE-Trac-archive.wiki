@@ -5,8 +5,19 @@ In Total, as at Monday, 210 Tickets.
   - 139 Closed
   - 21 low priority
   - leaving 50
+  - the earliest of these is Ticket #58 (revise namelist)
+  -  
+
 
 # Tickets per year
+
+2013-14. -  46
+2014-15. -  17
+2015-16. -  28
+2016-17. -  46
+
+
+
 
 ### Feb18-Feb19.
 
