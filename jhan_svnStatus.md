@@ -11,13 +11,13 @@
   - 2017 - 1031 (29)
   - 2018 - 656  (47)
 
-** Total: 5804**
+Total: 5804
 
 Remove me: 
   -  Share 379
   -  Users 3219
 
-Share contributors: 
+**Share contributors:** 
   -  Vanessa        167
   -  Jatin Kala     55
   -  Martin DeKauwe 49
@@ -31,5 +31,15 @@ Share contributors:
 **CSIRO**: 199 (Vanessa 83%)
 
 **CoE**:   116
+
+
+**Users contributors:** 
+
+
+
+
+
+
+
 
 
