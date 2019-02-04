@@ -40,11 +40,17 @@ Remove me:
   -  Bernard Pak    162
   -  Anna Ukola     180
   -  Lauren         70
+
   -  Mark Decker    991
   -  Tilo Ziehn     33
   -  Rachel Law     15
   -  Kai Lu         97 
-  -  Eva          
+  -  Ruth Lorenz    23  
+  -  Ying-Ping Wang 90        
+  -  Ian Harman     44
+  -  Scott Wales    71
+  -  Ned Haughton   36
+  -  Claire Carouge 36
 
 
 
