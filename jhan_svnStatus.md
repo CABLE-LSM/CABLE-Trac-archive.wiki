@@ -20,7 +20,7 @@ Remove me:
 **Share contributors:** 
   -  Vanessa        167
   -  Jatin Kala     55
-  -  Martin DeKauwe 49
+  -  Martin De Kauwe 49
   -  Bernard Pak    23
   -  Anna Ukola     10
   -  Cathy Trudinger 5
@@ -36,7 +36,7 @@ Remove me:
 **Users contributors:** 
   -  Vanessa        225
   -  Jatin Kala     27
-  -  Martin DeKauwe 576
+  -  Martin De Kauwe 576
   -  Bernard Pak    162
   -  Anna Ukola     180
   -  Lauren         70
