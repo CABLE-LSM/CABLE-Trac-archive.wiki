@@ -2,4 +2,11 @@
 
 *CAVEAT: this doesnt exactly equate to developer productivity. It does equate to repository use. However, there is "supposed" to be some sort of correlation between the two. Especially since we have agreed as a community that to maintain CABLE as a valid model ..... *
 
-
+### Total
+  - 2012 - 490  (June 22)    Repository established late June. trunk not until September.  Tickets started September.
+  - 2013 - 708  (22 Tickets)
+  - 2014 - 1420 (8)
+  - 2015 - 852  (12)  
+  - 2016 - 547  (16)
+  - 2017 - 1031 (29)
+  - 2018 - 656  (47)
