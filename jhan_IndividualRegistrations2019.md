@@ -2,14 +2,14 @@
 #!html
 <table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
-    <tr>  <th>Date</th> <th>NCI ID</th> <th>Name</th> <th>Institution</th> <th>Country</th>  <th>Student</th> <th>Comments</th> </tr>
-    <tr>  <th>15/01</th> <th>jk8585</th> <th>Juergen Knauer</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
-    <tr>  <th>20/01</th> <th>dp9426</th> <th>David Patterson</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>retired@TimeOfReg</th></tr>
-    <tr>  <th>22/01</th> <th>ep6367</th> <th>Elise Pendall</th> <th>Uni. of Western Sydney</th> <th>Australia</th>  <th></th> <th></th> </tr>
-    <tr>  <th>23/01</th> <th>lt0205</th> <th>Lina Teckentrup</th> <th>UNSW</th> <th>Australia</th>  <th></th> <th></th></tr>
-    <tr>  <th>24/01</th> <th>ss2856</th> <th>Stephen Stewart</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>PENDING</th></tr>
-    <tr>  <th>08/02</th> <th></th> <th>Markus Muller</th> <th>Max Plank</th> <th>Germany</th>  <th></th> <th>PENDING</th></tr>
-    <tr>  <th>08/02</th> <th>wlw599</th> <th>Will Woodgate</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
+    <tr>  <th>Number</th>  <th>Date</th> <th>NCI ID</th> <th>Name</th> <th>Institution</th> <th>Country</th>  <th>Student</th> <th>Comments</th> </tr>
+    <tr>  <th>1</th>  <th>15/01</th> <th>jk8585</th> <th>Juergen Knauer</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
+    <tr>  <th>2</th>   <th>20/01</th> <th>dp9426</th> <th>David Patterson</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>retired@TimeOfReg</th></tr>
+    <tr>  <th>3</th>  <th>22/01</th> <th>ep6367</th> <th>Elise Pendall</th> <th>Uni. of Western Sydney</th> <th>Australia</th>  <th></th> <th></th> </tr>
+    <tr>  <th>4</th>  <th>23/01</th> <th>lt0205</th> <th>Lina Teckentrup</th> <th>UNSW</th> <th>Australia</th>  <th></th> <th></th></tr>
+    <tr>  <th>5</th>  <th>24/01</th> <th>ss2856</th> <th>Stephen Stewart</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>PENDING</th></tr>
+    <tr>  <th>6</th>  <th>08/02</th> <th></th> <th>Markus Muller</th> <th>Max Plank</th> <th>Germany</th>  <th></th> <th>PENDING</th></tr>
+    <tr>  <th>7</th>  <th>08/02</th> <th>wlw599</th> <th>Will Woodgate</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
     </tbody>
 </table>
 ```
