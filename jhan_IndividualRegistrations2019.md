@@ -9,7 +9,7 @@
     <tr>  <th>23/01</th> <th>lt0205</th> <th>Lina Teckentrup</th> <th>UNSW</th> <th>Australia</th>  <th></th> <th></th></tr>
     <tr>  <th>24/01</th> <th>ss2856</th> <th>Stephen Stewart</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>PENDING</th></tr>
     <tr>  <th>08/02</th> <th></th> <th>Markus Muller</th> <th>Max Plank</th> <th>Germany</th>  <th></th> <th>PENDING</th></tr>
-
+    <tr>  <th>08/02</th> <th>wlw599</th> <th>Will Woodgate</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
     </tbody>
 </table>
 ```
