@@ -6,6 +6,7 @@
     <tr>  <th>15/01</th> <th>jk8585</th> <th>Juergen Knauer</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
     <tr>  <th>20/01</th> <th>dp9426</th> <th>David Patterson</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>retired@TimeOfReg</th></tr>
     <tr>  <th>22/01</th> <th>ep6367</th> <th>Elise Pendall</th> <th>Uni. of Western Sydney</th> <th>Australia</th>  <th></th> <th></th> </tr>
+    <tr>  <th>23/01</th> <th>lt0205</th> <th>Lina Teckentrup</th> <th>UNSW</th> <th>Australia</th>  <th></th> <th></th></tr>
     <tr>  <th>24/01</th> <th>ss2856</th> <th>Stephen Stewart</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>PENDING</th></tr>
     
     </tbody>
