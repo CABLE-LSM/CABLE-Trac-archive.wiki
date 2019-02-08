@@ -8,7 +8,7 @@
     <tr>  <th>3</th>  <th>22/01</th> <th>ep6367</th> <th>Elise Pendall</th> <th>Uni. of Western Sydney</th> <th>Australia</th>  <th></th> <th></th> </tr>
     <tr>  <th>4</th>  <th>23/01</th> <th>lt0205</th> <th>Lina Teckentrup</th> <th>UNSW</th> <th>Australia</th>  <th></th> <th></th></tr>
     <tr>  <th>5</th>  <th>24/01</th> <th>ss2856</th> <th>Stephen Stewart</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th>PENDING</th></tr>
-    <tr>  <th>6</th>  <th>08/02</th> <th>mm8897</th> <th>Markus Muller</th> <th>Max Plank</th> <th>Germany</th>  <th></th> <th>PENDING</th></tr>
+    <tr>  <th>6</th>  <th>08/02</th> <th>mm8897</th> <th>Markus Muller</th> <th>Max Plank</th> <th>Germany</th>  <th></th> <th></th></tr>
     <tr>  <th>7</th>  <th>08/02</th> <th>wlw599</th> <th>Will Woodgate</th> <th>CSIRO</th> <th>Australia</th>  <th></th> <th></th></tr>
     </tbody>
 </table>
