@@ -36,5 +36,10 @@ This was at some stage referred to as albsoil, and still remains so from cable_r
 
 JULES tile_albedo uses albsoil. In 8.5 set 4-band albedo (albudir etc) from albsoil in albpft() . Now this is done in tile_albedo itself using albsoil_soilt where for the moment soilt =1 [JULES are implementing tiled soil].
 
+USE allocate_cable_arrays_mod [all cable progs declared [tiled soil]]
+
+fudge endstep - Notes from 8.5 suggest it isnt avail in SA
+
  
+
 
