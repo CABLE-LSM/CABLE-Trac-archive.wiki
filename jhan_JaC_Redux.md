@@ -34,3 +34,7 @@ I have made changes necessary to all code and calls BUT this is following CM2 - 
 First identified problem looking at code is in surf_couple_explicit we USE soil_alb from atm_fields which of course doesnt exit in StandAlone ==(SA)==
 This was at some stage referred to as albsoil, and still remains so from cable_rad_driver onwards. It is used to "set" the soil albedo on all points (underlying snow or canopy).
 
+JULES tile_albedo uses albsoil. In 8.5 set 4-band albedo (albudir etc) from albsoil in albpft() . Now this is done in tile_albedo itself using albsoil_soilt where for the moment soilt =1 [JULES are implementing tiled soil].
+
+ 
+
