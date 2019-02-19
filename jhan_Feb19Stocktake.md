@@ -34,7 +34,6 @@ In Total, as at Monday, 210 Tickets.
   - 2018 - 37
 
 
-Earliest Ticket NOT closed is #174 
 Most recent Ticket NOT closed is #210 (November 18)
 
 ## Who?
