@@ -1,6 +1,12 @@
-**Total number of researchers:       155 **       *(not counting Jian Zeng, Dave Bi and Maciej Golebiewski, and students graduated - Litty Thomas) on 25th Feb 2019*
+**Total number of registered CABLE users:       164 **       
 
-Total less  CSIRO employees:       131
+CSIRO employees:       26
+
+Total less  CSIRO employees:       139
+
+
+*Pleas Note: These numbers do not capture the likelihood of individuals moving on to other careers, especially students* 
+
 
 [Countries other than Australia: ](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredCountries)    16
 
