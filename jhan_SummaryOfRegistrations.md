@@ -12,23 +12,6 @@ Total less  CSIRO employees:       131
 
 **Students:**                          52
 
-*These numbers don't add up with the number of registrations recorded. My expectation is that some of the students have graduated and not re-Registered. Whether or not they still use CABLE is unknown. This shouldn't be an issue as it is equally applicable to Post-docs or contractural work and/or that a "tenured"  user has never actually used CABLE nor intends to be an active community member*. My recommendation is to just include every Registration in the total. Therefore: ''
 
-Total number of researchers       164 
-
-Total less  CSIRO employees       66
-
-Countries other than Australia    16
-
-Institutions other than CSIRO     63
-
- Australian                         19
-
- overseas                           44
-
-Students                          57
-
-
-Note: These numbers only include CABLE vn2.0 onwards.
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/CableRegistrations)
