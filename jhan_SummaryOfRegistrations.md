@@ -1,10 +1,10 @@
-Total number of researchers       153        *(not counting Jian Zeng, Dave Bi and Maciej Golebiewski, and students graduated - Litty Thomas) on 23 Jan 2019*
+Total number of researchers       155        *(not counting Jian Zeng, Dave Bi and Maciej Golebiewski, and students graduated - Litty Thomas) on 23 Jan 2019*
 
-Total less  CSIRO employees       129
+Total less  CSIRO employees       131
 
-Countries other than Australia    16
+[Countries other than Australia](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredCountries)    16
 
-Institutions other than CSIRO     76
+[other than CSIRO](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredInstitutions)     76
 
  Australian                         26
 
