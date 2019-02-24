@@ -8,6 +8,5 @@
 These pages are under version control ([here](https://trac.nci.org.au/svn/cable/branches/Registration/Web)) and should be kept in sync.
 
 
-*[2 Most common Letters in Registration](https://trac.nci.org.au/trac/cable/wiki/jhan/Letters)*
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
