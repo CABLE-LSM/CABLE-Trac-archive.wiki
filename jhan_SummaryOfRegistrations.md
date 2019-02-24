@@ -4,7 +4,7 @@ Total less  CSIRO employees:       131
 
 [Countries other than Australia: ](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredCountries)    16
 
-[Institutions other than CSIRO: ](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredInstitutions)     66
+**Institutions other than CSIRO: **     66
 
 [Australian: ](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredInstitutionsAustralian)                         16
 
