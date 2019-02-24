@@ -1,4 +1,4 @@
-Total number of researchers:       155        *(not counting Jian Zeng, Dave Bi and Maciej Golebiewski, and students graduated - Litty Thomas) on 23 Jan 2019*
+**Total number of researchers:       155 **       *(not counting Jian Zeng, Dave Bi and Maciej Golebiewski, and students graduated - Litty Thomas) on 23 Jan 2019*
 
 Total less  CSIRO employees:       131
 
