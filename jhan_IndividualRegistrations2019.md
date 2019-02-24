@@ -15,6 +15,6 @@
 </table>
 ```
 
-where CWS Tickets [here](https://track.nci.org.au/browse/CWSHELP-XXX)
+where CWS Tickets [here](https://track.nci.org.au/browse/CWSHELP-269)
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/CableRegistrations)
