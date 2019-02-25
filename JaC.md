@@ -22,7 +22,7 @@ In the first instance we are working towards achieving 1) over the next few mont
 
 See our most recent submission; [Ticket # 799](https://code.metoffice.gov.uk/trac/jules/ticket/799)
 
-See [As yet unticketed work in progress.](https://trac.nci.org.au/trac/wiki)
+See [As yet unticketed work in progress. (somewhat abandoned/superceded)](https://trac.nci.org.au/trac/wiki)
 
 See [JaC Redux](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
 
