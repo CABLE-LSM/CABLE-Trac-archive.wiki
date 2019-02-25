@@ -54,11 +54,11 @@ In the first instance then we want to at least provide a CABLE specific suite.
 We want to use the JULES I/O to read the ancillary files and namelists, and also the forcing, and then call CABLE to evaluate Land-Surface processes.
 The output going back through JULES I/O.
 
-In this sense whether we run CABLE using CABLE offline (CABLE-CABLE) or through JULES (CABLE_JULES) we should get the same result.
+In this sense whether we run CABLE using CABLE offline (CABLE-CABLE) or through JULES (CABLE-JULES) we should get the same result.
 
- 
+It is almost expected that, in the first instance, this result will be ....erroneous.   
 
-
+[Further discussion](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/InitializationProblem) of the "initialization" problem.
 
 
 
