@@ -44,6 +44,20 @@ In the effort to get a working version quickly, the more cumbersome of these wer
 Considering both 1. and 2. we do not expect this version to be physically correct.
 The intent is mainly to have a version against which to compare official JaC submissions.
 
+## Broadly speaking
+
+We want to run CABLE as the LSM in JULES.  
+We want a run-time optional switch to select either CABLE or JULES. 
+Actually this isn't completely achievable right now as CABLE and JULES have different PFT and soil layer configurations, and in order to be completely switchable not only would both versions of ancillary files and namelists need to be available at the suite level, but also all of the checking mechanisms would have to be modified to allow both configurations to be present.
+
+In the first instance then we want to at least provide a CABLE specific suite.
+We want to use the JULES I/O to read the ancillary files and namelists, and also the forcing, and then call CABLE to evaluate Land-Surface processes.
+The output going back through JULES I/O.
+
+In this sense whether we run CABLE using CABLE offline (CABLE-CABLE) or through JULES (CABLE_JULES) we should get the same result.
+
+ 
+
 
 
 
