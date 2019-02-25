@@ -2,7 +2,7 @@
 
 
 
-[Soil Albedo](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/RadiationSoilalbedo)
+[Soil Albedo](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Radiation/SoilAlbedo)
 
 [Comments](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Radiation/Comments)
 
