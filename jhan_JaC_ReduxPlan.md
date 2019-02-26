@@ -26,21 +26,24 @@ The rationale for this was that even apart from variables which are definitely n
 
 The science code along each of the 4 pathaways has not entirely been edited to reflect necessary changes - even those identified in ACCESS-CM2.
 
-## General
+## General Stages
 
 The general plan from my perspective would be to gradually replace HaC with JaC and submit those replaced parts. 
 This can be further broken down into four MileStones.
 
-  *  MS 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). Technically this ammounts to changes before we even get to surf_couple_*() rotines.
+  *  GS 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). Technically this ammounts to changes before we even get to surf_couple_*() rotines.
 
-  *  MS 2 - USE and include everything here needed to pass on to CABLE. From this point onwards the only changes on JULES side should be the addition of _cable versions of JULES science routines and/or the modification of argument lists and subsequent declarations. This will somewhat overlap with CABLE side changes (MS 4).
+  *  GS 2 - USE and include everything here needed to pass on to CABLE. From this point onwards the only changes on JULES side should be the addition of _cable versions of JULES science routines and/or the modification of argument lists and subsequent declarations. This will somewhat overlap with CABLE side changes (MS 4).
 
-  *  MS 3 - Modification of routines (_cable or otherwise) following ACCESS-CM2 and reviewed. 
+  *  GS 3 - Modification of routines (_cable or otherwise) following ACCESS-CM2 and reviewed. 
 
-  *  MS 4 - CABLE side changes 
+  *  GS 4 - CABLE side changes 
 
 
-These MSs will have some degree of overlap. 
+These GSs will have some degree of overlap. 
+
+
+### Working together in the Repository
 
 I suggest our working process should  in general follow:
 
@@ -50,8 +53,9 @@ I suggest our working process should  in general follow:
 
   3. We merge back only our work into Share/JaC_rXX that is destined to be submitted.
 
-
 I will sync the trunk@HEAD into HaC and do the same as above. 
+
+### Action Items
 
 My thinking is that given his experience with the front end routines Danny is probably better placed to work on MS1 and MS2. 
 My thinking is that  MS1 should be achieved before we proceed to the radiation call. In so doing all of the variables we have been discussing that need to be initialized for this call (i.e %wb etc) will be there waiting AND in the right way, through ancillaries and namelists - not by arbitratily initializing. 
@@ -63,7 +67,7 @@ M2 might then be the radiation call first.
 
 Meanwhile I'll work on M3 and M4 in HaC and try to meet up with you with relevant changes to the radiation pathway. 
 
-Then submission_799+2 wouuld be the radiation pathway changes - subsets of M2, M3 and M4.
+Then **submission_799+2** wouuld be the radiation pathway changes - subsets of M2, M3 and M4.
 
 
 
