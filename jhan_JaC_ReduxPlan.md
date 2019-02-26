@@ -1,3 +1,5 @@
+# JaC Redux Plan
+
 I suspect this page will be subject to frequent editing.
 
 First we will outline our general plan before linking to more detailed, particular action items. 
