@@ -24,5 +24,21 @@ Also the CABLE subroutines USE JULES modules that are available rather than pass
 
 The rationale for this was that even apart from variables which are definitely not needed here (CASA-CNP), in this situation everything is forced anyway, i.e. there is no feedback.
 
+The science code along each of the 4 pathaways has not entirely been edited to reflect necessary changes - even those identified in ACCESS-CM2.
+
+## General
+
+The general plan from my perspective would be to gradually replace HaC with JaC and submit those replaced parts. 
+This can be further broken down into four stages.
+
+  *  Stage 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). 
+Technically this ammounts to changes before we even get to surf_couple_*() rotines.
+
+  *  Stage 2 - USE and include everything here needed to pass on to CABLE. From this point onwards the only changes on JULES side should be the addition of _cable versions of JULES science routines and/or the modification of argument lists and subsequent declarations.
+
+  *  Stage 3 - 
+
+### Stage 1
+
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
