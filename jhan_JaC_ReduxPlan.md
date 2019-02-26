@@ -31,8 +31,7 @@ The science code along each of the 4 pathaways has not entirely been edited to r
 The general plan from my perspective would be to gradually replace HaC with JaC and submit those replaced parts. 
 This can be further broken down into four stages.
 
-  *  Stage 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). 
-Technically this ammounts to changes before we even get to surf_couple_*() rotines.
+  *  Stage 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). Technically this ammounts to changes before we even get to surf_couple_*() rotines.
 
   *  Stage 2 - USE and include everything here needed to pass on to CABLE. From this point onwards the only changes on JULES side should be the addition of _cable versions of JULES science routines and/or the modification of argument lists and subsequent declarations.
 
