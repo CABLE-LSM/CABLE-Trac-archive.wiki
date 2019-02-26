@@ -6,7 +6,6 @@ NB: This should not be confused with getting CABLE to work in standalone mode.
 We'll differentiate between the two as JaC and HaC. 
 JaC being the version of CABLE-JULES available through the release cycle.
 HaC being the version of CABLE-JULES that works - but is hacked together and won't make it past review. 
-NB: HaC currently does NOT perform correctly from a scientific perspective, but that is almost irrelevant at this stage.
 
 
 Ignoring the suite side changes for the moment, we can consider JaC in two broad development stages.
@@ -15,7 +14,7 @@ Ignoring the suite side changes for the moment, we can consider JaC in two broad
 
   2. The required changes on the CABLE side of the code.
 
-
+NB: HaC currently does NOT perform correctly from a scientific perspective, but that is almost irrelevant at this stage.
 However, both 1 and 2 have been achieved, at least technically. 
 
 The changes on the CABLE side are at this stage limited to changes from the ACCESS-CM2 version  of CABLE to the argument lists to cable_*_main() and cable_*_driver() to not carry CASA-CNP variables, and also a few others such as respiration, stomatal conductance  variables, etc. 
