@@ -61,6 +61,7 @@ It is almost expected that, in the first instance, this result will be ....erron
 [Further discussion](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/InitializationProblem) of the "initialization" problem.
 
 
+[JaC_Redux Plan](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan)
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
