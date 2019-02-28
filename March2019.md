@@ -1,7 +1,7 @@
 # ﻿Cable Agenda - 5th March 2019
 
 
-1. We’re going to trial resolving the 11 “trivial” tickets before discussion 2-7 (see below)
+1. We’re going to trial resolving the 11 “trivial” tickets before discussion bullet points 2-7 (see below)
 
 2. Update the other committee members on the on steps taken since the previous meeting to fix the working trunk (CMIP6-MOSRS).
 Action items from previous meeting accomplished:
