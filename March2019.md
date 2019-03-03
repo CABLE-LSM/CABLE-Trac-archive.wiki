@@ -47,7 +47,7 @@ Tickets to be resolved (I suggest we just work back in time, vaguely? It would b
 
   * partitioning evaporation into evaporation and sublimation (#196)
 
-  * Calculate leaf-level photosynthesis rate in CABLE (#195). MDK has emailed Yiqi directly to check on the status of this ticket and how we can help.
+  * Calculate leaf-level photosynthesis rate in CABLE (#195). MDK has checked with Yiqi, this can be closed.
 
   * update to cls package (#137)
 
