@@ -56,9 +56,9 @@ Tickets to be resolved (I suggest we just work back in time, vaguely? It would b
 
 ### Discussion
 
+  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
+  
   * bare soil roughness and sparse vegetation (#205)
-
-  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204)
 
   * soil emissivity \=1 incorrect (#203)
   
