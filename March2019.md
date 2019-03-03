@@ -52,14 +52,13 @@ Tickets to be resolved (I suggest we just work back in time, vaguely? It would b
   * update to cls package (#137)
 
   * clean up roughness variables (#153)
-
+  
+  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
 ### Discussion
 
   * Restart reproducibility (#198)
 
-  * soil emissivity \=1 incorrect (#203)
-  
-  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
-  
   * bare soil roughness and sparse vegetation (#205)
+  
+  * soil emissivity \=1 incorrect (#203)
