@@ -31,7 +31,7 @@ Tickets to be resolved (I suggest we just work back in time, vaguely? It would b
 
 ### Trivial-ish
 
-  * GW model variables not declared when outputting - Ticket #210
+  * GW model variables not declared when outputting - Ticket #198
 
   * Many site runs using PLUMBER input files fail due to index error: is this also related to the time issue noted above?
 
