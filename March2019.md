@@ -45,7 +45,7 @@ Tickets to be resolved (I suggest we just work back in time, vaguely? It would b
 
   * Tiled vegetation cannot be passed through met file
 
-  * partitioning evaporation into evporation and sublimation
+  * partitioning evaporation into evaporation and sublimation
 
   * Calculate leaf-level photosynthesis rate in CABLE: suggest we contact the creator directly and see if this is still of interest and help them resolve?
 
