@@ -31,35 +31,35 @@ Tickets to be resolved (I suggest we just work back in time, vaguely? It would b
 
 ### Trivial-ish
 
-  * GW model variables not declared when outputting - Ticket #210
+  * GW model variables not declared when outputting (#210)
 
-  * Many site runs using PLUMBER input files fail due to index error: is this also related to the time issue noted above?
+  * Many site runs using PLUMBER input files fail due to index error: is this also related to the time issue noted above? (#209)
 
-  * NPP outputting for biogeophys only run trying to use a CASA variable
+  * NPP outputting for biogeophys only run trying to use a CASA variable (#208)
 
-  * lakes and soil colour albedo parameterisation
+  * lakes and soil colour albedo parameterisation (#207)
 
-  * temperature vs potential temperature
+  * temperature vs potential temperature (#206)
 
-  * Some met variables 4D in site runs: Presumably this is required and this ticket should be rejected?
+  * Some met variables 4D in site runs: Presumably this is required and this ticket should be rejected? (#200)
 
-  * Tiled vegetation cannot be passed through met file
+  * Tiled vegetation cannot be passed through met file (#199)
 
-  * partitioning evaporation into evaporation and sublimation
+  * partitioning evaporation into evaporation and sublimation (#196)
 
-  * Calculate leaf-level photosynthesis rate in CABLE: suggest we contact the creator directly and see if this is still of interest and help them resolve?
+  * Calculate leaf-level photosynthesis rate in CABLE: suggest we contact the creator directly and see if this is still of interest and help them resolve? (#195)
 
   * update to cls package (#137)
 
-  * clean up roughness variables
+  * clean up roughness variables (#153)
 
 
 ### Discussion
 
-  * bare soil roughness and sparse vegetation
+  * bare soil roughness and sparse vegetation (#205)
 
-  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology
+  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204)
 
-  * soil emissivity \=1 incorrect
+  * soil emissivity \=1 incorrect (#203)
   
-  * Ticket #198
+  * Restart reproducibility (#198)
