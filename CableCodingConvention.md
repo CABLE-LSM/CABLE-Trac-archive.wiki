@@ -6,7 +6,11 @@ Version 1.0
 Kai Lu, Jhan Srbinovsky, Claire Carouge, Bernard Pak and Mike Rezny
 
 
-Last Edited: 14 September 2012 (minor revisions)
+Last Edited: 5 March 2018 (minor revisions)
+
+The text below outlines suggested good practice. Please note that we will soon be transitioning to the coding standings outlined by the UK met office (see attachment below). It will be expected that all new code that users wish to be incorporated into the trunk is compliant with this protocol. 
+
+More soon ... 
 
 
 Acknowledgements:
