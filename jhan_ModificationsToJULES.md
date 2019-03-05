@@ -31,18 +31,7 @@ util
 
 ignoring changes to river-routing, We examine the modifications more closely in each directory:
 
-
-Reconciling with chages already made in HaC:
-
-control/:
-
-jules_surface_types_mod.F90 (6 diffs)
-lsm_switches_mod.F90
-surf_couple_explicit_mod.F90 (5 diffs)
-surf_couple_extra_mod.F90 (4 diffs)
-surf_couple_implicit_mod.F90 (5 diffs)
-surf_couple_radiation_mod.F90 (4 diffs)
-
+```
 science/ changes require further digging:
 radiation/tile_albedo_cable.F90
 river_routing/shared/riv_intctl-riv_ic1a.F90 (4 diffs)
@@ -56,11 +45,10 @@ surface/sf_exch_cable.F90
 surface/sf_expl_cable.F90
 surface/sf_flux_cable.F90
 surface/sf_impl2_cable.F90
-
+```
 
 
  "_cable" files are in the first instance a copy of their JULES counterpart (IN PATHWAYS)
-
 
 **radiation**
 
