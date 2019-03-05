@@ -68,12 +68,14 @@ vs
 surface/sf_expl_cable.F90
 [CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_expl_jls.F90&old=10447&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_expl_cable.F90&new=10447)
 vs
+[HaC](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC1%2Fsrc%2Fscience%2Fsurface%2Fsf_expl_jls.F90&old=14158&new_path=%2Fmain%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC1%2Fsrc%2Fscience%2Fsurface%2Fsf_expl_cbl.F90&new=14158)
 
 surface/physiol_cable.F90 - not actually called so leave it out of HaC
 
 surface/sf_exch_cable.F90
 [CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_jls.F90&old=10583&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_cable.F90&new=10583)
 vs
+[HaC](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC1%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_jls_mod.F90&old=14158&new_path=%2Fmain%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC1%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_cbl_mod.F90&new=14158)
 
 surface/sf_flux_cable.F90
 [CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux.F90&old=9650&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux_cable.F90&new=9650)
