@@ -11,8 +11,10 @@ params
 io - has no modifications in the CMIP6 version but does in HaC
 ```
 ```
-science - 
+science 
 ```
+
+Modifications in CMIP6 version:
 
 **control/**
 ```
