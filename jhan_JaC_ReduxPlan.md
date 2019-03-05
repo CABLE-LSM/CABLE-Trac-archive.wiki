@@ -55,8 +55,9 @@ I will sync the trunk@HEAD into HaC and do the same as above.
 
 ### Action Items
 
-My thinking is that given his experience with the front end routines Danny is probably better placed to work on MS1 and MS2. 
-My thinking is that  MS1 should be achieved before we proceed to the radiation call. In so doing all of the variables we have been discussing that need to be initialized for this call (i.e %wb etc) will be there waiting AND in the right way, through ancillaries and namelists - not by arbitratily initializing. 
+My thinking is that given his experience with the front end routines Danny is probably better placed to work on GS1 and GS2. 
+My thinking is that  GS1 should be achieved before we proceed to the radiation call. 
+In so doing all of the variables we have been discussing that need to be initialized for this call (i.e %wb etc) will be there waiting AND in the right way, through ancillaries and namelists - not by arbitratily initializing. 
 
 '''Perhaps this is our next submission (I'll call it submission_799+1)
 
