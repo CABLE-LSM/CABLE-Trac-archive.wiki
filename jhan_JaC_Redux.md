@@ -7,6 +7,8 @@ In general changes are made on two fronts to allow CABLE to be run as the Land-S
 These are changes to the rose-cylc suite and changes to the source code. 
 In the first instance we are concerned with running CABLE through JULES standalone [SA] at the single flux site of Point Loobos.
 
+## HaC
+
 The below suite (builds and) runs CABLE through JULES, standalone at Point Loobos.
 
   **u--bf675@107727**
@@ -15,6 +17,8 @@ The suite points to a working copy of the source code which is a checkout from:
 
 https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1@14158
 
+
+[TRAC link](https://code.metoffice.gov.uk/trac/jules/log/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1): currently@14232
 
 ### On the suite side:
 
