@@ -85,7 +85,23 @@ standalone/grid/init_model_grid.inc
 
 
 
-**science/**
+*science/*
+Modifications in CMIP6 version:
+
+```
+
+```
+
+Modifications in HaC version:
+
+```
+radiation/tile_albedo_cbl_mod.F90
+soil/hydrol_cable_mod.F90.cm2
+soil/hydrol_cbl_mod.F90
+surface/sf_exch_cbl_mod.F90
+surface/sf_expl_cbl.F90
+surface/sf_impl2_cbl.F90
+```
 
 **radiation**
 
