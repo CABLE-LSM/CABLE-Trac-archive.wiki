@@ -27,9 +27,9 @@ The science code along each of the 4 pathaways has not entirely been edited to r
 ## General Stages
 
 The general plan from my perspective would be to gradually replace HaC with JaC and submit those replaced parts. 
-This can be further broken down into four MileStones.
+This can be further broken down into four General Stages.
 
-  *  GS 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). Technically this ammounts to changes before we even get to surf_couple_*() rotines.
+  *  GS 1 - Replace/ Submit JULES high level code that controls IO and IO related initializations (NOT model initializations). Technically this amounts to changes before we even get to surf_couple_*() routines.
 
   *  GS 2 - USE and include everything here needed to pass on to CABLE. From this point onwards the only changes on JULES side should be the addition of _cable versions of JULES science routines and/or the modification of argument lists and subsequent declarations. This will somewhat overlap with CABLE side changes (MS 4).
 
@@ -61,11 +61,11 @@ My thinking is that  MS1 should be achieved before we proceed to the radiation c
 '''Perhaps this is our next submission (I'll call it submission_799+1)
 
 
-M2 might then be the radiation call first.
+GS2 might then be the radiation call first.
 
-Meanwhile I'll work on M3 and M4 in HaC and try to meet up with you with relevant changes to the radiation pathway. 
+Meanwhile I'll work on GS3 and GS4 in HaC and try to meet up with you with relevant changes to the radiation pathway. 
 
-Then **submission_799+2** wouuld be the radiation pathway changes - subsets of M2, M3 and M4.
+Then **submission_799+2** wouuld be the radiation pathway changes - subsets of GS2, GS3 and GS4.
 
 
 
