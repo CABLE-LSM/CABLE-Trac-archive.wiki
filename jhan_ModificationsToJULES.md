@@ -90,5 +90,5 @@ surface/sf_flux_cable.F90
 [Reconciling with chages already made in HaC](https://trac.nci.org.au/trac/cable/wiki/jhan/ReconcilingHaC)
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCRedux)
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
 
