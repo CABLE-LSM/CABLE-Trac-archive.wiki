@@ -63,3 +63,22 @@ vs
 [surf_couple_radiation_mod.CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset/10024/main/branches/dev/Share/vn10.6_CABLE/src/control/shared/surf_couple_radiation_mod.F90?old=5231&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_radiation_mod.F90) 
 vs
 [surf_couple_implicit_mod.HaC](https://code.metoffice.gov.uk/trac/jules/changeset/14158/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1/src/control/shared/surf_couple_radiation_mod.F90?old=13068&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_radiation_mod.F90) 
+
+
+Modifications in CMIP6 version:
+
+```
+shared/allocate_jules_arrays.F90
+um/read_jules_namelists_mod.F90
+um/surf_couple_read_namelists_mod.F90
+```
+
+Modifications in HaC version:
+
+```
+shared/allocate_cable_arrays.F90
+standalone/ancillaries/init_ancillaries.inc
+standalone/ancillaries/init_ancillaries_mod.F90
+standalone/ancillaries/init_cable.inc
+standalone/grid/init_model_grid.inc
+```
