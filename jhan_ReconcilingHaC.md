@@ -89,6 +89,19 @@ standalone/grid/init_model_grid.inc
 Modifications in CMIP6 version:
 
 ```
+science/ changes require further digging:
+radiation/tile_albedo_cable.F90
+river_routing/shared/riv_intctl-riv_ic1a.F90 (4 diffs)
+river_routing/shared/riv_rout-river1a.F90 (6 diffs)
+soil/hydrol_cable.F90
+soil/surf_hyd_jls.F90 (1 diff)
+surface/im_sf_pt2_cable.F90
+surface/physiol_cable.F90
+surface/screen_tq_cable.F90
+surface/sf_exch_cable.F90
+surface/sf_expl_cable.F90
+surface/sf_flux_cable.F90
+surface/sf_impl2_cable.F90
 
 ```
 
