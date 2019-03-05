@@ -5,7 +5,10 @@ Excluding CABLE which is entirely added and util directory which have no modific
 ```
 control
 initialisation
-params  
+```
+
+```{
+params  - has no modifications generally, however JaC version does 
 ```
 ```
 io - has no modifications in the CMIP6 version but does in HaC
