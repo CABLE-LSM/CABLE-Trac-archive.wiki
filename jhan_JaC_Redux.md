@@ -32,6 +32,9 @@ Next we consider the additional [changes](https://code.metoffice.gov.uk/trac/ros
 The changes to the code from standard version 5.3 are 
 [here.](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=14158%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC1%2Fsrc&old=13068%40main%2Ftrunk%2Fsrc)
 
+A more complete treatment of the differences is [here.](https://trac.nci.org.au/trac/cable/wiki/jhan/ModificationsToJULES)
+
+
 1.  The CABLE/ code added is equivalent to our code running in ACCESS-CM2 - LESS some changes in the cable_*_main.F90 routines that are the initial contact points with CABLE in both models. 
 These changes are mainly to the argument lists. To quickly implement this version we have USEd modules available in SA JULES and neglected to pass everything that was passed in ACCESS-CM2. 
 
