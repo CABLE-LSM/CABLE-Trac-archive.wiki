@@ -1,4 +1,4 @@
-*science/*
+**science/**
 
 Modifications in CMIP6 version:
 
