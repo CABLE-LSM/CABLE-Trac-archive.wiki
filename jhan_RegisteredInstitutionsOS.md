@@ -108,4 +108,6 @@ Users from these institutions have registered, often working in collaboration wi
 
 52. Max Planck Institute
 
+53. Cambridge University
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
