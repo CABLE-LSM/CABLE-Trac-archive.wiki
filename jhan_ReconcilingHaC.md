@@ -48,6 +48,15 @@ Comparing modifications in CMIP6 to HaC Versions of surf_couple* routines:
 [surf_couple_explicit_mod.CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset/10448/main/branches/dev/Share/vn10.6_CABLE/src/control/shared/surf_couple_explicit_mod.F90?old=5314&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_explicit_mod.F90) vs 
 [surf_couple_explicit_mod.HaC](https://code.metoffice.gov.uk/trac/jules/changeset/14158/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1/src/control/shared/surf_couple_explicit_mod.F90?old=13068&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_explicit_mod.F90) 
 
-surf_couple_extra_mod.F90 
-surf_couple_implicit_mod.F90 
-surf_couple_radiation_mod.F90 
+[surf_couple_extra_mod.CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset/8877/main/branches/dev/Share/vn10.6_CABLE/src/control/shared/surf_couple_extra_mod.F90?old=5314&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_extra_mod.F90) 
+vs
+[surf_couple_extra_mod.HaC](https://code.metoffice.gov.uk/trac/jules/changeset/14158/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1/src/control/shared/surf_couple_extra_mod.F90?old=13068&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_extra_mod.F90)
+ 
+[surf_couple_implicit_mod.CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset/8296/main/branches/dev/Share/vn10.6_CABLE/src/control/shared/surf_couple_implicit_mod.F90?old=5277&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_implicit_mod.F90)
+vs
+[surf_couple_implicit_mod.HaC](https://code.metoffice.gov.uk/trac/jules/changeset/14158/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1/src/control/shared/surf_couple_implicit_mod.F90?old=13068&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_implicit_mod.F90) 
+
+
+[surf_couple_radiation_mod.CMIP6](https://code.metoffice.gov.uk/trac/jules/changeset/10024/main/branches/dev/Share/vn10.6_CABLE/src/control/shared/surf_couple_radiation_mod.F90?old=5231&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_radiation_mod.F90) 
+vs
+[https://code.metoffice.gov.uk/trac/jules/changeset/14158/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1/src/control/shared/surf_couple_radiation_mod.F90?old=13068&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_radiation_mod.F90 surf_couple_implicit_mod.F90 
