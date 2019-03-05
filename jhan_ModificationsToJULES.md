@@ -65,7 +65,7 @@ surface/sf_impl2_cable.F90
 **radiation**
 
 tile_albedo_cable compared to tile_albedo_jls:
-https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fradiation%2Ftile_albedo_jls.F90&old=10024&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fradiation%2Ftile_albedo_cable.F90&new=10024
+[difference](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fradiation%2Ftile_albedo_jls.F90&old=10024&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fradiation%2Ftile_albedo_cable.F90&new=10024)
 
 **extra**
 
@@ -93,7 +93,7 @@ surface/sf_expl_cable.F90
 surface/physiol_cable.F90 - not actually called so leave it out of HaC
 
 surface/sf_exch_cable.F90
-[https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_jls.F90&old=10583&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_cable.F90&new=10583](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_jls.F90&old=10583&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_cable.F90&new=10583)
+[difference](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_jls.F90&old=10583&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_exch_cable.F90&new=10583)
 
 surface/sf_flux_cable.F90
 [difference](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux.F90&old=9650&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux_cable.F90&new=9650)
