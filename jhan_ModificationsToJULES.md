@@ -3,19 +3,12 @@ Modifications to JULES folllowing JULES Directory Structure under src/:
 
 ```
 CABLE
-
 control
-
 initialisation
-
 io
-
 params  
-
 science -   
-
 util
-
 ```
 
 
@@ -35,8 +28,22 @@ util  - NOTHING
 
 
 
-science/ changes require further digging:
 
+ignoring changes to river-routing, We examine the modifications more closely in each directory:
+
+
+Reconciling with chages already made in HaC:
+
+control/:
+
+jules_surface_types_mod.F90 (6 diffs)
+lsm_switches_mod.F90
+surf_couple_explicit_mod.F90 (5 diffs)
+surf_couple_extra_mod.F90 (4 diffs)
+surf_couple_implicit_mod.F90 (5 diffs)
+surf_couple_radiation_mod.F90 (4 diffs)
+
+science/ changes require further digging:
 radiation/tile_albedo_cable.F90
 river_routing/shared/riv_intctl-riv_ic1a.F90 (4 diffs)
 river_routing/shared/riv_rout-river1a.F90 (6 diffs)
@@ -50,7 +57,6 @@ surface/sf_expl_cable.F90
 surface/sf_flux_cable.F90
 surface/sf_impl2_cable.F90
 
-ignoring changes to river-routing
 
 surf_hydrol_jls: https://code.metoffice.gov.uk/trac/jules/changeset/8213/main/branches/dev/Share/vn10.6_CABLE/src/science/soil/surf_hyd_jls.F90?old=5278&old_path=main%2Ftrunk%2Fsrc%2Fscience%2Fsoil%2Fsurf_hyd_jls.F90 
 
@@ -91,18 +97,4 @@ https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2
 
 surface/sf_flux_cable.F90
 https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux.F90&old=9650&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux_cable.F90&new=9650
-
-
-
-Reconciling with chages already made in HaC:
-
-control/:
-
-
-jules_surface_types_mod.F90 (6 diffs)
-lsm_switches_mod.F90
-surf_couple_explicit_mod.F90 (5 diffs)
-surf_couple_extra_mod.F90 (4 diffs)
-surf_couple_implicit_mod.F90 (5 diffs)
-surf_couple_radiation_mod.F90 (4 diffs)
 
