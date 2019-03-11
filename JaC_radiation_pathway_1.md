@@ -9,10 +9,26 @@ surf_couple_radiation() and bypass  tile_albedo() completely.
 
 We basically pass:
    * Zenith angle of the sun
-   * spatial bare soil albedo soil_alb.
+   * spatial bare soil albedo soil_alb(cable_rad_main) -> albsoil(cable_rad_driver).
 
 We want back the albedo: 
    * land_albedo_ij 
    * alb_surft 
-  
+
+variable names:
+
+```
+#!html
+<table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
+    <tbody>
+    <tr>  <th>UM            </th>  <th>cable_rad_main</th> <th>cable_rad_driver </th> <th>cable_rad_unpack</th>    </tr>
+    <tr>  <th>soil_alb      </th>  <th>soil_alb      </th> <th>alb_soil         </th> <th>                </th>    </tr>
+    <tr>  <th>land_albedo_ij</th>  <th>land_albedo   </th> <th>land_albedo_cable</th> <th>                </th>    </tr>
+    <tr>  <th>alb_surft     </th>  <th>alb_surft     </th> <th>alb_tile         </th> <th>                </th>    </tr>
+    <tr>  <th>land_alb      </th>  <th>land_alb      </th> <th>land_alb_cable   </th> <th>                </th>    </tr>
+    </tbody>
+</table>
+```
+
+
 [Previous  ](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway)[     Home](https://trac.nci.org.au/trac/cable/wiki/JaC)
