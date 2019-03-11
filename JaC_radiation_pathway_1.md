@@ -31,4 +31,12 @@ variable names:
 ```
 
 
+We return alb_tile and land_albedo_cable.
+
+We use soil_alb to initialize bare soil albedo.
+
+
+
+
+
 [Previous  ](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway)[     Home](https://trac.nci.org.au/trac/cable/wiki/JaC)
