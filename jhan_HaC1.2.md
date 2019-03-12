@@ -1,5 +1,9 @@
 #  HaC version 1.2 
 
+Pass USEd arguments fr om surf_couple* down to CABLE. The ide being that once we have crossed the branching point between CABLE and JULES - we dont USE any additional arguments - but rather pass them onwards, As well as being possibly more compliant with LFRIC - it will hopefully be more obvious when a CABLE as the LSM run is broken by a JULES release.
+
+
+
 
 
 [HaC version 1.1](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.1) 
