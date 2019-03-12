@@ -25,7 +25,7 @@ The obstacle to this, in short, is that some properties of the surface which are
 
 
 
-[HaC version 1.1](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.0) 
+[HaC version 1.1](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.1) 
 
 
 
