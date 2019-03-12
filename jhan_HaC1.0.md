@@ -44,4 +44,4 @@ In the effort to get a working version quickly, the more cumbersome of these wer
 Considering both 1. and 2. we do not expect this version to be physically correct.
 The intent is mainly to have a version against which to compare official JaC submissions.
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/jhHaC)
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
