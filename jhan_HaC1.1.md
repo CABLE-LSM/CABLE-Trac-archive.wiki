@@ -22,9 +22,8 @@ And **NOT** alter the results - i.e. maintain bitwise reproducability.
 
 Bitwise reproducability will be compromised in version 1.3.
 
-In [HaC version 1.3](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.3) we plan to: 
 
-  1. Implement masks using the zenith angle of the sun
-  2. Comput vlaiw and hruff independently
+[HaC version 1.0](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.0)
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
+
+[HaC](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
