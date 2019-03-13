@@ -23,6 +23,9 @@ And **NOT** alter the results - i.e. maintain bitwise reproducability.
 Bitwise reproducability will be compromised in version 1.3.
 
 
+[HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2)
+
+
 [HaC version 1.0](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.0)
 
 
