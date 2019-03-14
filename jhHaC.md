@@ -31,6 +31,9 @@ The obstacle to this, in short, is that some properties of the surface which are
 
 [HaC version 1.3](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.3)
 
+[HaC Diary](https://trac.nci.org.au/trac/cable/wiki/jhan/HaCDiary)
+
+
 
 [HaC version X (Template)](https://trac.nci.org.au/trac/cable/wiki/jhHaCX) 
 
