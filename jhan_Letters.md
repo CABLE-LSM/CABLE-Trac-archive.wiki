@@ -18,8 +18,8 @@ CABLE
 # ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 hi,
- 
- 
+
+
 Thanks for the application form. Could you please also look at steps 2 and 3 in the registration process. 
 
 [https://trac.nci.org.au/trac/cable/wiki/CableRegistration](https://trac.nci.org.au/trac/cable/wiki/CableRegistration)
