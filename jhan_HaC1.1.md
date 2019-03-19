@@ -23,6 +23,12 @@ And **NOT** alter the results - i.e. maintain bitwise reproducability.
 Bitwise reproducability will be compromised in version 1.3.
 
 
+
+[added to Share@ 14400](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/Share/HaC_vn5.4_r14197?rev=14400)
+
+
+
+
 [HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2)
 
 
