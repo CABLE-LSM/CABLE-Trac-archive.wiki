@@ -6,8 +6,33 @@
 
   * change names
 
+       -  We have only done this where necessary so far
 
-[@ revision 14311](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_vn5.4_r14197_2?rev=14310)
+We have also included this which was initially post-poned until 1.3.
+
+  * Call CABLE directly from surf_couple_rad*
+
+
+
+SO what this looks like
+
+surf_couple_radiation CALLS cable_radiation* (on 2nd timestep)
+
+cable_radiation*  - PACKS passed vars 
+              
+                  - CALLS surface_albedo
+
+                  - UNPACKS 1) land_albedo_cable (land_albedo [row_length,rows,4])
+
+                               alb_tile ( [land_pts, ntiles, 4] )
+
+               
+
+
+
+
+ 
+[@ HaC1.2](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_vn5.4_r14197_3)
 
 
 
