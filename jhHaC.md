@@ -22,8 +22,19 @@ Ultimately we want to be able to call cable in the radiation pathway on the firs
 The obstacle to this, in short, is that some properties of the surface which are needed, are not defined until the explicit pathway is activated. 
   
 
+To test a **"quasi"** bitwise reproducibility, every timestep we sum the fluxes, soil temps etc and dump this to a file *dummy*000.txt*. 
+
+We can then *cmp* this file to a baseline version of the file. 
+
+We note that many of the changes result in changes to the SW forcing seen by CABLE and so the fluxes etc. 
+
+However, there are no changes for the first 18 timesteps where the SW forcing = 0 anyway.
 
 
+ 
+We make use of a variable
+
+    Modification to SW in (and so far a lot of the changes) we get diff in output bitwise reproducibility variable
 
 [HaC version 1.1](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.1) 
 
