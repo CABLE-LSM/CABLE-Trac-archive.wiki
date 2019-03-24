@@ -28,6 +28,11 @@ then:
 
 then:
 
+      rad%fbeam(:,1) = spitter(met%doy, met%coszen, met%fsd(:,1))
+      rad%fbeam(:,2) = spitter(met%doy, met%coszen, met%fsd(:,2))
+
+
+
 
 
 Note: done twice in UM interface and also in cable_radiation 
