@@ -35,9 +35,9 @@ an issue as they use much simpler format.
 
 9. Any other business?
 
+**- Discussion of land use change separation issue, no resolution reached.**
 
-Tickets to be resolved (I suggest we just work back in time, vaguely? It would be worth just dealing with a heap of trivial ones so we get the list down?):
-
+**- Coding standards issue was raised. It was decided that moving forwards all new sciece tickets need to meet the Met Office protocol. Martin added a link to this on the Wiki**
 
 ### Trivial-ish
 
