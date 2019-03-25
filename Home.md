@@ -14,22 +14,8 @@ Enable full functionality of these trac pages by logging in with your NCI ident 
 
 **[General CABLE information](https://trac.nci.org.au/trac/cable/wiki/GeneralCABLEinformation)**
 
+**[CABLE Science](https://trac.nci.org.au/trac/cable/wiki/CABLEScience)**
 
-
-## CABLE Science
-
- * [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications): publications and presentations that use CABLE, including those submitted or in preparation.
- * [CableBenchmarking](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableBenchmarking) showing how CABLE-2.0 performs.
- * [CableData](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableData): information on accessing datasets for offline forcing and benchmarking
- * [CableSimulations](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSimulations) provides information about CABLE runs that are available for people to analyse.
- * [CableScripts](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableScripts): scripts to evaluate offline and online CABLE.
-
-## CABLE communication and management
-
- * [Information about the CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users)
- * [CableForum](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableForum) for general discussion of CABLE issues.
- * [CableCommunity](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCommunity): a list of research areas CABLE users are working on, where known.
- * [CableCommittee](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableCommittee) for details on the membership and operation of the CABLE committee
- * [CABLE video conferences and workshops](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/WorkshopVideo#)
+**[CABLE Communication & Management](https://trac.nci.org.au/trac/cable/wiki/CABLECommunication)**
 
 **[Other potentially useful information](https://trac.nci.org.au/trac/cable/wiki/OtherInformation)**
