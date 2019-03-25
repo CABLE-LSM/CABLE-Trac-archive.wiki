@@ -27,6 +27,8 @@ Action: Martin & Gab to work on benchmarking example by next meeting.'''
 7. Discuss CABLE coding strategy in general. For e.g. There was an issue with Ying-Ping’s LUC and writing restart files that boiled down to a tension with “mp” format of CABLE vectors. In JULES this would not be 
 an issue as they use much simpler format.
 
+**Action: YP had a follow up discussion with Gab on the best way to fix this, they are working on this together to make the restart reading more flexible.**
+
 8. Discussion tickets
 
 9. Any other business?
