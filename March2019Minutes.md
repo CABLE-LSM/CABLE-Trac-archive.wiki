@@ -1,4 +1,4 @@
-# ﻿Cable Minutes  - 5th March 2019 - [and corresponding Agenda](https://trac.nci.org.au/trac/cable/wiki/March2019)
+# ﻿Cable Minutes  - 5th March 2019 - [and this link to  corresponding Agenda](https://trac.nci.org.au/trac/cable/wiki/March2019)
 
 ```
 1. Discuss tickets
