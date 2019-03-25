@@ -15,6 +15,7 @@ Action items from previous meeting accomplished:
    c. Add (short) global offline runs to the multi-config run script, and set up PALS experiment (ILAMB or otherwise) 
 
 Action: Martin to email community for ideas of key flags that need testing (e.g. MPI test priority)
+
 Action: Martin & Gab to work on benchmarking example by next meeting.
 
 5. Discuss the need to fix the CABLE offline output time variable. I think there are also issues with the time variable in general. 
