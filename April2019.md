@@ -1,8 +1,8 @@
 # ﻿Cable Agenda - 2nd April 2019
 
-1. Tickets X-Y
+1. Tickets list below.
 
-2. Jhan update on head of trunk
+2. Jhan to update committee on the status of the head of trunk.
 
 3. Martin & Gab to update on benchmarking progress.
 
