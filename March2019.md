@@ -14,13 +14,13 @@ Action items from previous meeting accomplished:
    b. Add ACCESS CM2 compile and (very short, say 1 week) execute to multi-config script, since this version of CABLE (in theory) runs with CM2
    c. Add (short) global offline runs to the multi-config run script, and set up PALS experiment (ILAMB or otherwise) 
 
-Action: Martin to email community for ideas of key flags that need testing (e.g. MPI test priority)
+'''Action: Martin to email community for ideas of key flags that need testing (e.g. MPI test priority)
 
-Action: Martin & Gab to work on benchmarking example by next meeting.
+Action: Martin & Gab to work on benchmarking example by next meeting.'''
 
 5. Discuss the need to fix the CABLE offline output time variable. I think there are also issues with the time variable in general. 
 
-Action: This remains an issue with no one volunteering to fix it. 
+**Action: This remains an issue with no one volunteering to fix it.** 
 
 6. Discuss steps to get CNP working. Action: Martin to set up test case, Ying-Ping to visit Sydney for two days in April to see if this can be progressed. 
 
