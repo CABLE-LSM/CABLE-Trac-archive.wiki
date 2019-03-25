@@ -26,5 +26,10 @@
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
   * partitioning evaporation into evaporation and sublimation (#196)
+
+  * inconsistencies in initialization of wbice (#174)
+
+  * code clean up in soilsnow module (#169) - who could comment on this? Or close it.
+
  
 
