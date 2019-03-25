@@ -41,7 +41,7 @@ an issue as they use much simpler format.
 
 **- Issue around CABLE's open source licence and the potential conflict with the Met Office crown licensing arrangement was raised.** 
 
-### Trivial-ish
+### Tickets
 
   * GW model variables not declared when outputting (#210)
 
@@ -66,8 +66,6 @@ an issue as they use much simpler format.
   * clean up roughness variables (#153)
   
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
-
-### Discussion
 
   * Restart reproducibility (#198)
 
