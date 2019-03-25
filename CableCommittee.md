@@ -10,7 +10,7 @@ The CABLE committee meets approximately monthly with proposed
 [The current CABLE committee comprises](https://trac.nci.org.au/trac/cable/wiki/CableMembers)
 
 
-[Here](https://trac.nci.org.au/trac/cable/wiki/CommiteeMinutes) is a link to previous year's **agendas and subsequent minutes** from CABLE Committee Meetings. 
+[Here](https://trac.nci.org.au/trac/cable/wiki/CommiteeMinutes) is a link to previous year's agendas and subsequent minutes from CABLE Committee Meetings. 
 
 If you would like to submit code changes to the committee for approval, please fill out a ticket 
 (see the [DevelopmentGuidelines](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/DevelopmentGuidelines) for more information). If there are other issues you would like discussed by the committee, please contact 
