@@ -4,8 +4,8 @@
 1. We’re going to trial resolving the 11 “trivial” tickets before discussion bullet points 2-8 (see below)
 
 2. Update the other committee members on the on steps taken since the previous meeting to fix the working trunk (CMIP6-MOSRS).
-Action items from previous meeting accomplished:
-[Actioned](https://trac.nci.org.au/trac/cable/log/branches/Share/CMIP6-MOSRS?action=stop_on_copy&rev=5676&stop_rev=5607&mode=stop_on_copy)
+'''Action items from previous meeting accomplished:
+[Actioned](https://trac.nci.org.au/trac/cable/log/branches/Share/CMIP6-MOSRS?action=stop_on_copy&rev=5676&stop_rev=5607&mode=stop_on_copy)'''
 
 3. Discuss any issue with now making this the head of the trunk?
 
@@ -14,9 +14,9 @@ Action items from previous meeting accomplished:
    b. Add ACCESS CM2 compile and (very short, say 1 week) execute to multi-config script, since this version of CABLE (in theory) runs with CM2
    c. Add (short) global offline runs to the multi-config run script, and set up PALS experiment (ILAMB or otherwise) 
 
-'''Action: Martin to email community for ideas of key flags that need testing (e.g. MPI test priority)
+'''Action: Martin to email community for ideas of key flags that need testing (e.g. MPI test priority)"'
 
-Action: Martin & Gab to work on benchmarking example by next meeting.'''
+**Action: Martin & Gab to work on benchmarking example by next meeting.**
 
 5. Discuss the need to fix the CABLE offline output time variable. I think there are also issues with the time variable in general. 
 
