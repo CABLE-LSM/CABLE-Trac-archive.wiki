@@ -31,5 +31,11 @@
 
   * code clean up in soilsnow module (#169) - who could comment on this? Or close it.
 
+  * Calendar attribute for time variable (#159)
+
+  * clean up roughness variables (#153)
+
+  * problems in C4 simulations (#140)
+
  
 
