@@ -13,6 +13,8 @@
 
 ### Tickets
 
+  * climate variables incorrectly declared in casa_cable + missing Pdep (#214)
+
   * Bug fixes to GW scheme (#213)
 
   * Adding changes to ALMA convention into CABLE (#212)
