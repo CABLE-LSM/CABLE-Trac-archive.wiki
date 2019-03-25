@@ -21,7 +21,7 @@
 
   * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
 
-  * Tiled vegetation cannot be passed through met file (#199)
+  * Tiled vegetation cannot be passed through met file (#199); related changes relating to site level simulations, including tiling (#211)
   
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
