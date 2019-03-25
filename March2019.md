@@ -16,7 +16,7 @@ Action items from previous meeting accomplished:
 
 5. Discuss the need to fix the CABLE offline output time variable. I think there are also issues with the time variable in general. 
 
-6. Discuss steps to get CNP working.
+6. Discuss steps to get CNP working. Action: Martin to set up test case, Ying-Ping to visit Sydney for two days in April to see if this can be progressed. 
 
 7. Discuss CABLE coding strategy in general. For e.g. There was an issue with Ying-Ping’s LUC and writing restart files that boiled down to a tension with “mp” format of CABLE vectors. In JULES this would not be 
 an issue as they use much simpler format.
