@@ -11,7 +11,9 @@
 
 4. Martin update on CNP progress.
 
-5. Any other business?
+5. Discussion of mechanism to resolve deadlock. In a scenario where the committee can't agree on a route forward - and to avoid circular discussion - the issue will be referred to Andy and Rachel so they can arbitrate
+
+6. Any other business?
 
 
 ### Tickets
