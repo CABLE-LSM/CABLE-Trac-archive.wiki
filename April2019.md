@@ -26,8 +26,6 @@
   * Some met variables 4D in site runs: Presumably this is required and this ticket should be rejected? (#200)
 
   * Tiled vegetation cannot be passed through met file (#199)
-
-  * clean up roughness variables (#153)
   
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
