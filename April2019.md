@@ -23,7 +23,7 @@
 
   * temperature vs potential temperature (#206)
 
-  * Some met variables 4D in site runs: Presumably this is required and this ticket should be rejected? (#200)
+  * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
 
   * Tiled vegetation cannot be passed through met file (#199)
   
