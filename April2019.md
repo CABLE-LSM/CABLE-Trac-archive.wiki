@@ -27,12 +27,6 @@
 
   * Tiled vegetation cannot be passed through met file (#199)
 
-  * partitioning evaporation into evaporation and sublimation (#196)
-
-  * Calculate leaf-level photosynthesis rate in CABLE (#195). MDK has checked with Yiqi, this can be closed.
-
-  * update to cls package (#137)
-
   * clean up roughness variables (#153)
   
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
