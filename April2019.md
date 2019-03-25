@@ -19,8 +19,6 @@
 
   * NPP outputting for biogeophys only run trying to use a CASA variable (#208)
 
-  * lakes and soil colour albedo parameterisation (#207)
-
   * temperature vs potential temperature (#206)
 
   * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
