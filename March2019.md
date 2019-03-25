@@ -4,6 +4,7 @@
 1. We’re going to trial resolving the 11 “trivial” tickets before discussion bullet points 2-8 (see below)
 
 2. Update the other committee members on the on steps taken since the previous meeting to fix the working trunk (CMIP6-MOSRS).
+
 '''Action items from previous meeting accomplished:
 [Actioned](https://trac.nci.org.au/trac/cable/log/branches/Share/CMIP6-MOSRS?action=stop_on_copy&rev=5676&stop_rev=5607&mode=stop_on_copy)'''
 
