@@ -9,3 +9,8 @@
 
 **[JaC:](https://trac.nci.org.au/trac/cable/wiki/JaC)** initiative to integrate CABLE into the UM release cycle (via JULES) for future ACCESS based research
 
+Attached:
+
+[CABLE_annualreport_1213.pdf](https://trac.nci.org.au/trac/cable/attachment/wiki/WikiStart/CABLE_annualreport_1213.pdf) 
+
+[CABLE_workshop_2013.pdf](https://trac.nci.org.au/trac/cable/attachment/wiki/WikiStart/CABLE_workshop_2013.pdf)
