@@ -1,7 +1,7 @@
 # ﻿Cable Agenda - 5th March 2019
 
 
-1. We’re going to trial resolving the 11 “trivial” tickets before discussion bullet points 2-8 (see below)
+1. Discuss tickets
 
 2. Update the other committee members on the on steps taken since the previous meeting to fix the working trunk (CMIP6-MOSRS).
 
@@ -32,9 +32,7 @@ an issue as they use much simpler format.
 
 **Action: YP had a follow up discussion with Gab on the best way to fix this, they are working on this together to make the restart reading more flexible.**
 
-8. Discussion tickets
-
-9. Any other business?
+8. Any other business?
 
 **- Discussion of land use change separation issue, no resolution reached.**
 
