@@ -12,7 +12,7 @@ The current CABLE committee comprises:
  * **Jatin Kala** is a [Lecturer in Atmospheric Science at Murdoch University](http://profiles.murdoch.edu.au/myprofile/jatin-kala/), Perth, Western Australia, and also an Associate Investigator with the [Centre of Excellence for Climate System Science](http://www.climatescience.org.au/). He is generally interested in land-atmosphere interactions and CABLE model development.
  * **Martin De Kauwe**. Martin is researcher at the [Climate Change Research Centre](http://www.ccrc.unsw.edu.au/) at UNSW. He is broadly interested in vegetation responses to global change.
 
-The CABLE committee meets approximately monthly with minutes available at [CommiteeMinutes](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommiteeMinutes). 
+The CABLE committee meets approximately monthly with proposed agendas and subsequent minutes posted at [CommiteeMinutes](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CommiteeMinutes). 
 
 If you would like to submit code changes to the committee for approval, please fill out a ticket 
 (see the [DevelopmentGuidelines](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/DevelopmentGuidelines) for more information). If there are other issues you would like discussed by the committee, please contact 
