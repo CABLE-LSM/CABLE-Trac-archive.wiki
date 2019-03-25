@@ -37,7 +37,9 @@ an issue as they use much simpler format.
 
 **- Discussion of land use change separation issue, no resolution reached.**
 
-**- Coding standards issue was raised. It was decided that moving forwards all new sciece tickets need to meet the Met Office protocol. Martin added a link to this on the Wiki**
+**- Coding standards issue was raised. It was decided that moving forwards all new science tickets need to meet the Met Office protocol. Martin added a link to this on the Wiki**
+
+**- Issue around CABLE's open source licence and the potential conflict with the Met Office crown licensing arrangement was raised.** 
 
 ### Trivial-ish
 
