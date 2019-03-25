@@ -13,7 +13,7 @@
 
 ### Trivial-ish
 
-  * GW model variables not declared when outputting (#210)
+  * Bug fixes to GW scheme (#213)
 
   * Many site runs using PLUMBER input files fail due to index error: is this also related to the time issue noted above? (#209)
 
