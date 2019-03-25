@@ -10,6 +10,8 @@ Enable full functionality of these trac pages by logging in with your NCI ident 
 
 **[ CABLE Users & Developers](https://trac.nci.org.au/trac/cable/wiki/CABLE_UsersAndDevelopers)**
 
+**[Cable Committee](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)** 
+
 **[General CABLE information](https://trac.nci.org.au/trac/cable/wiki/GeneralCABLEinformation)**
 
 
