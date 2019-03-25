@@ -1,52 +1,46 @@
-# ﻿Cable Agenda - 2nd April 2019  - [and this link to corresponding Minutes](https://trac.nci.org.au/trac/cable/wiki/April2019Minutes)
+# ﻿Cable Agenda - 2nd April 2019
 
-[Previous meeting](https://trac.nci.org.au/trac/cable/wiki/March2019)
+1. Tickets X-Y
 
-
-1. Tickets list below.
-
-2. Jhan to update committee on the status of the head of trunk.
+2. Jhan update on head of trunk
 
 3. Martin & Gab to update on benchmarking progress.
 
 4. Martin update on CNP progress.
 
-5. Discussion of tag numbers for the ACCESS-ESM1.5 and ACCESS-CM2 versions of CABLE (Rachel to lead, suggestion: ACCESS-ESM1.5 – CABLE2.4; ACCESS-CM2 – CABLE2.5).
-
-6. Discussion of mechanism to resolve deadlock: in a scenario where the committee can't agree on a route forward - and to avoid circular discussion - the issue will be referred to Andy and Rachel so they can arbitrate
-
-7. Any other business?
+5. Any other business?
 
 
-### Tickets
+### Trivial-ish
 
-  * fixed indentation (#215)
+  * GW model variables not declared when outputting (#210)
 
-  * climate variables incorrectly declared in casa_cable + missing Pdep (#214)
+  * Many site runs using PLUMBER input files fail due to index error: is this also related to the time issue noted above? (#209)
 
-  * Bug fixes to GW scheme (#213)
+  * NPP outputting for biogeophys only run trying to use a CASA variable (#208)
 
-  * Adding changes to ALMA convention into CABLE (#212)
+  * lakes and soil colour albedo parameterisation (#207)
 
   * temperature vs potential temperature (#206)
 
-  * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
+  * Some met variables 4D in site runs: Presumably this is required and this ticket should be rejected? (#200)
 
-  * Tiled vegetation cannot be passed through met file (#199); related changes relating to site level simulations, including tiling (#211)
-  
-  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
+  * Tiled vegetation cannot be passed through met file (#199)
 
   * partitioning evaporation into evaporation and sublimation (#196)
 
-  * inconsistencies in initialization of wbice (#174)
+  * Calculate leaf-level photosynthesis rate in CABLE (#195). MDK has checked with Yiqi, this can be closed.
 
-  * code clean up in soilsnow module (#169) - who could comment on this? Or close it.
-
-  * Calendar attribute for time variable (#159)
+  * update to cls package (#137)
 
   * clean up roughness variables (#153)
+  
+  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
-  * problems in C4 simulations (#140)
+### Discussion
 
- 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
+  * Restart reproducibility (#198)
+
+  * bare soil roughness and sparse vegetation (#205)
+  
+  * soil emissivity \=1 incorrect (#203)
