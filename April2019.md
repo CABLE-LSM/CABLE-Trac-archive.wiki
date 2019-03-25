@@ -11,7 +11,7 @@
 5. Any other business?
 
 
-### Trivial-ish
+### Tickets
 
   * Bug fixes to GW scheme (#213)
 
@@ -37,10 +37,3 @@
   
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
-### Discussion
-
-  * Restart reproducibility (#198)
-
-  * bare soil roughness and sparse vegetation (#205)
-  
-  * soil emissivity \=1 incorrect (#203)
