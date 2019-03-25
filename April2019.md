@@ -25,3 +25,6 @@
   
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
+  * partitioning evaporation into evaporation and sublimation (#196)
+ 
+
