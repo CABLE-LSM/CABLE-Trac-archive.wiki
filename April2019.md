@@ -15,7 +15,7 @@
 
   * Bug fixes to GW scheme (#213)
 
-  * Many site runs using PLUMBER input files fail due to index error: is this also related to the time issue noted above? (#209)
+  * Adding changes to ALMA convention into CABLE (#212)
 
   * NPP outputting for biogeophys only run trying to use a CASA variable (#208)
 
