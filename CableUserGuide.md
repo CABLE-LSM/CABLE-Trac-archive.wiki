@@ -22,6 +22,7 @@ This document should be read alongside other CABLE documentation, including:
  * ***Technical description*** documents that outline the derivation and implementation of equations
    describing the physical processes that CABLE represents
    * Kowalczyk et al., 2006, http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf
+   * Raupach et al. 1997. Soil-Canopy-Atmosphere-Model description (predecessor to CABLE) attached below
    * [Wang et al., 2010](http://www.biogeosciences.net/7/2261/2010/) describes CASA-CNP
    * [Wang et al., 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml) describes CABLE in the appendix.
  * ***Guidelines for the use and development of CABLE*** describes how CABLE is being managed,
