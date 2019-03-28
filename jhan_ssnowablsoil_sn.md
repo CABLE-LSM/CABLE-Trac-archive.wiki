@@ -9,7 +9,7 @@ snow%albsoilsn = F( soil%albsoilf,  sfact )
  both of these come from IN soil%
 
 
-soil%albsoilf =F(soil%albsoil) 
+soil%albsoilf =F([soil%albsoil](https://trac.nci.org.au/trac/cable/wiki/jhan/soilalbsoil)) 
 
 where soil%albsoil comes from bare soil albedo - we already have this PACKed
 
