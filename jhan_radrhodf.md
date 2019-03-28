@@ -5,7 +5,8 @@ canopy reflectance - diffuse
 This is currently in cable_init_radiation() - pull this out as a separate F().
 
 
-!rhoch, C%GAUSS_W, xk, rad%extkd !H!xk
+rad%rhocdf = F( rhoch, C%GAUSS_W, xk, rad%extkd )
+
 
 !xk = SPREAD(xphi1, 2, 3) / SPREAD(cos3, 1, mp) + SPREAD(xphi2, 2, 3)
 
