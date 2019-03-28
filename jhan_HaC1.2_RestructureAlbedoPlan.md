@@ -2,7 +2,9 @@
 
 Make the changes that will be tested down explicit path but are necessary for radiation path; i.e.
 
-**return rad%reffbm AND rad%reffdf**
+**return rad%reffbm AND rad%reffdf** - canopy beam and diffuse reflectance
+
+
 
 Certain masks require met%fsd and canopy%vlaiw to be known. We had previosly considered the use of the zenith angle in place of fsd - however this does not appear to be viable.
 
