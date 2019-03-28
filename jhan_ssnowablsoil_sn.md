@@ -1,26 +1,46 @@
+## ssnow%albsoilsn
+
+  * is currently being evaluated in cbl_snow_albedo()
+
+snow%albsoilsn is first initialized as:
+
+snow%albsoilsn = F( soil%albsoilf,  sfact )
+
+ both of these come from IN soil%
 
 
-  !H! ssnow%albsoilsn - cbl_snow_albedo
-    !H!fn( soil%albsoilf,  sfact )
-    !both of these come from IN soil%
-      !fn(soil%albsoil1) bare soil albedo - we already have this PACKed
-      ! lakes: hard-wired number to be removed in future
-      !WHERE( veg%iveg =# 16 ) soil%albsoilf fn( met%tk ) 
+soil%albsoilf =F(soil%albsoil) 
 
-    !ssnow%albsoilsn = fn( aliro, snrat, alir)
-      !aliro = 0.70      ! albedo for near-infr. on a new snow
-        !snrat = fn(snr)
-        !snr = ssnow%snowd / max (ssnow%ssdnn, 200.)
+where soil%albsoil comes from bare soil albedo - we already have this PACKed
 
-    !ssnow%albsoilsn = fn( alvo, snrat, alv)
-      !alvo  = 0.95,  &  ! albedo for vis. on a new snow
+However,it is more complicated on "lake" tiles where 
+ 
+soil%albsoilf = F( met%tk ) 
 
+snow%albsoilsn is updated as:
 
-      !alv = .4 * fzenm * (1. - tmp) + tmp
-          !fage = fn( ssnow%snage ) 
-          !tmp = fn( met%coszen )
-          !fzenm =fn( tmp) 
+ssnow%albsoilsn = F( aliro, snrat, alir)
+      
+where aliro = 0.70      ! albedo for near-infr. on a new snow
+      snrat = F(snr)
+      snr = F( ssnow%snowd, ssnow%ssdnn )
 
+where ssnow%snowd, ssnow%ssdnn have been PACKed, even on rad call. 
+
+Alternatively;
+
+ssnow%albsoilsn = F( alvo, snrat, alv)
+
+where alvo  = 0.95,  &  ! albedo for vis. on a new snow
+      alv = F( fzenm, tmp )
+          fzenm = F( tmp, met%coszen ) 
+             
+          tmp = F (fage)
+                    
+             fage = F( ssnow%snage ) 
+
+where ssnow%snage has been PACKed, even on rad call. 
+where met%coszen will if it hasnt alrready be packed - even on the RAD call       
 
   !H! rad%cexpkdm - cbl_surface_albedo
       !H!rad%extkdm  
