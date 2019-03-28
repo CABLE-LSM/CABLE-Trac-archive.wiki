@@ -23,3 +23,4 @@ Shown herein is "a" required variable, x, described as a function F() of the oth
 [rad%cexpkbm](https://trac.nci.org.au/trac/cable/wiki/jhan/radcexpkbm) 
 )
 
+Rename these: EffRefl_beam, EffRefl_dif
