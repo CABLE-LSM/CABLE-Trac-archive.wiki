@@ -2,14 +2,14 @@
 
   * is currently being evaluated in cbl_snow_albedo()
 
-snow%albsoilsn is first initialized as:
+**snow%albsoilsn is first initialized as:**
 
 snow%albsoilsn = F( soil%albsoilf,  sfact )
 
  both of these come from IN soil%
  
 
-snow%albsoilsn is updated as:
+**snow%albsoilsn is updated as:**
 
 ssnow%albsoilsn = F( aliro, snrat, alir)
       
