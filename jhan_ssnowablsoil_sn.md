@@ -4,7 +4,8 @@
 
 **snow%albsoilsn is first initialized as:**
 
-snow%albsoilsn = F( soil%albsoilf,  sfact )
+snow%albsoilsn = F( 
+[soil%albsoilf](https://trac.nci.org.au/trac/cable/wiki/jhan/soilalbsoil),  sfact )
 
  both of these come from IN soil%
  
