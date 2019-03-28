@@ -1,11 +1,9 @@
-rad%rhocbm 
+## rad%rhocbm
 
-canopy reflectance - direct beam
+**canopy reflectance - direct beam**
 
-This is currently in cable_init_radiation() - pull this out as a separate F().
+This is currently in cbl_surface_albedo() - pull this out as a separate F().
 
-rad%rhocdf = F( rhoch, C%GAUSS_W, xk, rad%extkd )
+rad%rhocdf = F( [[https://trac.nci.org.au/trac/cable/wiki/jhan/rhoch rhoch], https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/radextkb rad%extkb], [rad%extkd](https://trac.nci.org.au/trac/cable/wiki/jhan/radextkd) )
 
-where C%Gauss_w is a constant that needs to be imported
-
-Previous
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan)
