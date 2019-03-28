@@ -7,25 +7,13 @@ This is currently in cable_init_radiation() - pull this out as a separate F().
 
 rad%rhocdf = F( 
 [rhoch](https://trac.nci.org.au/trac/cable/wiki/jhan/rhoch), 
-[C%GAUSS_W](https://trac.nci.org.au/trac/cable/wiki/jhan/CGauss_w), 
+C%GAUSS_W, 
 [xk](https://trac.nci.org.au/trac/cable/wiki/jhan/xk), 
 [rad%extkd](https://trac.nci.org.au/trac/cable/wiki/jhan/radextkd) 
 )
 
+where C%Gauss_w is a constant that needs to be imported
 
-!xk = SPREAD(xphi1, 2, 3) / SPREAD(cos3, 1, mp) + SPREAD(xphi2, 2, 3)
-
-!xphi1
-
-!xphi1 = 0.5 - veg%xfang * (0.633 + 0.33 * veg%xfang)
-
-!xphi2
-
-!xphi2 = 0.877 * (1.0 - 2.0 * xphi1)
-
-!cos3
-
-!cos3 = COS(C%PI180 * (/ 15.0, 45.0, 75.0 /))
 
 !H!rad%exkd
 
