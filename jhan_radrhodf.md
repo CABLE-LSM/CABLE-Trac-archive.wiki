@@ -1,6 +1,6 @@
 ## rad%rhocdf
 
-canopy reflectance - diffuse
+**canopy reflectance - diffuse**
 
 This is currently in cable_init_radiation() - pull this out as a separate F().
 
