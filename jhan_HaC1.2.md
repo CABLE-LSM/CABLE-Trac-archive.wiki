@@ -22,9 +22,11 @@ cable_radiation*  - PACKS passed vars
               
                   - CALLS surface_albedo
 
-                  - UNPACKS 1) land_albedo_cable (land_albedo [row_length,rows,4])
+                  - UNPACKS 1) alb_tile ( [land_pts, ntiles, 4] )
+                         
+                      aggregates land_albedo_cable (land_albedo [row_length,rows,4]) from alb_tile
 
-                               alb_tile ( [land_pts, ntiles, 4] )
+[What needs to be done is (re)-structuring of cable_surface_Albedo](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/JaC_Redux/RestructureAlbedoPlan)
 
                
 
