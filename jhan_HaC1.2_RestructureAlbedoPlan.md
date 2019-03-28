@@ -4,7 +4,10 @@ Make the changes that will be tested down explicit path but are necessary for ra
 
 **return rad%reffbm AND rad%reffdf**
 
-shown here is "a" required variable, x, described as a function F() of the other variables. 
+Certain masks require met%fsd and canopy%vlaiw to be known. We had previosly considered the use of the zenith angle in place of fsd - however this does not appear to be viable.
+
+
+Shown herein is "a" required variable, x, described as a function F() of the other variables. 
 
 **rad%reffdf** = F(
 [rad%rhocdf](https://trac.nci.org.au/trac/cable/wiki/jhan/radrhodf), 
