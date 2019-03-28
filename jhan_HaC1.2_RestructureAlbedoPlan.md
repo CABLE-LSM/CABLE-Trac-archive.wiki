@@ -2,7 +2,7 @@
 
 Make the changes that will be tested down explicit path but are necessary for radiation path; i.e.
 
-**return rad%reffbm AND rad%reffdf** - canopy beam and diffuse reflectance
+**return rad%reffbm AND rad%reffdf** - **eff**ective canopy beam and diffuse reflectance
 
 
 
