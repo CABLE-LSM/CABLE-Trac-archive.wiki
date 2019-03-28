@@ -14,5 +14,6 @@ C%GAUSS_W,
 
 where C%Gauss_w is a constant that needs to be imported
 
+Rename Refl_dif
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan)
