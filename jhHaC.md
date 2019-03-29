@@ -44,7 +44,7 @@ We make use of a variable
 
 [HaC Diary](https://trac.nci.org.au/trac/cable/wiki/jhan/HaCDiary)
 
-
+[RestructureAlbedoPlan](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan)
 
 [HaC version X (Template)](https://trac.nci.org.au/trac/cable/wiki/jhHaCX) 
 
