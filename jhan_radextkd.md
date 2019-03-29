@@ -1,5 +1,7 @@
 ## rad%exkd
 
+Currently defined in _init_radiation
+
 rad%exkd = F(C%GAUSS_W, xk, xvlai2, canopy%vlaiw) 
 
 where C%GAUSS_W, xk are discussed on previous pages.
