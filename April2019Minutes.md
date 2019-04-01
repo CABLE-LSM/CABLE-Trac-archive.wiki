@@ -49,6 +49,9 @@ ESM1.5 version of CABLE will be tagged as CABLE-2.4-ESM1.5.
 
 **Action Jhan/Martin:** draft an update to CABLE users outlining head of the trunk, tags, benchmarking, CNP and Met Office style guide minimum requirements moving forward for new science. 
 
+Longer discussion on strategy around ACCESS. When do we do this. AMIP run 20 years? Rising costs. Scheduled testing, every N months? Have you changed a state variable as part of the ticket. Discussion about complexity of UK met office support for state variables. 
+
+
 ### Tickets
 
 ```
