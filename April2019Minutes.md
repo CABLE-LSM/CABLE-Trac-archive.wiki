@@ -22,6 +22,7 @@ trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2
 `7. Any other business?`
 
 ### Tickets
+
 ```
   * fixed indentation (#215)
 ```
@@ -54,9 +55,8 @@ trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2
   * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 ```
 
-```
 
-[{
+```
   * partitioning evaporation into evaporation and sublimation (#196)
 ```
 
