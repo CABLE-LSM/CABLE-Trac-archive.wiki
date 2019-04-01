@@ -39,11 +39,18 @@ ESM1.5 version of CABLE will be tagged as CABLE-2.4-ESM1.5.
 7. Any other business?
 ```
 
+cable user list and monthly NEWS??
+
+spam re: 
+
 ### Tickets
 
 ```
   * fixed indentation (#215)
 ```
+
+
+Martin has checked spacing/indentation
 
 ```
   * climate variables incorrectly declared in casa_cable + missing Pdep (#214)
