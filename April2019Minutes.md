@@ -19,13 +19,17 @@ trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2
 3. Martin & Gab to update on benchmarking progress.
 ```
 
-We now have a working example of an (largely) automatic continuous integration test suite. This involves the user committing changes to the Share/integration branch to trigger the test suite.
+We now have a working example of an (largely) automatic continuous integration test suite. This involves the user committing changes to the Share/integration branch to trigger the test suite. The code is freely available and can be used by users to test their own changes locally (https://github.com/mdekauwe/CABLE_benchmarking)
 
 **Action: Martin/Gab to write some text for a Cable Users email update.**
 
 ```
 4. Martin update on CNP progress.
 ```
+
+Martin has created a repository (https://github.com/mdekauwe/CABLE_CNP). This runs single-site(s) CABLE-cnp for flux sites. The code checks out the trunk, builds and runs CABLE-cnp. The code automatically takes care of model spin up and build the necessary met files on the fly. This makes the need for the CABLE site structure redundant.
+
+**Action: Martin to write some text for a Cable Users email update. Martin to discuss with Vanessa the progress here.**
 
 ```
 5. Discussion of tag numbers for the ACCESS-ESM1.5 and ACCESS-CM2 versions of CABLE (Rachel to lead, suggestion: ACCESS-ESM1.5 – CABLE2.4; ACCESS-CM2 – CABLE2.5).
