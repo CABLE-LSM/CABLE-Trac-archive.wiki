@@ -1,4 +1,4 @@
-# ﻿Cable Agenda - 2nd April 2019
+# ﻿Cable Agenda - 2nd April 2019  - [and this link to corresponding Minutes](https://trac.nci.org.au/trac/cable/wiki/April2019Minutes)
 
 [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/March2019)
 
