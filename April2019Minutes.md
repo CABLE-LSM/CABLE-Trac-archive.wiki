@@ -27,7 +27,9 @@ trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2
 5. Discussion of tag numbers for the ACCESS-ESM1.5 and ACCESS-CM2 versions of CABLE (Rachel to lead, suggestion: ACCESS-ESM1.5 – CABLE2.4; ACCESS-CM2 – CABLE2.5).
 ```
 
-C
+ESM1.5 version of CABLE will be taggged as CABLE-2.4-ESM1.5. 
+
+**Action**: Organize cable.nml namelists to accompany.
 
 ```
 6. Discussion of mechanism to resolve deadlock: in a scenario where the committee can't agree on a route forward - and to avoid circular discussion - the issue will be referred to Andy and Rachel so they can arbitrate
