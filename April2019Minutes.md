@@ -56,17 +56,24 @@ Martin has checked spacing/indentation
   * climate variables incorrectly declared in casa_cable + missing Pdep (#214)
 ```
 
+Martin has a branch fixing this.
+
 ```
   * Bug fixes to GW scheme (#213)
 ```
+
+UNSW has resolved this.
 
 ```
   * Adding changes to ALMA convention into CABLE (#212)
 ```
 
+Anna and Gab are fixing this.
+
 ```
   * temperature vs potential temperature (#206)
 ```
+
 
 ```
   * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
