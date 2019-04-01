@@ -19,6 +19,9 @@ trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2
 3. Martin & Gab to update on benchmarking progress.
 ```
 
+We now have a working example of an (largely) automatic continuous integration test suite. This involves the user committing changes to the Share/integration branch to trigger the test suite.
+**Action: Martin/Gab to write some text for a Cable Users email update.**
+
 ```
 4. Martin update on CNP progress.
 ```
