@@ -56,13 +56,17 @@ ESM1.5 version of CABLE will be tagged as CABLE-2.4-ESM1.5.
 ```
 
 
-Martin has checked spacing/indentation
+Martin has checked spacing/indentation.
+
+**Action Danny:** to check what the Met Office check does
 
 ```
   * climate variables incorrectly declared in casa_cable + missing Pdep (#214)
 ```
 
-Martin has a branch fixing this.
+Martin has a branch fixing this. 
+
+**Action Jhan:** committee accepted this change
 
 ```
   * Bug fixes to GW scheme (#213)
@@ -70,11 +74,16 @@ Martin has a branch fixing this.
 
 UNSW has resolved this.
 
+**Action Jhan:** committee accepted this change
+
 ```
   * Adding changes to ALMA convention into CABLE (#212)
 ```
 
-Anna and Gab are fixing this.
+Anna and Gab have a fix for this.
+
+**Action Jhan:** committee accepted this change
+
 
 ```
   * temperature vs potential temperature (#206)
@@ -84,6 +93,10 @@ Anna and Gab are fixing this.
 ```
   * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
 ```
+
+
+**Action Gab:** said he would perhaps look at this.
+
 
 ```
   * Tiled vegetation cannot be passed through met file (#199); related changes relating to site level simulations, including tiling (#211)
@@ -110,6 +123,9 @@ Anna and Gab are fixing this.
   * Calendar attribute for time variable (#159)
 ```
 
+
+**Action Jhan/Martin:** email Peter Briggs for a link to the fix
+
 ```
   * clean up roughness variables (#153)
 ```
@@ -117,5 +133,8 @@ Anna and Gab are fixing this.
 ```
   * problems in C4 simulations (#140)
 ```
- 
+
+**Action Martin:** test this fix with benchmarking suite.
+
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
