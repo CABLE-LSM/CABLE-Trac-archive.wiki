@@ -21,7 +21,7 @@ trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2
 
 We now have a working example of an (largely) automatic continuous integration test suite. This involves the user committing changes to the Share/integration branch to trigger the test suite. The code is freely available and can be used by users to test their own changes locally (https://github.com/mdekauwe/CABLE_benchmarking)
 
-**Action: Martin/Gab** write some text for a Cable Users email update.
+**Action Martin/Gab:** write some text for a Cable Users email update.
 
 ```
 4. Martin update on CNP progress.
@@ -29,7 +29,7 @@ We now have a working example of an (largely) automatic continuous integration t
 
 Martin has created a repository (https://github.com/mdekauwe/CABLE_CNP). This runs single-site(s) CABLE-cnp for flux sites. The code checks out the trunk, builds and runs CABLE-cnp. The code automatically takes care of model spin up and build the necessary met files on the fly. This makes the need for the CABLE site structure redundant.
 
-**Action Martin**: write some text for a Cable Users email update. Martin to discuss with Vanessa the progress here.
+**Action Martin:** write some text for a Cable Users email update. Martin to discuss with Vanessa the progress here.
 
 ```
 5. Discussion of tag numbers for the ACCESS-ESM1.5 and ACCESS-CM2 versions of CABLE (Rachel to lead, suggestion: ACCESS-ESM1.5 – CABLE2.4; ACCESS-CM2 – CABLE2.5).
@@ -37,7 +37,7 @@ Martin has created a repository (https://github.com/mdekauwe/CABLE_CNP). This ru
 
 ESM1.5 version of CABLE will be tagged as CABLE-2.4-ESM1.5. 
 
-**Action Jhan**: Organize cable.nml namelists to accompany each of these versions.
+**Action Jhan:** Organize cable.nml namelists to accompany each of these versions.
 
 ```
 6. Discussion of mechanism to resolve deadlock: in a scenario where the committee can't agree on a route forward - and to avoid circular discussion - the issue will be referred to Andy and Rachel so they can arbitrate
@@ -47,9 +47,7 @@ ESM1.5 version of CABLE will be tagged as CABLE-2.4-ESM1.5.
 7. Any other business?
 ```
 
-cable user list and monthly NEWS??
-
-spam re: 
+**Action Jhan/Martin:** draft an update to CABLE users outlining head of the trunk, tags, benchmarking, CNP and Met Office style guide minimum requirements moving forward for new science. 
 
 ### Tickets
 
