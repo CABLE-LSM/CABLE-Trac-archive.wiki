@@ -3,23 +3,37 @@
 [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/March2019)
 
 
-`1. Tickets list below.`
+```
+1. Tickets list below.
+```
 
-`2. Jhan to update committee on the status of the head of trunk.`
+```
+2. Jhan to update committee on the status of the head of trunk.
+```
 
 trunk tagged [TRAC link](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.5-ACCESS-CM2)
 
 [SVN link](https://trac.nci.org.au/svn/cable/tags/CABLE-2.5-ACCESS-CM2)
 
-`3. Martin & Gab to update on benchmarking progress.`
+```
+3. Martin & Gab to update on benchmarking progress.
+```
 
-`4. Martin update on CNP progress.`
+```
+4. Martin update on CNP progress.
+```
 
-`5. Discussion of tag numbers for the ACCESS-ESM1.5 and ACCESS-CM2 versions of CABLE (Rachel to lead, suggestion: ACCESS-ESM1.5 – CABLE2.4; ACCESS-CM2 – CABLE2.5).`
+```
+5. Discussion of tag numbers for the ACCESS-ESM1.5 and ACCESS-CM2 versions of CABLE (Rachel to lead, suggestion: ACCESS-ESM1.5 – CABLE2.4; ACCESS-CM2 – CABLE2.5).
+```
 
-`6. Discussion of mechanism to resolve deadlock: in a scenario where the committee can't agree on a route forward - and to avoid circular discussion - the issue will be referred to Andy and Rachel so they can arbitrate`
+```
+6. Discussion of mechanism to resolve deadlock: in a scenario where the committee can't agree on a route forward - and to avoid circular discussion - the issue will be referred to Andy and Rachel so they can arbitrate
+```
 
-`7. Any other business?`
+```
+7. Any other business?
+```
 
 ### Tickets
 
