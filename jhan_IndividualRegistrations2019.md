@@ -2,6 +2,7 @@
 #!html
 <table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
+
     <tr>  <th>Number</th>  <th>Date</th> <th>NCI ID</th> <th>Name</th>            <th>Institution</th>            <th>Country</th>   <th>Student</th>    <th>Comments</th>                 <th>CWS Ticket</th> </tr>
     <tr>  <th>1</th>     <th>15/01</th>  <th>jk8585</th> <th>Juergen Knauer</th>  <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th></th>                         <th>187</th>        </tr>
     <tr>  <th>2</th>     <th>20/01</th>  <th>dp9426</th> <th>David Patterson</th> <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th>retired@TimeOfReg</th>        <th>172</th>        </tr>
@@ -13,9 +14,10 @@
     <tr>  <th>8</th>     <th>05/03</th>  <th>yc7441</th> <th>Yizhao Chen</th>     <th>Cambridge University</th>   <th>UK </th>       <th></th>           <th></th>                         <th>282</th>        </tr>
     <tr>  <th>9</th>     <th>15/03</th>  <th>al4237</th> <th>Anna Gagne-Landmann</th> <th>JPL-NASA</th>           <th>USA </th>       <th></th>          <th></th>                         <th>314</th>        </tr>
     <tr>  <th>10</th>     <th>08/04</th>  <th>rb4844</th> <th>Roger Bodman</th>   <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th></th>                         <th>    </th>       </tr>
-    <tr>  <th>11</th>     <th>18/04</th>  <th>ng8210</th> <th>Nikhil Garg   </th> <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th></th>                         <th>    </th>       <tr> 
+    <tr>  <th>11</th>     <th>18/04</th>  <th>ng8210</th> <th>Nikhil Garg   </th> <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th>PENDING</th>                         <th>    </th>       <tr> 
 
- <th>11</th>     <th>24/01</th>  <th>ss2856</th> <th>Stephen Stewart</th> <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th>PENDING</th>                  <th>207</th>        </tr>
+   <th>11</th>     <th>24/01</th>  <th>ss2856</th> <th>Stephen Stewart</th>       <th>CSIRO</th>                  <th>Australia</th> <th>      </th>     <th>PENDING</th>                  <th>207</th>        </tr>
+
     </tbody>
 </table>
 ```
