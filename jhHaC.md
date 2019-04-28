@@ -42,7 +42,7 @@ We make use of a variable
 
 [HaC version 1.3](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.3)
 
-[HaC version 1.4](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.3)
+[HaC version 1.4](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.4)
 
 [HaC Diary](https://trac.nci.org.au/trac/cable/wiki/jhan/HaCDiary)
 
