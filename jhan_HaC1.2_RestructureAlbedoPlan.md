@@ -1,23 +1,17 @@
-## Re-structure albedo calc
+## Effective Surface Reflectance
 
-Make the changes that will be tested down explicit path but are necessary for radiation path; i.e.
+Return Effective Surface Reflectance variables from CABLE. Formerly these were called rad%reffbm AND rad%reffdf
 
-**return rad%reffbm AND rad%reffdf** - **eff**ective canopy beam and diffuse reflectance
-
-
-
-Certain masks require met%fsd and canopy%vlaiw to be known. We had previosly considered the use of the zenith angle in place of fsd - however this does not appear to be viable.
+Negelecting certain constants and mask required:
 
 
-Shown herein is "a" required variable, x, described as a function F() of the other variables. 
-
-EffSurfRefl_dif [rad%reffdf] = F(
+**EffSurfRefl_dif** [rad%ruffed] = F(
 [rad%rhocdf](https://trac.nci.org.au/trac/cable/wiki/jhan/radrhodf), 
 [ssnow%albsoilsn](https://trac.nci.org.au/trac/cable/wiki/jhan/ssnowablsoil_sn), 
 [rad%cexpkdm](https://trac.nci.org.au/trac/cable/wiki/jhan/radcexpkdm) 
 )
 
-EffSurfRefl_beam [rad%reffbm] = F(
+**EffSurfRefl_beam** [rad%reffbm] = F(
 [rad%rhocbm](https://trac.nci.org.au/trac/cable/wiki/jhan/radrhobm), 
 [ssnow%albsoilsn](https://trac.nci.org.au/trac/cable/wiki/jhan/ssnowablsoil_sn), 
 [rad%cexpkbm](https://trac.nci.org.au/trac/cable/wiki/jhan/radcexpkbm) 
