@@ -22,7 +22,7 @@ In terms of formerly named variables:
 
 *EffSurfRefl_dif* 
 
-rad%ruffed = F(
+rad%reffdf = F(
 [rad%rhocdf](https://trac.nci.org.au/trac/cable/wiki/jhan/radrhodf), 
 [ssnow%albsoilsn](https://trac.nci.org.au/trac/cable/wiki/jhan/ssnowablsoil_sn), 
 [rad%cexpkdm](https://trac.nci.org.au/trac/cable/wiki/jhan/radcexpkdm) 
