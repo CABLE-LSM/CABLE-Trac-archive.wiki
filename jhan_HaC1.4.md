@@ -10,10 +10,10 @@ JULES - IO -> control() -> surf_couple_*() -> CABLE
 
 The first of these  surf_couple_*() routines is **surf_couple_radiation()**.
 
-==surf_couple_radiation()==
+## surf_couple_radiation()
 
 ```
-surf_couple_radiation() -> cable_rad_main() - etc. The required variables to be returned are:
+surf_couple_radiation() -> [cable_rad_main cable_rad_main()](https://trac.nci.org.au/trac/cable/wiki/jhan/) - etc. The required variables to be returned are:
 ```
 
 
