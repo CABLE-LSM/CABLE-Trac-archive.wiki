@@ -28,3 +28,5 @@ We therefore compute the  Canopy Reflectance, and the Canopy Transmittance (diff
 
 The surface albedo (considering that their  may be snow present (AlbSnow - formerly snow%albsoilsn) and knowledge of the sunlit/vegetated status of the site (sunlit_veg_mask ).
  
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
