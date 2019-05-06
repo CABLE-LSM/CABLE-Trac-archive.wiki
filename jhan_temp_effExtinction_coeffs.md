@@ -1,26 +1,18 @@
-**subroutine ExtinctionCoeff_beam(...)**
+**subroutine ExtinctionCoeff_dif(...)**
 ...
 ...
 ```
-! retain this initialization for bare soil
-ExtCoeff_beam = 0.5
-!use sunlit_veg_mask? atleast veg_mask
-   ! SW beam extinction coefficient ("black" leaves, extinction neglects
-   ! leaf SW transmittance and REFLectance):
-   WHERE (veg_mask .and. Coszen > Ccoszen_tols ) &
-      ExtCoeff_beam = xphi1 / Coszen + xphi2
+ExtCoeff_dif = 0.7
 
-   WHERE ( abs(ExtCoeff_beam - ExtCoeff_dif )  < 0.001 )
-      ExtCoeff_beam = ExtCoeff_dif + 0.001
-   END WHERE
+   WHERE ( veg_mask ) ! vegetated
+      ! Extinction coefficient for diffuse radiation for black leaves:
+      ExtCoeff_dif = -LOG( SUM(                                                   &
+                  SPREAD( CGAUSS_W, 1, mp ) * EXP( -xk * xvlai2 ), 2) )       &
+                  / canopyVlaiw
 
-   WHERE( Coszen < Ccoszen_tols )
-      ! higher value precludes sunlit leaves at night. affects
-      ! nighttime evaporation - Ticket #90 
-      ExtCoeff_beam = 1.0e5
    END WHERE
 ```
-**End subroutine ExtinctionCoeff_beam**
+**End subroutine ExtinctionCoeff_dif**
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Extinction_coeffs)
