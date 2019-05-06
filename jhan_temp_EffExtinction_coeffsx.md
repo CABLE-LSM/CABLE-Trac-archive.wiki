@@ -13,3 +13,6 @@ DO i = 1,mp
 enddo
 
 **End subroutine EffectiveExtinctCoeff**
+
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/EffExtinction_coeffs)
