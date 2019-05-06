@@ -20,7 +20,7 @@ ExtCoeff_beam = 0.5
    END WHERE
 ```
 
-End subroutine ExtinctionCoeff_beam
+**End subroutine ExtinctionCoeff_beam**
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cbl_init_rad)
