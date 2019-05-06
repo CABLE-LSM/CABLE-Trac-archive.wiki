@@ -2,9 +2,9 @@ subroutine ExtinctionCoeff(...)
 ...
 ...
 
-call [[https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs ExtinctionCoeff_dif( )]
+call [ExtinctionCoeff_dif( )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs)
 
-call [[https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs ExtinctionCoeff_beam(  )]
+call [ExtinctionCoeff_beam(  )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs)
 
 
 End subroutine ExtinctionCoeff
