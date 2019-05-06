@@ -1,6 +1,9 @@
 ## cbl_init_radiation.90
 
-init_rad()
+Subroutine init_radiation(...)
+
+...
+...
 
 ! Compute common scaling co-efficients used throughout init_radiation
 ```
@@ -34,3 +37,5 @@ call EffectiveExtinctCoeffs(...)
 IF( jls_standalone .AND. .NOT. jls_radiation )  &
   CALL BeamFraction(...) 
 ```
+
+End subroutine
