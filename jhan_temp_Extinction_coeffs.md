@@ -4,7 +4,7 @@
 
 call [ExtinctionCoeff_dif( )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs)
 
-call [ExtinctionCoeff_beam(  )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs)
+call [ExtinctionCoeff_beam(  )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffsB)
 
 
 **End subroutine ExtinctionCoeff**
