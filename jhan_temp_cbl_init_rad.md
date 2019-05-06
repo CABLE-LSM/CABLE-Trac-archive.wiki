@@ -14,7 +14,8 @@ Subroutine init_radiation(...)
 ...
 ...
 ```
-! Compute common scaling co-efficients used throughout init_radiation
+! Compute common scaling co-efficients used throughout init_radiation. Uses only parameters and constants
+! with only model dependence being on Effctive LAI considering snow coverage
 ```
 
 call [Common_InitRad_Scalings(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/common_init_rad)
