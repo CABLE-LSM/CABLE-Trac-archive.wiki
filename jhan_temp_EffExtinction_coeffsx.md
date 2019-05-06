@@ -1,3 +1,6 @@
+This is the same subroutine called to calculate both direct beam and diffuse components. 
+However in the case of direct beam radiation, the extiction co-efficient remains effectively un-defined except for in the presence of both vegetation and sunlight. 
+
 **subroutine EffectiveExtinctCoeff()**
 
 DO i = 1,mp
