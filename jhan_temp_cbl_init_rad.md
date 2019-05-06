@@ -1,9 +1,19 @@
 ** [cbl_init_radiation.F90](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/Share/HaC_vn5.4_r14197/src/CABLE/JaC/science/radiation/cbl_init_radiation.F90) **
 
-The subroutine init_radiation is called from cable_rad_driver() and also cbl_model_driver() (Formerly cbm) on the explicit call to CABLE. It computes the direct beam fraction of downward shortwave given the total downward shortwave  - as in offline/standalone simulations. 
-In all simulations it calculates the extinction coefficients for both VIS and NIR bands, separately for both direct beam and diffuse components. 
+The subroutine init_radiation is called from cable_rad_driver() and also cbl_model_driver() (Formerly cbm) on the explicit call to CABLE. 
 
-The subroutine init_radiation is shown below as it appears in the code - less the argument lists. 
+It does potentially two things for CABLE:
+
+In offline/standalone simulations only.
+
+1. It computes the direct beam fraction of downward shortwave given the total downward shortwave. 
+ 
+In all simulations.
+
+2. It calculates the extinction coefficients for both VIS and NIR bands, separately for both direct beam and diffuse components. 
+
+The subroutine init_radiation is shown below as it appears in the code - less the argument lists.
+ 
 The title at the top of the page is a link to the file in the repository containing the init_radiation and module.
  
 The subroutines called in this subroutine are also linked here to wiki versions of those subroutines.
