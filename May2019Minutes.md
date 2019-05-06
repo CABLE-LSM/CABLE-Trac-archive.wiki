@@ -9,8 +9,6 @@
 User guide requires revision. Especially discussed was around file input/ancillaries used.
 Add citations to User Guide (to the 5.1 section) - Martin to look at this
 
-
-
 3. Andy Pitman suggested regular report to the committee and subsequent discussion regarding the progress of JaC.
 
     * Jhan to update
@@ -20,11 +18,25 @@ Add citations to User Guide (to the 5.1 section) - Martin to look at this
 
 4. Review the registration process
 
+streamline to one step process 
+
 5. Discuss indentation, follow up from the previous meeting.
+
+#215 verify with Martin that it is 
 
 6. Should we send committee invitation /agenda email to User list?
 
+yes and add request available
+
 7. Any other business?
+
+Martin proposed science meeting for 2019 - 2nd half of the year
+
+add link to newsletter archive from CABLE communication
+
+update/describe tagged CABLE versions - under CABLE History - under General (insert - format)
+
+ACCESS science meeting in CABLE newsletter
 
 
 ### Tickets
