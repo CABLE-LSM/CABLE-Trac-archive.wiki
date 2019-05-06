@@ -1,7 +1,7 @@
 subroutine common_InitRad_coeffs(...)
 ...
 ...
-
+```
 cos3 = COS(CPI180 * (/ 15.0, 45.0, 75.0 /))
 
 ! See Sellers 1985, eq.13 (leaf angle parameters):
@@ -21,4 +21,7 @@ ELSEWHERE ! i.e. bare soil
    xk = 0.0
 END WHERE
 
+```
 End subroutine common_InitRad_coeffs
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/common_init_rad)
