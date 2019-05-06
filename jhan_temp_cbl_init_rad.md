@@ -19,7 +19,7 @@ The title at the top of the page is a link to the file in the repository contain
 The subroutines called in this subroutine are also linked here to wiki versions of those subroutines.
 
 
-Subroutine init_radiation(...)
+**subroutine init_radiation(...)**
 
 ...
 ...
@@ -55,4 +55,4 @@ call [EffectiveExtinctCoeffs(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/
 IF( jls_standalone .AND. .NOT. jls_radiation )  &
   CALL [BeamFraction(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/beamFraction) 
 
-End subroutine
+**End subroutine**
