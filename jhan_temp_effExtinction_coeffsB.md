@@ -19,3 +19,8 @@ ExtCoeff_beam = 0.5
    END WHERE
 ```
 **End subroutine End ExtinctionCoeff_beam**
+
+
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Extinction_coeffs)
+
