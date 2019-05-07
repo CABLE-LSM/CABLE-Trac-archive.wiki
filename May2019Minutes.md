@@ -56,35 +56,39 @@ Currently registration process is:
 
 * request NCI access if required
 
-Perhaps registration should amount to 
+This is not overly complicated. However, in many cases "applicants" assume that an email is all that is required. Downloading a document, "annotating" it, and attaching it seems overly cumbersome considering the only real data we need/collect is name, email, institution and NCI ID. 
+
+Ian highlighted that at some point it might be requested of us what users are using CABLE for, which is requested on the form, however rarely completed. 
+
+Jhan suggested that perhaps registration should amount to supplying name, email, institution and NCI ID in the email to cable_help and thats it.
  
-
+```
 5. Discuss indentation, follow up from the previous meeting.
+```
 
-#215 verify with Martin that it is 
+Ticket #215 has modified indentation. 
 
+```
 6. Should we send committee invitation /agenda email to User list?
+```
 
-yes and add request available
-
+Yes and make note that users can add to the agenda and/or attend the meeting.
+```
 7. Any other business?
+```
 
-Martin proposed science meeting for 2019 - 2nd half of the year
+**Martin** proposed science meeting for 2019 - 2nd half of the year
 
-add link to newsletter archive from CABLE communication
+ACCESS Science meeting 24th May add to CABLE newsletter
 
-update/describe tagged CABLE versions - under CABLE History - under General (insert - format)
+Add link to newsletter archive from CABLE communication - Jhan
 
-ACCESS science meeting in CABLE newsletter
 
 
 ### Tickets
 
 Tickets from [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/April2019) have not yet been processed. 
 
-On this front we need to implement a Ticket Submission (similar to UKMO process?) process. 
-
-Jhan will document what we discuss here.
 
  
 [Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
