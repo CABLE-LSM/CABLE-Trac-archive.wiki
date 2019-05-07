@@ -1,5 +1,34 @@
 # CABLE History
 
+## CABLE 2.5-ACCESS-CM2
+
+Release date 01/05/19, tagged from version of CABLE used in ACCESS-CM2.  
+
+[(svn link)](https://trac.nci.org.au/svn/cable/tags/CABLE-2.5-ACCESS-CM2), [(trac browser link)](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.5-ACCESS-CM2)
+
+ * This revision has been tagged because it is the version of CABLE used in ACCESS-CM2. .
+ * This version of CABLE is tagged from the trunk @ 60f702445b4521152051f6603352347c658bf6e2.
+ * This version of CABLE originated from the trunk @ [3939].
+ * Development of CABLE in the interim took place in the [UK Met Office Science Repository (MOSRS)](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/Share/vn10.6_CABLE)
+ * Periodically developments were ported back to [this local branch](https://trac.nci.org.au/trac/cable/log/branches/Share/CMIP6-MOSRS)
+ *[A list of CABLE Tickets](https://trac.nci.org.au/trac/cable/wiki/CMIP6Tickets) included in this branch and tagged version.
+ * Apart from the reasonable chance that this linked list may suffer incompleteness, the CM2 version of CABLE experienced significant and rigorous development over a period of two years.
+
+
+## CABLE 2.4-ACCESS-ESM1.5
+
+Release date 01/05/19, tagged from version of CABLE used in ACCESS-ESM1.5.  
+
+[(svn link)](https://trac.nci.org.au/svn/cable/tags/CABLE-2.4-ACCESS-ESM1.5), [(trac browser link)](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.4-ACCESS-ESM1.5)
+
+ * This revision has been tagged because it is the version of CABLE used in ACCESS-ESM1.5. .
+ * This version of CABLE is based on CABLE-2.3.4, trunk @ e748e79f9bad799309cd8b4d8c684ad3c8b3b47b.
+ * Several modifications and bug fixes have been made to CABLE identified in development of ESM1.5.
+ * Several updates made to CABLE in the interim between CABLE-2.3.4 and the had of trunk as of approximately March 2019 have been ported to the ESM1.5 version.
+ * Significantly the ESM1.5 version of CABLE introduces a Land Use Change module (LUC). The method of LUC adopted follows that previously used in Mk3L. It is not the most sophisticated of LUC options available to CABLE however it was the most convenient to implement given the available resources.
+ 
+
+
 ## CABLE 2.3.4
 
 release date 11/05/15, tagged from trunk @ e748e79f9bad799309cd8b4d8c684ad3c8b3b47b. [(svn link)](https://trac.nci.org.au/svn/cable/tags/CABLE-2.3.4), [(trac browser link)](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.3.4)
