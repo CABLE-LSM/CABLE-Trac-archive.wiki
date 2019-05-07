@@ -9,6 +9,8 @@ In the coming months we plan to deliver a monthly communication to the CABLE com
 You, members of the community are invited to suggest an item to be added to the agenda and/or attend the meeting in person.
 
 
+
+
 ## CABLE science meeting
 
 A national meeting is planned for the fourth quarter of this year.
@@ -30,7 +32,7 @@ Agendas/minutes of the CABLE committee meetings can be found
 ## Newsletters
 
 CABLE newsletters can be found
-https://trac.nci.org.au/trac/cable/wiki/CABLE_usersNewsLetters here].
+[here](https://trac.nci.org.au/trac/cable/wiki/CABLE_usersNewsLetters).
 
 
 
