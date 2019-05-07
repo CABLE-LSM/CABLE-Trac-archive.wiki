@@ -1,6 +1,8 @@
 
 
-[April 2019: JaC, Benchmarking, tagged CMIP6 version](https://trac.nci.org.au/trac/cable/wiki/NewsLetterApril2019)
+[April 2019](https://trac.nci.org.au/trac/cable/wiki/NewsLetterApril2019): JaC, Benchmarking, tagged CMIP6 version
+
+[May 2019](https://trac.nci.org.au/trac/cable/wiki/NewsLetterMay2019): Propose CABLE Science Meeting
 
 [Archived Newsletters](https://trac.nci.org.au/trac/cable/wiki/ArchivedCABLECommunication)
 
