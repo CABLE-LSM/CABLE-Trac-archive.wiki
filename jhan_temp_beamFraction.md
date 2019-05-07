@@ -1,4 +1,4 @@
-subroutine BeamFraction(...)
+**subroutine BeamFraction(...)**
 
 ...
 
@@ -15,7 +15,8 @@ subroutine BeamFraction(...)
      RadFbeam(:,2) = 0.0
   END WHERE
 ```
-End subroutine BeamFraction
+
+**End subroutine BeamFraction**
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cbl_init_rad)
