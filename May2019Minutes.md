@@ -20,11 +20,13 @@ Especially discussed was around file input/ancillaries used.
 
 Add citations to User Guide (to the 5.1 section) - **Martin De Kauwe** to look at this
 
-Extensive discussion about what underlies the current LAI used in the gridinfo file. **Ian Harman** said they had updated this for CMIP, he was going to look into whether they are actually using collection 6 MODIS. If so, is there a reason this isn't in the offline file?
+Extensive discussion about what underlies the current LAI used in the gridinfo file. **Ian Harman** said they had updated this for CMIP6, he was going to look into whether they are actually using collection 6 MODIS. If so, is there a reason this isn't in the offline file?
 
 Ticketing system and development guidelines need to be reviewed and documented. - **Jhan** 
 
-Tagged versions need to be documented - **Jhan**
+Tagged versions need to be documented - **Jhan**  
+**[DONE](https://trac.nci.org.au/trac/cable/wiki/CableHistory)**
+
 
 ```
 3. Andy Pitman suggested regular report to the committee and subsequent discussion regarding the progress of JaC.
@@ -88,7 +90,7 @@ Yes and make note that users can add to the agenda and/or attend the meeting.
 
 ACCESS Science meeting 24th May add to CABLE newsletter
 
-Add a link to newsletter archive from CABLE communication - Jhan
+Add a link to newsletter archive from CABLE communication - Jhan [DONE](https://trac.nci.org.au/trac/cable/wiki/CABLECommunication)
 
 
 
