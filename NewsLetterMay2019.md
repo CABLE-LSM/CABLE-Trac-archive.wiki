@@ -2,9 +2,9 @@
 
 In the coming months we plan to deliver a monthly communication to the CABLE community which aside from the usual Newsletter will also comprise:
 
-* minutes of the previous months CABLE committee meeting,
+ * minutes of the previous months CABLE committee meeting,
 
-* and a draft agenda to the following months meeting.
+ * and a draft agenda to the following months meeting.
 
 You, members of the community are invited to suggest an item to be added to the agenda and/or attend the meeting in person.
 
