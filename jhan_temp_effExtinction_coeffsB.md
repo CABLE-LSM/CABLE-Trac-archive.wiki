@@ -1,4 +1,9 @@
-**subroutine ExtinctionCoeff_beam()**
+**subroutine ExtinctionCoeff_beam(...)**
+
+...
+
+...
+
 ```
 ! retain this initialization for bare soil
 ExtCoeff_beam = 0.5
