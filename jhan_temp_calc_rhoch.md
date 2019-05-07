@@ -1,5 +1,7 @@
-SUBROUTINE calc_rhoch(...) 
+**SUBROUTINE calc_rhoch(...) **
+
 ...
+
 ...
 ```
    c1(:,1) = SQRT(1. - taul(:,1) - refl(:,1))
@@ -11,7 +13,7 @@ SUBROUTINE calc_rhoch(...)
    rhoch = (1.0 - c1) / (1.0 + c1)
 ```
 
-END SUBROUTINE calc_rhoch
+**END SUBROUTINE calc_rhoch**
 
 
 
