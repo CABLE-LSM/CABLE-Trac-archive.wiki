@@ -24,6 +24,6 @@ ELSEWHERE ! i.e. bare soil
 END WHERE
 
 ```
-End subroutine common_InitRad_coeffs
+**End subroutine common_InitRad_coeffs**
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/common_init_rad)
