@@ -1,4 +1,9 @@
-**subroutine EffectiveExtinctCoeffs**
+**subroutine EffectiveExtinctCoeffs(...)**
+
+...
+
+...
+
 
 EffExtCoeff_beam = 0.
 
