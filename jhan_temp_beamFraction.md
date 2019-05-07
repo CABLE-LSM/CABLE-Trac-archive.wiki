@@ -1,4 +1,9 @@
 subroutine BeamFraction(...)
+
+...
+
+...
+
 ```
   ! Define beam fraction, fbeam:
   RadFbeam(:,1) = spitter(mp, cpi, real(metDoy), coszen, SW_down(:,1))
