@@ -18,19 +18,46 @@ User guide requires significant revision.
 
 Especially discussed was around file input/ancillaries used.
 
+Add citations to User Guide (to the 5.1 section) - **Martin De Kauwe** to look at this
 
-Add citations to User Guide (to the 5.1 section) - Martin to look at this
+Ticketing system and development guidelines needs to be reviewed and documented. - **Jhan** 
 
+Tagged versions needs to be documented - **Jhan**
+
+```
 3. Andy Pitman suggested regular report to the committee and subsequent discussion regarding the progress of JaC.
 
     * Jhan to update
     * Danny to update
+```
 
+
+Limited update: There have been no further submissions to the JULES trunk. 
+
+The next step is to upload CABLE completely (physics only) to the JULES repository.
+
+```
 3. Gab to update on benchmarking progress.
+```
 
+```
 4. Review the registration process
+```
 
-streamline to one step process 
+Streamline to one step process.
+
+**Rachel** is going to investigate privacy issues surrounding collection and use of personal data.
+
+Currently registration process is:
+
+* email cable_help with completed registration form attached. 
+
+* request access to CABLE software group from NCI
+
+* request NCI access if required
+
+Perhaps registration should amount to 
+ 
 
 5. Discuss indentation, follow up from the previous meeting.
 
