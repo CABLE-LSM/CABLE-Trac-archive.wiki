@@ -96,7 +96,9 @@ Add a link to newsletter archive from CABLE communication - Jhan [DONE](https://
 
 ### Tickets
 
-Tickets from [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/April2019) have not yet been processed. 
+Ticket #214 and #2125 have been pushed to the trunk. 
+
+Otherwise Tickets from [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/April2019) have not yet been processed. 
 
 
  
