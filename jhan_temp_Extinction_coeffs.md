@@ -1,6 +1,9 @@
 **subroutine ExtinctionCoeff(...)**
+
 ...
+
 ...
+
 
 call [ExtinctionCoeff_dif( )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs)
 
