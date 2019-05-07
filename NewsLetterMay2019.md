@@ -8,7 +8,7 @@ In the coming months we plan to deliver a monthly communication to the CABLE com
 
 You, members of the community are invited to suggest an item to be added to the agenda and/or attend the meeting in person.
 
-
+Please note: This Newsletter may be better viewed [here](https://trac.nci.org.au/trac/cable/wiki/NewsLetterMay2019). 
 
 
 ## CABLE science meeting
