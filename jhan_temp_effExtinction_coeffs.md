@@ -1,6 +1,9 @@
 **subroutine ExtinctionCoeff_dif(...)**
+
 ...
+
 ...
+
 ```
 ExtCoeff_dif = 0.7
 
