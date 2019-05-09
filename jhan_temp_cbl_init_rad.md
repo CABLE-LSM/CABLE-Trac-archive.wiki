@@ -41,7 +41,8 @@ call [ExtinctionCoeff(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Ex
 
 ```
 ! Define effective Extinction co-efficient for direct beam/diffuse radiation
-! Raw Extincion Co-eff modified by parametrized leaf reflect(transmit)ance
+! Extincion Co-eff defined by parametrized leaf reflect(transmit)ance - used in
+! canopy transmitance calculations (cbl_albeo)
 ! [Formerly rad%extkbm, rad%extkdm ]
 ```
 
