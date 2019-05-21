@@ -20,6 +20,7 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
    <tr>  <th>206</th>  <th> temperature vs potential temperature</th>    <th>Ian Harman</th>          <th>Flagged for future work</th>   <th>Open</th>        </tr>
 
+    <tr>  <th>200</th>  <th>Review 4D Met% vars.</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
 
     </tbody>
 </table>
@@ -27,7 +28,7 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
  (#206)
 
-  * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
+  *  (#200)
 
   * Tiled vegetation cannot be passed through met file (#199); related changes relating to site level simulations, including tiling (#211)
   
