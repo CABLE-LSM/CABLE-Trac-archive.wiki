@@ -16,7 +16,7 @@
     <tr>  <th>10</th>     <th>08/04</th>  <th>rb4844</th> <th>Roger Bodman</th>   <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th></th>                         <th>    </th>       </tr>
     <tr>  <th>11</th>     <th>18/04</th>  <th>ng8210</th> <th>Nikhil Garg   </th> <th>CSIRO</th>                  <th>Australia</th> <th></th>           <th>Data61</th>      <th>365</th>   </tr> 
 
-    <tr>  <th>12</th>     <th>21/05</th>  <th></th> <th>Leonardo Calle</th>       <th>University of Montana</th>  <th>USA      </th> <th>Post-Doc</th>    <th>Pending</th>  <th>387</th>   </tr>
+    <tr>  <th>12</th>     <th>21/05</th>  <th>lc3950</th> <th>Leonardo Calle</th>       <th>University of Montana</th>  <th>USA      </th> <th>Post-Doc</th>    <th>Pending</th>  <th>387</th>   </tr>
 
     </tbody>
 </table>
