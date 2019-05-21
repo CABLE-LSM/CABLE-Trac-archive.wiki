@@ -8,7 +8,7 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 <table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
 
-    <tr>  <th>Ticket</th>  <th>Ticket about</th>    <th>Reported by</th>          <th>Action</th>                                          <th>Ticket Status</th>        </tr>
+    <tr>  <th>Ticket</th>  <th>Description</th>    <th>Owner</th>          <th>Action</th>                                          <th>Ticket Status</th>        </tr>
 
     <tr>  <th>215</th>  <th>fixed indentation</th> <th>Martin DeKauwe</th>  <th>Merged identified branch</th>            <th>Closed</th>        </tr>
 
@@ -16,7 +16,7 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
     <tr>  <th>213</th>  <th>Bugfix in GW scheme</th>    <th>Martin DeKauwe</th>          <th>Unclear - may be absorbed already</th>   <th>Pending</th>        </tr>
 
-    <tr>  <th>212</th>  <th>Update ALMA convention</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Pending</th>        </tr>
+    <tr>  <th>212</th>  <th>Update ALMA convention</th>    <th>Anna Ukkola</th>          <th>Pushed @ trunk -cb3a49a6740c06c6e526084029d1d1dfafcce76f</th>   <th>Closed</th>        </tr>
 
    <tr>  <th>206</th>  <th> temperature vs potential temperature</th>    <th>Ian Harman</th>          <th>Flagged for future work</th>   <th>Open</th>        </tr>
 
