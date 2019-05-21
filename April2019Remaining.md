@@ -16,13 +16,17 @@
 
     <tr>  <th>211(200)</th>  <th>Tiled veg through met file</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
 
-     <tr>  <th>174</th>  <th>inconsistencies in initialization of wbice</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
+   <tr>  <th>196</th>  <th>partitioning evaporation into evaporation and sublimation</th>    <th>Ian Harman</th>          <th>Is this already absorbed?</th>   <th>Pending</th>        </tr>
+
+   <tr>  <th>174</th>  <th>inconsistencies in initialization of wbice</th>    <th>Ian Harman</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
    <tr>  <th>169</th>  <th>code clean up in soilsnow module </th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
-   <tr>  <th>159</th>  <th>Calendar attribute for time variable</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending com w Cathy</th>        </tr>
+   <tr>  <th>159</th>  <th>Calendar attribute for time variable</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
   <tr>  <th>153</th>  <th>clean up roughness variables</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Implementation</th>        </tr>
+
+  <tr>  <th>140</th>  <th>problems in C4 simulations</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Implementation</th>        </tr>
 
     </tbody>
 </table>
