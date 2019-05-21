@@ -12,20 +12,16 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
     <tr>  <th>215</th>  <th>fixed indentation</th> <th>Martin DeKauwe</th>  <th>Merged identified branch</th>            <th>Closed</th>        </tr>
 
-    <tr>  <th>Ticket</th>  <th>Fix decl. of CASA vars,  Pdep</th>    <th>Martin DeKauwe</th>          <th>Merged identified branch</th>   <th>Closed</th>        </tr>
+    <tr>  <th>214</th>  <th>Fix decl. of CASA vars,  Pdep</th>    <th>Martin DeKauwe</th>          <th>Merged file attached</th>   <th>Closed</th>        </tr>
+
+    <tr>  <th>213</th>  <th>Bugfix in GW scheme</th>    <th>Martin DeKauwe</th>          <th>Unclear - may be absorbed already</th>   <th>Pending</th>        </tr>
+
+    <tr>  <th>212</th>  <th>Update ALMA convention</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Pending</th>        </tr>
 
 
     </tbody>
 </table>
 ```
-
- (#215) - Merged
-
-  * climate variables incorrectly declared in casa_cable + missing Pdep (#214)
-
-  * Bug fixes to GW scheme (#213)
-
-  * Adding changes to ALMA convention into CABLE (#212)
 
   * temperature vs potential temperature (#206)
 
