@@ -22,17 +22,17 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
     <tr>  <th>200</th>  <th>Review 4D Met% vars.</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
 
+    <tr>  <th>199</th>  <th>Tiled veg through met file</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
+
+    <tr>  <th>211</th>  <th>Tiled veg through met file</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
+
+    <tr>  <th>204</th>  <th>Incorrect clobbering of phen%</th>    <th>Anna Ukkola</th>          <th>Pushed @ trunk -4d2e9fd6d8f3260b90e274add5f1782ec368a684</th>   <th>Clsoed</th>        </tr>
+
+
     </tbody>
 </table>
 ```
 
- (#206)
-
-  *  (#200)
-
-  * Tiled vegetation cannot be passed through met file (#199); related changes relating to site level simulations, including tiling (#211)
-  
-  * Allocation wrong in CMIP6-MOSRS when using MODIS phenology (#204) 
 
   * partitioning evaporation into evaporation and sublimation (#196)
 
