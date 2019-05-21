@@ -20,9 +20,9 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
    <tr>  <th>206</th>  <th> temperature vs potential temperature</th>    <th>Ian Harman</th>          <th>Flagged for future work</th>   <th>Open</th>        </tr>
 
-    <tr>  <th>200</th>  <th>Review 4D Met% vars.</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
+    <tr>  <th>200</th>  <th>Review 4D Met% vars.</th>    <th>Anna Ukkola</th>          <th>Flagged for Committee discussion</th>   <th>Open</th>        </tr>
 
-    <tr>  <th>199</th>  <th>Tiled veg through met file</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
+    <tr>  <th>199</th>  <th>Tiled veg through met file</th>    <th>Anna Ukkola</th>          <th>Ask Gab?</th>   <th>Open</th>        </tr>
 
     <tr>  <th>211</th>  <th>Tiled veg through met file</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Open</th>        </tr>
 
@@ -34,13 +34,18 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
    <tr>  <th>169</th>  <th>code clean up in soilsnow module </th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
+   <tr>  <th>159</th>  <th>Calendar attribute for time variable</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
+
 
     </tbody>
 </table>
 ```
 
 
-  * Calendar attribute for time variable (#159)
+
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/June2019)
+
 
   * clean up roughness variables (#153)
 
