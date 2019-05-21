@@ -28,17 +28,17 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
     <tr>  <th>204</th>  <th>Incorrect clobbering of phen%</th>    <th>Anna Ukkola</th>          <th>Pushed @ trunk -4d2e9fd6d8f3260b90e274add5f1782ec368a684</th>   <th>Clsoed</th>        </tr>
 
+   <tr>  <th>196</th>  <th>partitioning evaporation into evaporation and sublimation</th>    <th>Ian Harman</th>          <th>Is this already absorbed?</th>   <th>Pending</th>        </tr>
+
+   <tr>  <th>174</th>  <th>inconsistencies in initialization of wbice</th>    <th>Ian Harman</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
+
+   <tr>  <th>169</th>  <th>code clean up in soilsnow module </th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
+
 
     </tbody>
 </table>
 ```
 
-
-  * partitioning evaporation into evaporation and sublimation (#196)
-
-  * inconsistencies in initialization of wbice (#174)
-
-  * code clean up in soilsnow module (#169) - who could comment on this? Or close it.
 
   * Calendar attribute for time variable (#159)
 
