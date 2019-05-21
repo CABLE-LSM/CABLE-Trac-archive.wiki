@@ -8,9 +8,11 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 <table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
 
-    <tr>  <th>Ticket</th>  <th>Ticket about</th> <th>Reported by</th>  <th>Fix?</th>           <th>Implemted</th>                         <th>Ticket Status</th>        </tr>
+    <tr>  <th>Ticket</th>  <th>Ticket about</th>    <th>Reported by</th>          <th>Action</th>                                          <th>Ticket Status</th>        </tr>
 
-    <tr>  <th>215</th>  <th>fixed indentation</th> <th>Martin DeKauwe</th>  <th>Branch identified</th>           <th>Merged</th>                         <th>Closed/th>        </tr>
+    <tr>  <th>215</th>  <th>fixed indentation</th> <th>Martin DeKauwe</th>  <th>Merged identified branch</th>            <th>Closed</th>        </tr>
+
+    <tr>  <th>Ticket</th>  <th>Fix decl. of CASA vars,  Pdep</th>    <th>Martin DeKauwe</th>          <th>Merged identified branch</th>   <th>Closed</th>        </tr>
 
 
     </tbody>
