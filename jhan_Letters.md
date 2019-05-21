@@ -2,9 +2,9 @@ A branch has now been made for you in the CABLE repository with your NCI user ID
 
 [https://trac.nci.org.au/svn/cable/branches/Users/$USERID](https://trac.nci.org.au/svn/cable/branches/Users/$USERID)
 
-Please copy the most recent tagged version of the trunk from
+We recommend that you copy the tagged version of the trunk from
 
-[https://trac.nci.org.au/svn/cable/tags](https://trac.nci.org.au/svn/cable/tags)
+https://trac.nci.org.au/svn/cable/tags/CABLE-2.3.4
 
 to your branch and then check this out as your working copy. This is described in detail in Section 2
 <https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/GettingCable>
