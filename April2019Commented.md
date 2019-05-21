@@ -18,12 +18,14 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
     <tr>  <th>212</th>  <th>Update ALMA convention</th>    <th>Anna Ukkola</th>          <th>Unclear - link requested</th>   <th>Pending</th>        </tr>
 
+   <tr>  <th>206</th>  <th> temperature vs potential temperature</th>    <th>Ian Harman</th>          <th>Flagged for future work</th>   <th>Open</th>        </tr>
+
 
     </tbody>
 </table>
 ```
 
-  * temperature vs potential temperature (#206)
+ (#206)
 
   * Some met variables 4D in site runs. Action - someone to add a comment in the code (#200)
 
