@@ -30,7 +30,7 @@ The comments follow my attempt to "merge: the Tickets into the trunk:
 
    <tr>  <th>196</th>  <th>partitioning evaporation into evaporation and sublimation</th>    <th>Ian Harman</th>          <th>Is this already absorbed?</th>   <th>Closed</th>        </tr>
 
-   <tr>  <th>174</th>  <th>inconsistencies in initialization of wbice</th>    <th>Ian Harman</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
+   <tr>  <th>174</th>  <th>inconsistencies in initialization of wbice</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
    <tr>  <th>169</th>  <th>code clean up in soilsnow module </th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
