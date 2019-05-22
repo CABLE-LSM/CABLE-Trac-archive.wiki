@@ -20,7 +20,7 @@
 
    <tr>  <th>169</th>  <th>code clean up in soilsnow module </th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
 
-   <tr>  <th>159</th>  <th>Calendar attribute for time variable</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending</th>        </tr>
+   <tr>  <th>159</th>  <th>Calendar attribute for time variable</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Pending com w Cathy</th>        </tr>
 
   <tr>  <th>153</th>  <th>clean up roughness variables</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Implementation</th>        </tr>
 
