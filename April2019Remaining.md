@@ -26,8 +26,6 @@
 
   <tr>  <th>153</th>  <th>clean up roughness variables</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Implementation</th>        </tr>
 
-  <tr>  <th>140</th>  <th>problems in C4 simulations</th>    <th>Reassign to Jhan</th>          <th>see Ticket for comment</th>   <th>Implementation</th>        </tr>
-
     </tbody>
 </table>
 ```
