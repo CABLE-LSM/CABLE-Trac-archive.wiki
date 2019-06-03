@@ -2,7 +2,7 @@
 
 [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/May2019)
 
-Apologies: Martin De Kauwe
+Apologies: Martin DeKauwe
 
 1. Report on actionable items from last meeting not covered/linked in the circulated [agenda](https://trac.nci.org.au/trac/cable/wiki/June2019)
 
