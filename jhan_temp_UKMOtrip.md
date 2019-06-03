@@ -31,6 +31,11 @@ I’ve let Andy P know about the licencing quirk if that comes up in discussions
 
 *For example I’m thinking of the implications of CABLE running its soil moisture/temperature update under the implicit part whereas JULES runs the equivalents under the extra part.  Depending on the standards/LFric there could be a fair bit of rearrangement to do there.  (… and I suspect that Martin/Richard don’t appreciate the need for CABLE to run its soil schemes under implicit)
 
+another topic that I remembered for you to discuss. 
+
+the confusion around parallelisation in standalone JULES – and consequently where CABLE declares and initialises its copies of the state variables
+
+
 ----------------------------------------------------------------------------
 
 Clarify at committee meeting.
