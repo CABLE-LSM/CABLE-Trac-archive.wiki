@@ -31,3 +31,23 @@
 
 
 # JULES Surface Types
+```
+#!html
+<table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
+    <tbody>
+
+    <tr>  <th>Number</th>  <th>Surface Type</th> </tr>
+
+<tr>  <th>1</th>  <th>Broadleaf forest</th> </tr>
+<tr>  <th>2</th>  <th>Needleleaf forest</th> </tr>
+<tr>  <th>3</th>  <th>C3 grasses</th> </tr>
+<tr>  <th>4</th>  <th>C4 grasses</th> </tr>
+<tr>  <th>5</th>  <th>Shrubs</th> </tr>
+<tr>  <th>6</th>  <th>Urban</th> </tr>
+<tr>  <th>7</th>  <th>Inland water</th> </tr>
+<tr>  <th>8</th>  <th>Bare Soil</th> </tr>
+<tr>  <th>9</th>  <th>Ice</th> </tr>
+
+    </tbody>
+</table>
+```
