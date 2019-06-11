@@ -1,21 +1,21 @@
-# CamelCase
-New words created by smashing together capitalized words.
+= CamelCase
 
-[CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) is the original wiki convention for creating hyperlinks, with the additional requirement that the capitals are followed by a lower-case letter; hence “AlabamA” and “ABc” will not be links.
+New wiki links are automatically created when concatenating capitalized words, such that for example the words 'Camel' and 'Case' concatenated form a link to this [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) page. 
 
-## Customizing the Wiki behavior
+CamelCase is the original wiki convention for creating hyperlinks, with the additional requirement that the capital letters are followed by a lower-case letter; hence "AlabamA" and "ABc" will not be links.
 
-Some people dislike linking by [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase).  While Trac remains faithful to the original Wiki style, it provides a number of ways to accomodate users with different preferences:
- * There's an option (`ignore_missing_pages` in `[wiki]`) to simply ignore links to missing pages when the link is written using the [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) style, instead of that word being replaced by a gray link followed by a question mark.
+== Customizing the Wiki behavior
 
-   That can be useful when [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) style is used to name code artifacts like class names and there's no corresponding page for them.
- * There's an option (`split_page_names` in `[wiki]`) to automatically insert space characters between the words of a [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) link when rendering the link.
+While Trac remains faithful to the original Wiki style, it also provides a number of ways to accommodate users with different preferences:
+ * To prevent the creation of a link for the [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) word, prefix the word with an exclamation mark (`!`): `CamelCase`.
+ * By default a [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) word with no corresponding Wiki page will be rendered as a gray link followed by a question mark. This is useful for example when the [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) style is used to name code artefacts like class names, and a Wiki page is expected to exist to document each class. The behavior can be configured through the [TracIni#wiki-ignore_missing_pages-option "[wiki] ignore_missing_pages"] option in [TracIni](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TracIni).
+ * To automatically insert space characters between the words of a [CamelCase](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CamelCase) link when rendering the link, enable [TracIni#wiki-split_page_names-option "[wiki] split_page_names"] of [TracIni](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TracIni).
  * Creation of explicit Wiki links is also easy, see [WikiPageNames](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/WikiPageNames) for details.
- * In addition, Wiki formatting can be disabled completely in some places (e.g. when rendering commit log messages)
+ * Wiki formatting can be disabled completely in some places, for example when rendering commit log messages. See the [TracIni#changeset-wiki_format_messages-option "[wiki] wiki_format_messages"] option in [TracIni](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TracIni).
 
 See [TracIni](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/TracIni) for more information on the available options.
 
-## More information on CamelCase
+== More information on CamelCase
 
  * http://c2.com/cgi/wiki?WikiCase
  * http://en.wikipedia.org/wiki/CamelCase
