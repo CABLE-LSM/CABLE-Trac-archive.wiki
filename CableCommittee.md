@@ -9,6 +9,7 @@ The CABLE committee meets approximately monthly with proposed
 ### Meetings
 | 5th March 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/March2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/March2019Minutes) |
 | --- | --- | --- |
+| 2nd April 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/April2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/April2019Minutes) |
 
 
 [The current CABLE committee comprises](https://trac.nci.org.au/trac/cable/wiki/CableMembers)
