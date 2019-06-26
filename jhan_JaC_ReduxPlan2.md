@@ -38,12 +38,16 @@ There is a reasonable chance that we will get knocked back when they actually se
 
 I am pretty sure that Richard underestimated how ubiquitous and extensive these types are. Also he is under the impression that the space can just be de-allocated when we leave CABLE.
 
-One thing that is (at this time) 100% out is that LFRic will not let us pass types. Either to CABLE or around CABLE.
+One thing that is (at this time) 100% out is that LFRic will not let us pass types. Either to CABLE or around CABLE. There is a chance that this rule might be relaxed but again, I dont think Richard realizes how ubiquitous and extensive these types are in CABLE.
+
 
 ## The Badder news
+Whilst Richard reckons we can ignore LFRic (for now), JULES is not. They will be compliant. How this is managed I am not sure but it creates a dilemma for us. We will effectively be asking them to host a climate only model, possibly requiring altered argument lists etc throughout JULES.
 
+## My conclusion
+By the time LFRic comes around (2026 for climate) CABLE will need significant overhaul. So significant this will not only alter how CABLE looks but probably break capability. Even offline CABLE. Not that these things are not fixable at some expense.
 
-So on the other hand, we perhaps should do the work, or at least as much of it as we can now. An argument for this is that we will absolutely have to do this work to be LFRic compliant. An argument against is that it will dramatically change CABLE
+We can "possibly" get away without doing (or at least starting) this major overhaul for JULES 5.6.
 
 
 
