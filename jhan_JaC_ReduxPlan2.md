@@ -1,4 +1,4 @@
-## Committee update - re: JAC status
+### Committee update - re: JAC status
 
 Following UKMO visit:
 
@@ -7,19 +7,32 @@ On the one hand we are very ready to go, like for the October release.
 JULES have maintained three things we just do and relaxed some others.
 
 
- ## 1. 
+ ### 1. 
 They don't want CABLE talking to the outside world - which is understandable. And actually we want the same thing. For CABLE to be an alternative science platform within the JULES framework, and ultimately the UM.
 
-We are part way to achieving this anyway. In ACCESS1.3 we read cable.nml from within CABLE and also read in the veg/soil parameters from text files. In ACCESS-CM2 cable.nml is But even if we can't get it done - we can simply hard-wire the veg/soil parameters as 
+We are part way to achieving this anyway. In ACCESS1.3 we read cable.nml from within CABLE and also read in the veg/soil parameters from text files. In ACCESS-CM2 cable.nml is defined in the rose suite but it is still read from within CABLE. The veg/soil params are declared like namelist variables that can potentially be over-written at runtime however I never got around to implementing a namelist reader outside of CABLE. Danny has done this in JAC. We dont have the cable.nml reader yet ANDwe should split his up anyway into smaller namelists - But even if we can't get it done - we can simply hard-wire the configuration. 
 
- ## 2. 
+ ### 2. 
 They have never been happy about CABLE not being reproducible - as a result of dodging the radiation/albedo call on the first timestep.
 
- ## 3. 
+JAC doesn't actually have CABLE in it. I have another version HAC(k) which is actually the JAC code but rather than gathering up the parts of it I can use, (I think the added CABLE prognostics aren't there are they?) I have just Hacked it together as  in ACCESS-CM2. So in short CABLE is there and I modified things so we can call radiation/albedo on the first timestep now.
+
+
+ ### 3. 
 If we are going to use JULES components (for e.g. for Surface fluxes over sea-ice) then we call the entire JULES routine. IF we co-opt only a part of a routine (for e.g. sf_exch_jls) then we are to make our own copy and maintain this ourselves. 
 
+Again in my Hacked version I have made these changes - but they are following CM2 - so might not be 100% appropriate AND definitely they are not commensurate with the above stipulation. However - news on this front - Martin Best at the MO is currently working on separating  the calls to JULES sea-ice and land. Meaning that we will then much more elegantly/easily be able to distinctly call jules sea-ice and cable land. 
 
-However, there is a reasonable chance that we will get knocked back when they actually have to make that call. So on the other hand, we perhaps should do the work, or at least as much of it as we can now. An argument for this is that we will absolutely have to do this work to be LFRic compliant. An argument against is that it will dramatically change CABLE
+
+## More Good news
+The stringent rules we perceived around coding standards, documentation etc have been relaxed. By coding standards I don't mean things like cosmetic white-space - I mean more cumbersome things like dissolving WHERE statements and stuff.
+
+## The Bad news
+There still is going to be some work to do on coding standards. Like dissolving *NESTED*  WHERE statements. Honestly I have never heard of anyone who likes these.
+
+There is a reasonable chance that we will get knocked back when they actually see how bad CABLE is and have to make that call. 
+
+So on the other hand, we perhaps should do the work, or at least as much of it as we can now. An argument for this is that we will absolutely have to do this work to be LFRic compliant. An argument against is that it will dramatically change CABLE
 
 
 
