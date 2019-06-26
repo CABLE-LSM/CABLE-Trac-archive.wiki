@@ -51,5 +51,3 @@ We can "possibly" get away without doing (or at least starting) this major overh
 
 My position is that we go for it. We will HAVE to one day. The alternative is JaC dies with the UM. We might even HAVE to comply sooner than expected when the UM systems team actually reviews CABLE as is. In my view the future of CABLE is with ACCESS. This future is immensely fortified if NWP ACCESS variants are included. Meaning LFRic compliance by the middle of next year. This means breaking CABLE probably before the middle of next year. It sounds dramatic but I think realistically there will be little impact relative to the potential gains. It has been suggested that this may/will break CABLE in other modes. It won't but it will mean that they cant (at least easily) update their version of CABLE. Honestly though - how up to date are the majority of users anyway and/or intending to update any time soon.  
 
-
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
