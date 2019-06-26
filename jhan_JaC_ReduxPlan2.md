@@ -45,11 +45,11 @@ One thing that is (at this time) 100% out is that LFRic will not let us pass typ
 Whilst Richard reckons we can ignore LFRic (for now), JULES is not. They will be compliant. How this is managed I am not sure but it creates a dilemma for us. We will effectively be asking them to host a climate only model, possibly requiring altered argument lists etc throughout JULES.
 
 ## My conclusion
-By the time LFRic comes around (2026 for climate) CABLE will need significant overhaul. So significant this will not only alter how CABLE looks but probably break capability. Even offline CABLE. Not that these things are not fixable at some expense.
+By the time LFRic comes around (post AR7 for climate) CABLE will need significant overhaul. So significant this will not only alter how CABLE looks but probably break capability. Even offline CABLE. Not that these things are not fixable at some expense.
 
 We can "possibly" get away without doing (or at least starting) this major overhaul for JULES 5.6.
 
-
+My position is that we go for it. And if we don't there is not much point in pursuing this whole JAC thing. In my view the future of CABLE is with ACCESS. This future is immensely fortified if NWP ACCESS variants are included. Meaning LFRic compliance by the middle of next year.
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
