@@ -4,7 +4,7 @@ Following UKMO visit:
 
 On the one hand we are very ready to go, like for the October release. 
 
-JULES have maintained three things we just do and relaxed some others.
+JULES have maintained three things we must do and relaxed some others.
 
 
  ### 1. 
