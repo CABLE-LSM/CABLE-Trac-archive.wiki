@@ -31,6 +31,8 @@ It is almost expected that, in the first instance, this result will be ....erron
 
 *******[JaC_Redux Plan](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan)*******
 
+*******[JaC_Redux Plan 2](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan2)*******
+
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
 
