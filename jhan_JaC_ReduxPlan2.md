@@ -42,7 +42,7 @@ One thing that is (at this time) 100% out is that LFRic will not let us pass typ
 
 
 ## The Badder news
-Whilst Richard reckons we can ignore LFRic (for now), JULES is not. They will be compliant. How this is managed I am not sure but it creates a dilemma for us. We will effectively be asking them to host a climate only model, possibly requiring altered argument lists etc throughout JULES.
+Whilst Richard reckons we can ignore LFRic (for now), JULES is not. They will be compliant. How this is managed I am not sure but it creates a dilemma for us. We will effectively be asking them to host a climate only model, possibly requiring altered argument lists etc throughout JULES and this might get our early parole revoked.
 
 ## My conclusion
 By the time LFRic comes around (post AR7 for climate) CABLE will need significant overhaul. So significant this will not only alter how CABLE looks but probably break capability. Even offline CABLE. Not that these things are not fixable at some expense.
