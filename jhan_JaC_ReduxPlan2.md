@@ -27,10 +27,21 @@ Again in my Hacked version I have made these changes - but they are following CM
 ## More Good news
 The stringent rules we perceived around coding standards, documentation etc have been relaxed. By coding standards I don't mean things like cosmetic white-space - I mean more cumbersome things like dissolving WHERE statements and stuff.
 
+## Even Gooder news
+The UM systems manger (Richard), the guy who makes the final call, recommends that we ignore LFRic compliance. 
+
+
 ## The Bad news
 There still is going to be some work to do on coding standards. Like dissolving *NESTED*  WHERE statements. Honestly I have never heard of anyone who likes these.
 
-There is a reasonable chance that we will get knocked back when they actually see how bad CABLE is and have to make that call. 
+There is a reasonable chance that we will get knocked back when they actually see how bad CABLE is and have to make that call. Expanding on this - The idea for CABLE types may have been sound and at one stage even used appropriately but now it basically amounts to hundreds of global variables throughout CABLE. Elevating this to JULES top-level is not  good idea. This would simply be promoting hundreds of global variables throughout JULES. 
+
+I am pretty sure that Richard underestimated how ubiquitous and extensive these types are. Also he is under the impression that the space can just be de-allocated when we leave CABLE.
+
+One thing that is (at this time) 100% out is that LFRic will not let us pass types. Either to CABLE or around CABLE.
+
+## The Badder news
+
 
 So on the other hand, we perhaps should do the work, or at least as much of it as we can now. An argument for this is that we will absolutely have to do this work to be LFRic compliant. An argument against is that it will dramatically change CABLE
 
