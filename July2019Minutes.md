@@ -7,32 +7,31 @@ Apologies: Jhan Srbinovsky
 1. Annual science meeting discussion. The only date when everyone (except Rachel) is available is the 16-17 Sept ...
 
 ```
-There were no dates when everyone on the committee was free, that time period is proving particularly troublesome for Ian and Rachel. - **Martin De Kauwe** to send out a new doodle poll with more dates
+There were no dates when everyone on the committee was free, that time period is proving particularly troublesome for Ian and Rachel. - **Martin De Kauwe** to send out a new doodle poll with more dates.
 ```
 
-Documentation will require (strongly suspected anyway) revision for inclusion in MOSRS. Thus, not urgent, however we are aiming for October. See below, JaC update.
+
+
+2. Danny to discuss issues in relation to JaC arising from Jhan's visit to the Met Office. (https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan2)
 
 ```
-Ticketing system and development guidelines needs to be reviewed and documented. - **Jhan** 
+Danny took us through Jhan's summary of the state of play with JaC. There was general optimism about meeting the October JULES release deadline. 
+
+There was however a very lengthy discussion about what would happen if CABLE had to abandon its structures in favour of passing every single argument to a subroutine/function. This seemed somewhat counterintuitive in terms of code advancement and there was some discussion whether smaller specific structures could be passed in and out of subroutines. The feeling was that this could be a very large revolution in the code and something that would require more resources than currently allocated.
+
+There was a discussion about the steps needed to get a test case that was scientifically working so that more people (i.e. Gab & Martin) might be able to help out.
+
+Rachel suggested that the annual meeting might be an opportunity for Jhan to show people how to run rose for a single site, switching between CABLE and JULES if we get that far. 
 ```
 
-Not urgent. A better understanding of the JULES Ticketing system will help facilitate this.
+
+3. AMOS special section.
 
 ```
-Tagged versions needs to be documented - **Jhan**
+There was a discussion about submitting a land session to AMOS. It was proposed that two people from UNSW (Anna and Sanaa) and one from CSIRO (Juergen) would be contacted about leading this with help from Gab and Martin.
+
+Rachel was going to send Martin previous AMOS session submissions
 ```
-
-This is still required.
-
-Rachel concluded that we are most likely to be considered very low risk in terms of privacy issues and data collection. A slight re-wording of the existing declaration on the CABLE user registration form may be required.
-
-2. Gab to update on benchmarking progress.
-
-Gab demonstrated impressive prototype. The system is not live yet, however it is anticipated that by the time of our CABLE meeting scheduled for the final quarter 0f 2019 it will be and Gab will organize a training workshop.
-
-3. JaC update.
-
-MOSRS, JULES, Ticket 900 is included in the trunk and will be included in the latest release of JULES 5.5 later in June. We are aiming to upload the CABLE (physics) model with version 5.6 in October.
 
 
 4. Jhan will be visiting the UKMO in June to discuss JaC. Please dicuss the committee's desired position/agenda to be put forward here? 
@@ -40,13 +39,14 @@ MOSRS, JULES, Ticket 900 is included in the trunk and will be included in the la
 No additional issues raised. 
 
 
+### Tickets
+
 ```
-5. ACCESS-CM2 paper. Version name by which to refer to CABLE? 
+  * Ticket #218 is about the C3/C4 split in the canopy code. 
+
+Martin has created a branch with this in and tested it and found no difference. This needs to go back to Ying-Ping and Anna now, Martin briefly mentioned this to Rachel.
 ```
 
-Ian has drafted reply to Dave with suggestions/comments. CABLE-2.5 is the prefered versionname to use. However, names by which different configurations should be known have not yet been finalized. These will be considered as Ian drafts the CABLE CMIP6 paper. 
-
-No tickets were discussed. There will be tickets to discuss at next meeting.
 
  
 [Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
