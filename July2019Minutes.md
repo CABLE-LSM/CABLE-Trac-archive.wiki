@@ -41,9 +41,8 @@ No additional issues raised.
 
 ### Tickets
 
+ * Ticket #218 is about the C3/C4 split in the canopy code. 
 ```
-  * Ticket #218 is about the C3/C4 split in the canopy code. 
-
 Martin has created a branch with this in and tested it and found no difference. This needs to go back to Ying-Ping and Anna now, Martin briefly mentioned this to Rachel.
 ```
 
