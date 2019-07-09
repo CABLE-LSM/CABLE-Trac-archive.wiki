@@ -15,3 +15,5 @@
 [Flow](https://trac.nci.org.au/trac/cable/wiki/jhan/Flow)
 
 [Surface Types CABLE v JULES](https://trac.nci.org.au/trac/cable/wiki/jhan/cable_surface_types)
+
+[Preferred format of Trunk Update Log Message](https://trac.nci.org.au/trac/cable/wiki/jhan/trunkUpdateLogMessage)
