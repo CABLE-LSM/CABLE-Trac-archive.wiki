@@ -7,7 +7,7 @@ and determining when tagged releases will be made available.
 The CABLE committee meets approximately monthly with proposed 
 
 ### Meetings
-| 2nd Aug 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Aug2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Aug2019Minutes) |
+| 6th Aug 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Aug2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Aug2019Minutes) |
 | --- | --- | --- |
 | 2nd July 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/July2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/July2019Minutes) |
 | 4th June 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/June2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/June2019Minutes) |
