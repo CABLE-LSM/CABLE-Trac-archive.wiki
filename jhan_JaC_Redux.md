@@ -33,6 +33,7 @@ It is almost expected that, in the first instance, this result will be ....erron
 
 *******[JaC_Redux Plan 2](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan2)*******
 
+*******[JaC_Redux Initialization](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlanInitialization)*******
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
 
