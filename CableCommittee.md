@@ -8,8 +8,8 @@ The CABLE committee meets approximately monthly, with formal meeting agendas and
 
  * update on progress towards resolution of items deemed actionable from the previous meeting(s)
  * update on progress towards significant milestones for CABLE (e.g. CABLE and JULES integration, benchmarking suite )
- * discussion of developments and tickets submitted over the preceding month
- * discussion of developments  still outstanding
+ * discussion of developments and tickets submitted over the preceding month (and potential approval to merge into the trunk) 
+ * discussion of developments  still outstanding  (and potential approval to merge into the trunk)
  * future CABLE meetings
 
 ### Meetings
