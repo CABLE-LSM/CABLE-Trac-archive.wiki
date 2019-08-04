@@ -11,7 +11,7 @@ These are the only variables for which it is appropriate to "initialize" at time
 
 In the standard lsm_id='JULES' case, these are all read in the IO and the corresponding JULES variables/parameters populated.
  
-In the analagous lsm_id='CABLE' case in ACCESS-CM2, and indeed in HaC, these are also all read in the IO and the corresponding JULES** variables/parameters populated.
+In the analagous lsm_id='CABLE' case in ACCESS-CM2, and indeed in HaC, these are also all read in the IO and the corresponding JULES  ** variables/parameters populated.
 These are then passed onto CABLE at the time CABLE is called. Considering the two cases separately; the time-independent parameters and the prognostics.
 
 NOTE: This is from the top of my head so by no means an exhaustive list
@@ -36,7 +36,7 @@ At any rate soilin and vegin (in ACCESS-CM2) were read from within CABLE. These 
 
 I'll discuss two different classes of variable prognostics. The ones that already exist within JULES and we co-opt and the one that CABLE introduces, (phys only) these are the tiled soil prognostics.
 
-In both cases these need to be passed up and down from control() level. Which they are. The CABLE introduced prognostics are **originally in JULES format. This is because we are not going to rejig the entire reconfiguration process to read "mp" restarts.
+In both cases these need to be passed up and down from control() level. Which they are. The CABLE introduced prognostics are ** originally in JULES format. This is because we are not going to rejig the entire reconfiguration process to read "mp" restarts.
 
 
 --------------------------------------------------------------------------
