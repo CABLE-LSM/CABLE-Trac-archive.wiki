@@ -4,7 +4,13 @@ The CABLE committee adheres to the official **[charter](https://trac.nci.org.au/
 to manage the process of CABLE code development, for example by approving code changes to the code repository trunk 
 and determining when tagged releases will be made available. 
 
-The CABLE committee meets approximately monthly with proposed 
+The CABLE committee meets approximately monthly, with formal meeting agendas and subsequent minutes organised and distributed by the chair-person(s). Points on meeting agenda commonly include: 
+
+ * update on progress towards resolution of items deemed actionable from the previous meeting(s)
+ * update on progress towards significant milestones for CABLE (e.g. CABLE and JULES integration, benchmarking suite )
+ * discussion of developments and tickets submitted over the preceding month
+ * discussion of still developments outstanding
+ * future CABLE meetings
 
 ### Meetings
 | 6th Aug 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Aug2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Aug2019Minutes) |
