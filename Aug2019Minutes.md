@@ -58,19 +58,27 @@ Corobborate with Martin that this indeed fixes the issue broadly? Indication in 
 Ticket #219 has added Ci:Ca as an output variable
 ```
 
+Push
+
 ```
 Ticket #200 4d vars - this is an issue as it is not ALMA compliant 
 ```
 
+Discuss with **Gab** as he is most familiar with the issue and potential fix.
+
 -----------------------------------------------------------------------
 
+```
 Ticket #217 Proposed Structure of CABLE 3
+```
 
+Separate the issue into code changes and directory structure changes. *'Jhan* To implement in HAC - pass elements of Derived Data Types.
+
+```
 Ticket #218 is about the C3/C4 split in the canopy code. Martin has created a branch with this in and tested it.
+```
 
-```
-Martin has created a branch with this in and tested it and found no difference. This needs to go back to Ying-Ping and Anna now, Martin briefly mentioned this to Rachel.
-```
+**Martin** and **Ying-Ping** need to discuss this issue
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)
