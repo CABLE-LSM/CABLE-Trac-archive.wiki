@@ -14,18 +14,10 @@
  * **Ian Harman** 
 
 
-
-### Special Guest Appearances by
-
-* **Rachel Law** (ACCESS Group Leader). Rachel is from [CSIRO Oceans and Atmosphere (O&A) Flagship](http://www.csiro.au/Organisation-Structure/Flagships/Oceans-and-Atmosphere.aspx), based in Aspendale. Her research interests are in carbon-climate feedbacks and interpreting the atmospheric records of CO2. She runs CABLE in ACCESS. Rachel was previously the co-ordinator of the CABLE committee and was eminent in establishing CABLE as a community model. Rachel continues to be interested in the progress of CABLE as a community project and offers guidance to the committee.
+* **Rachel Law** (ACCESS Group Leader). Rachel is from [CSIRO Oceans and Atmosphere (O&A) Business Unit](http://www.csiro.au/Organisation-Structure/Flagships/Oceans-and-Atmosphere.aspx), based in Aspendale. Her research interests are in carbon-climate feedbacks and interpreting the atmospheric records of CO2. She runs CABLE in ACCESS. Rachel was previously the co-ordinator of the CABLE committee and was eminent in establishing CABLE as a community model. Rachel continues to be interested in the progress of CABLE as a community project and offers guidance to the committee.
  
 
  * **Daniel Eisenberg**
 
- * **Claire Carouge**
-
- * **Vanessa Haverd**
-
  * **Ying-Ping Wang**
 
- * **Martin Dix**
