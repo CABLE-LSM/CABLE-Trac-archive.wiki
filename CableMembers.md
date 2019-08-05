@@ -16,4 +16,6 @@
 
  * **Daniel Eisenberg**
 
+ * **Claire Carouge**
+
  * **Ying-Ping Wang**
