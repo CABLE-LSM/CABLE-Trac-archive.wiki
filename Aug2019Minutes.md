@@ -43,7 +43,8 @@ This should be set up already for the first Tuesday in every month, but verify -
 #### Push to trunk ?
 
 
-```Ticket #222 Climate from zero
+```
+Ticket #222 Climate from zero
 ```
 
 Discuss this with Martin and Vanessa. Was originally FALSE, changed to TRUE following a crash Ian found and we moved it to TRUE, but the details are forgotten. 
@@ -51,13 +52,15 @@ Discuss this with Martin and Vanessa. Was originally FALSE, changed to TRUE foll
 ```
 Ticket #221 Fixes to make MPI GSWP3 runs work. Still an issue with the Or flag.
 ```
+Corobborate with Martin that this indeed fixes the issue broadly? Indication in the ticket that there is a 2nd issue unresolved, **Martin** ticket this issue seperately and push the first fix here?
 
-
-These are mode improvements - no discussion necessary:
-
+```
 Ticket #219 has added Ci:Ca as an output variable
+```
 
+```
 Ticket #200 4d vars - this is an issue as it is not ALMA compliant 
+```
 
 -----------------------------------------------------------------------
 
