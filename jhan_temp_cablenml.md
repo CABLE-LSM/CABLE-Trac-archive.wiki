@@ -7,43 +7,36 @@ cable.nml currently consists of:
                   L_cable_Pyfprint, unique_subdir
 
 
-Going through quickly I think they should be broken down like this. Some deleted here even. Some namelist variables should be moved around. Like Medlyn should be promoted to a model switch instead of a user.
-
-Actually all of the cable_user ones have to be revised. We should make a cable_um_switches.nml as well. I'll look into it more as we go.
-
-Don't worry about the offline ones at all.
+Suggested proposal from CABLE committee meeting 6/8/19. Namelist seperation to follow model 
 
 
-## cable_model_switches.nml
-
-l_laiFeedbk
-
-l_vcmaxFeedbk
-
-## casa-cnp.nml
+## casa_cnp_model_switches.nml
 
 l_casacnp 
 
 icycle     
 
+l_laiFeedbk
+
+l_vcmaxFeedbk
+
+
+## casa_cnp_input_files.nml
+
 casafile
 
-## cable_user.nml
 
-cable_user
+## cable_canopy_model_switches.nml
 
-## cable_params.nml
+Medlyn
 
-redistrb 
 
-wiltParam, 
-
-satuParam
+## cable_gw_params.nml
 
 gw_params
 
 
-## cable_offline.nml
+## cable_offline_files.nml
 
 filename 
 
