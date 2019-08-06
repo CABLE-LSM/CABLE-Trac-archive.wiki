@@ -18,5 +18,5 @@
 
  * **Daniel Eisenberg**
 
- * **Ying-Ping Wang**
+ * **Ying-Ping Wang**(Land Surface Modeling Team Leader]. He developed the two-leaf canopy scheme and biogeochemical model (CASA-CNP) for CABLE. For further details, check [https://people.csiro.au/W/Y/Yingping-Wang](https://people.csiro.au/W/Y/Yingping-Wang) and [ https://publons.com/researcher/1505114/yingping-wang/]
 
