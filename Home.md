@@ -19,3 +19,6 @@ Enable full functionality of these trac pages by logging in with your NCI ident 
 **[CABLE Communication & Management](https://trac.nci.org.au/trac/cable/wiki/CABLECommunication)**
 
 **[Other potentially useful information](https://trac.nci.org.au/trac/cable/wiki/OtherInformation)**
+
+Incase you are lost in this new format, here is the
+[ WIKI front page before 2019 declutter](https://trac.nci.org.au/trac/cable/wiki/jhan/declutterWikiTemp).  
