@@ -4,7 +4,7 @@
 
 [JaC](https://trac.nci.org.au/trac/cable/wiki/jhJaCHead)
 
-[TicketAux](https://trac.nci.org.au/trac/cable/wiki/jhan/TicketAux)
+[Tickets - Extra information for me](https://trac.nci.org.au/trac/cable/wiki/jhan/TicketAux)
 
 [declutterWikiTemp](https://trac.nci.org.au/trac/cable/wiki/jhan/declutterWikiTemp)
 
