@@ -21,7 +21,11 @@ and other documents/resources
  * [CableSvn](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableSvn) describes some issues using Subversion and CABLE
 
                             1. How to keep your working copy/branch up to date using Subversion
- * [CABLE Build with FCM Make ](http://climate-cms.unsw.wikispaces.net/CABLE+Build+with+FCM+Make)# Attachments
+ * [CABLE Build with FCM Make ](http://climate-cms.unsw.wikispaces.net/CABLE+Build+with+FCM+Make)
+ * [attachment:Harman_2016_CoE_progress_report_accepted.pdf CABLE-UM coupling issues report (Harman, 2016)]
+ * [attachment:Harman_2017_CoE_progress_report_accepted.pdf Fast components of CABLE-UM coupling report (Harman, 2017)]
+ * [attachment:Harman_2018_CoE_progress_report.pdf CABLE within ACCESS-CM2: Status update and progress (Harman, 2018)]
+ * [attachment:Harman_2019_CoE_final_report_revised.pdf CABLE within ACCESS-CM2: Project final report (Harman et al., 2019)]# Attachments
 
 - [CSIRO BSD MIT License v2.0_CABLE.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
 - [Harman_2016_CoE_progress_report_accepted.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableDocuments/Harman_2016_CoE_progress_report_accepted.pdf)
