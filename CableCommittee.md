@@ -12,6 +12,8 @@ The CABLE committee meets approximately monthly, with formal meeting agendas and
  * discussion of developments  still outstanding  (and potential approval to merge into the trunk)
  * future CABLE meetings
 
+[The current CABLE committee comprises](https://trac.nci.org.au/trac/cable/wiki/CableMembers)
+
 ### Meetings
 | 3rd Sep 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Sep2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Sep2019Minutes) |
 | --- | --- | --- |
@@ -22,8 +24,7 @@ The CABLE committee meets approximately monthly, with formal meeting agendas and
 | 2nd April 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/April2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/April2019Minutes) |
 | 5th March 2019 | [agenda](https://trac.nci.org.au/trac/cable/wiki/March2019) | [minutes](https://trac.nci.org.au/trac/cable/wiki/March2019Minutes) |
 
-
-[The current CABLE committee comprises](https://trac.nci.org.au/trac/cable/wiki/CableMembers)
+A CABLE code 'stock-take' was held on 20 Feb 2019. These [attachment:CABLE_slides_200219.pdf slides] contain the agenda and input collated prior to the meeting.
 
 
 [Here](https://trac.nci.org.au/trac/cable/wiki/CommiteeMinutes) is a link to previous year's agendas and subsequent minutes from CABLE Committee Meetings. 
