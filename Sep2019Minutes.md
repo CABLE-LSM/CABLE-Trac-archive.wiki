@@ -11,31 +11,27 @@ Danny gave the committee a brief update on the current progress with JaC as vari
 
 Claire outlined the current status of CABLE in WRF, which is currently version 2.3.4 + some additions from Mark's GW. There is a paper that has recently been submitted for review, outlining the recommended configurations.
 
-Claire then explained the steps involved to bring the CM2 (or trunk) into the WRF framework. It was decided that the committee should email CABLE users to alert them to CABLE-WRF and ask them to get in contact with Claire. Action: *Martin*'.
+Claire then explained the steps involved to bring the CM2 (or trunk) into the WRF framework. It was decided that the committee should email CABLE users to alert them to CABLE-WRF and ask them to get in contact with Claire. Action: **Martin**.
 
-Martin raised the issue of the need to incorporate recent GW fixes into the trunk so that they get passed through to CABLE-WRF. Action: *Martin* to ensure Mengyuan and Danny liase with Claire on this issue
-
-```
-3. Discussion of namelist separation (cable.nml). What is the logical thinking behind the current separation of switches? e.g.l_laiFeedbk is is a model switch, but depends on CASA. Similarly, redistrib is a "parameter" but is actually a logical variable.
-Preliminary suggestion: https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cablenml
-```
-
-Proposal to separate namelist as per model. [e.g.](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cablenml)
-
-This is not a high priority issue for JAC, however it is logical that it should be implemented in JAC first, eradicating the need to USE cable_common everywhere in the JAC implementation. Later it can be substituted into the offline app, and so the trunk. **Jhan** to update ticket.
- 
+Martin raised the issue of the need to incorporate recent GW fixes into the trunk so that they get passed through to CABLE-WRF. Action: **Martin** to ensure Mengyuan and Danny liaise with Claire on this issue
 
 ```
-4. The decision was taken to postpone the annual science meeting until folks were available - what month should we aim for instead?
+3. The CABLE annual science meeting?
 ```
 
-The proposal was for early November. Prior to the 25/26th which is the BoM conference. **Martin** to set up a doodle poll
+Proposal to have this meeting in March 2020.
 
 ```
-6. Rachel received a request from Tony Hirst for a CABLE speaker at the [ALCS](https://opus.nci.org.au/display/Help/Australasian+Leadership+Computing+Symposium+2019) in Canberra
+4. Discussion about fixes Martin has implemented to run CABLE GSWP3 offline
 ```
 
-The working plan is for Jhan to attend and deliver this talk. Jhan will work on an abstract and co-ordinate with Ian.
+The committee proposed that once these fixes are in the trunk, we should retag the CM2 branch. Action: **Jhan** and **Martin**.
+
+```
+5. Discussion about tickets.
+```
+
+Martin raised the need to cull some of the historic 
 
 ```
 7. Spamming CABLE users re: committee meetings. (Lets fix dates for the meeting - the second Tuesday of the month. Grab a "permanent" meeting link etc)
