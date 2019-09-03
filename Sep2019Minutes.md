@@ -31,54 +31,18 @@ The committee proposed that once these fixes are in the trunk, we should retag t
 5. Discussion about tickets.
 ```
 
-Martin raised the need to cull some of the historic 
-
-```
-7. Spamming CABLE users re: committee meetings. (Lets fix dates for the meeting - the second Tuesday of the month. Grab a "permanent" meeting link etc)
-7.2 Also "The Committee members" - https://trac.nci.org.au/trac/cable/wiki/CableMembers
-```
-
-This should be set up already for the first Tuesday in every month, but verify - and also verify consistent webex - it isn't so webex has to be updated in monthly spam to users anyway.
-
-#### Push to trunk ?
+Martin raised the need to cull some of the historic tickets, many are years old and "aspirational". Action: **Martin** to make a list to remove. There was also a follow-up discussion on how we can better use the existing trac tools to more clearly show urgent tickets.
 
 
-```
-Ticket #222 Climate from zero
-```
+#### Tickets
 
-Discuss this with Martin and Vanessa. Was originally FALSE, changed to TRUE following a crash Ian found and we moved it to TRUE, but the details are forgotten. 
-
-```
-Ticket #221 Fixes to make MPI GSWP3 runs work. Still an issue with the Or flag.
-```
-Corobborate with Martin that this indeed fixes the issue broadly? Indication in the ticket that there is a 2nd issue unresolved, **Martin** ticket this issue seperately and push the first fix here?
-
-```
-Ticket #219 has added Ci:Ca as an output variable
-```
-
-Push
-
-```
-Ticket #200 4d vars - this is an issue as it is not ALMA compliant 
-```
-
-Discuss with **Gab** as he is most familiar with the issue and potential fix.
-
------------------------------------------------------------------------
-
-```
-Ticket #217 Proposed Structure of CABLE 3
-```
-
-Separate the issue into code changes and directory structure changes. *'Jhan* To implement in HAC - pass elements of Derived Data Types.
+Due to Jhan's absence, the only ticket discussed was the C3/C4 split. 
 
 ```
 Ticket #218 is about the C3/C4 split in the canopy code. Martin has created a branch with this in and tested it.
 ```
 
-**Martin** and **Ying-Ping** need to discuss this issue
+Ying-Ping agreed with Martin that the existing code was fine, this ticket can be closed. Action: **Jhan**
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)
