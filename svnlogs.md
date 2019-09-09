@@ -1,0 +1,1 @@
+ The branch trunkSeptember implements directory structure changes but NO files have been changed other than the build script and name of cable_cbm. The trivial modifications in [trunkSeptember10](https://trac.nci.org.au/trac/cable/wiki/svnlogs/6359)  have been made to a copy of that branch where we have also split up the files into subroutines. 
