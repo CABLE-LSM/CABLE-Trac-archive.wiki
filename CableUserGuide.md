@@ -1,5 +1,8 @@
 
-## The Community Atmosphere Biosphere Land Exchange (CABLE) land surface model
+### The Community Atmosphere Biosphere Land Exchange (CABLE) land surface model
+
+# [QuickGuide Quick Guide]
+
 
 # User Guide for CABLE-2.0
 
@@ -31,9 +34,6 @@ This document should be read alongside other CABLE documentation, including:
   https://trac.nci.org.au/trac/cable/wiki/CableDocuments.
  * ***Basic benchmarking results from CABLE-2.0,*** available at 
   https://trac.nci.org.au/trac/cable/wiki/CableBenchmarking.
-
-
-[Quick Guide](https://trac.nci.org.au/trac/cable/wiki/QuickGuide)
 
 # Document history
 
