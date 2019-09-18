@@ -21,10 +21,3 @@ Ticket #200 4d vars - this is an issue as it is not ALMA compliant
 
 Discuss with **Gab** as he is most familiar with the issue and potential fix.
 
------------------------------------------------------------------------
-
-```
-Ticket #217 Proposed Structure of CABLE 3
-```
-
-Separate the issue into code changes and directory structure changes. *'Jhan* To implement in HAC - pass elements of Derived Data Types.
