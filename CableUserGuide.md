@@ -33,6 +33,8 @@ This document should be read alongside other CABLE documentation, including:
   https://trac.nci.org.au/trac/cable/wiki/CableBenchmarking.
 
 
+[Quick Guide](https://trac.nci.org.au/trac/cable/wiki/QuickGuide)
+
 # Document history
 
 26/11/12 Released online at https://trac.nci.org.au/trac/cable/wiki/CableDocuments
@@ -88,7 +90,6 @@ accessing code, added information on running MPI version (available from 39e0584
  1. [CableUserGuide/Appendices Appendix D: Output data available for offline simulations]
  1. [CableUserGuide/Appendices Appendix E: STASH variables used by CABLE]
  1. [CableUserGuide/Appendices Appendix F: Example netcdf header of meteorological forcing file with land compression]
-
 # Attachments
 
 - [Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableUserGuide/Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf)
