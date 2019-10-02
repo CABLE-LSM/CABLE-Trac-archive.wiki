@@ -18,7 +18,7 @@
 
 ## Discussion
 
-1. Danny submitting [940](https://code.metoffice.gov.uk/trac/jules/ticket/940Ticket) for JULES-5.6. Introduces all front end requirements for CABLE.
+1. Danny submitting [this Ticket](https://code.metoffice.gov.uk/trac/jules/ticket/940Ticket) for JULES-5.6. Introduces all front end requirements for CABLE.
 Considering this JAC initiative in 3 stages. The requirements are 
 
  i.    Front end changes [allowing CABLE to be called meaningfully as the LSM]
