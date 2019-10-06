@@ -44,7 +44,7 @@ We make use of a variable
 
 [HaC version 1.4](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.4)
 
-[HaC version 5.5 - October2019](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.4)
+[HaC version 5.5 - October2019](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC5.5Oct)
 
 [HaC Diary](https://trac.nci.org.au/trac/cable/wiki/jhan/HaCDiary)
 
