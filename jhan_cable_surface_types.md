@@ -52,4 +52,39 @@
 </table>
 ```
 
+# CABLE Soil Layers
+```
+#!html
+<table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
+    <tbody>
+
+<tr>  <th>Layer</th>  <th>Depth (m)</th> </tr>
+<tr>  <th>1</th>  <th>0.022</th> </tr>
+<tr>  <th>2</th>  <th>0.058</th> </tr>
+<tr>  <th>3</th>  <th>0.154</th> </tr>
+<tr>  <th>4</th>  <th>0.409</th> </tr>
+<tr>  <th>5</th>  <th>1.085</th> </tr>
+<tr>  <th>6</th>  <th>2.872</th> </tr>
+</tbody>
+</table>
+```
+
+# JULES Soil Layers
+```
+#!html
+<table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
+    <tbody>
+0.1000,0.2500,0.6500,1.8000,0.1000,0.1000
+<tr>  <th>Layer</th>  <th>Depth (m)</th> </tr>
+<tr>  <th>1</th>  <th>0.100</th> </tr>
+<tr>  <th>2</th>  <th>0.250</th> </tr>
+<tr>  <th>3</th>  <th>0.650</th> </tr>
+<tr>  <th>4</th>  <th>1.800</th> </tr>
+</tbody>
+</table>
+```
+
+
+
+
 [Loobos](https://trac.nci.org.au/trac/cable/wiki/jhan/Loobos_surface_types)
