@@ -74,7 +74,6 @@
 #!html
 <table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
-0.1000,0.2500,0.6500,1.8000,0.1000,0.1000
 <tr>  <th>Layer</th>  <th>Depth (m)</th> </tr>
 <tr>  <th>1</th>  <th>0.100</th> </tr>
 <tr>  <th>2</th>  <th>0.250</th> </tr>
