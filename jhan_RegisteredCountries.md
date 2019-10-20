@@ -30,4 +30,6 @@
 
 16. Taiwan
 
+17. Chile
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
