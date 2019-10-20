@@ -18,6 +18,8 @@
 
     <tr>  <th>12</th>     <th>21/05</th>  <th>lc3950</th> <th>Leonardo Calle</th>       <th>University of Montana</th>  <th>USA      </th> <th>Post-Doc</th>    <th>Pending</th>  <th>387</th>   </tr>
 
+    <tr>  <th>13</th>     <th>21/10</th>  <th>aas564</th> <th>Alvaro Salazar</th>       <th>University of La Serena</th>  <th>Chile      </th> <th>Post-Doc</th>    <th>Collab. Marcus Thatcher</th>  <th></th>   </tr>
+
     </tbody>
 </table>
 ```
