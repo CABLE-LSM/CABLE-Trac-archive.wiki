@@ -1,6 +1,6 @@
 # Uber Quick Guide
 
-  1. svn checkout https://trac.nci.org.au/svn/cable/tags/CABLE-2.3.4
+  1. svn checkout https://trac.nci.org.au/svn/cable/tags/CABLE-2.3.4_Tumbarumba
   2. cd CABLE-2.3.4/offline
   3. ./build.ksh
   4. ./cable
