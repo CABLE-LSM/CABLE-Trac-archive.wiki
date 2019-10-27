@@ -1,15 +1,10 @@
+Welcome,
+
 A branch has now been made for you in the CABLE repository with your NCI user ID (e.g. ab1234).
 
 [https://trac.nci.org.au/svn/cable/branches/Users/$USERID](https://trac.nci.org.au/svn/cable/branches/Users/$USERID)
 
-We recommend that you copy the tagged version of the trunk from
-
-https://trac.nci.org.au/svn/cable/tags/CABLE-2.3.4
-
-to your branch and then check this out as your working copy. This is described in detail in Section 2
-<https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/GettingCable>
-of the CABLE user guide
-<https://trac.nci.org.au/trac/cable/wiki/CableUserGuide> .
+Please see either of the first two links on our homepage [to get started.](https://trac.nci.org.au/trac/cable/wiki)
 
 Cheers,
 
