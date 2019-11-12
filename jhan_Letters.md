@@ -24,5 +24,19 @@ Cheers,
 
 CABLE
 
+# ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+hi,
+
+
+Thanks for your interest ni CABLE. Could you please fill in the [registration form](https://trac.nci.org.au/trac/cable/attachment/wiki/CableRegistration/Registration_Form_CABLE_repository.doc) as in step 1 of the registration process. 
+
+[https://trac.nci.org.au/trac/cable/wiki/CableRegistration](https://trac.nci.org.au/trac/cable/wiki/CableRegistration)
+ 
+
+Cheers,
+
+CABLE
+
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/CableRegistrations)
