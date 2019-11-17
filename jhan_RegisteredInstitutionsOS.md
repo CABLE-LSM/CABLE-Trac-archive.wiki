@@ -110,7 +110,7 @@ Users from these institutions have registered, often working in collaboration wi
 
 53. Cambridge University
 
-5. Wuhan University, China
+54. Wuhan University, China
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
