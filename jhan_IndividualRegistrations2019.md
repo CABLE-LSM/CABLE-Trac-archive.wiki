@@ -20,7 +20,7 @@
 
     <tr>  <th>13</th>     <th>21/10</th>  <th>aas564</th> <th>Alvaro Salazar</th>       <th>University of La Serena</th>  <th>Chile      </th> <th>Post-Doc</th>    <th>Collab. Marcus Thatcher</th>  <th></th>   </tr>
 <tr>  <th>14</th>     <th>28/10</th>  <th>qw3771</th> <th>Qilin Wang</th>       <th>Wuhan University</th>  <th>China      </th> <th>PhD</th>    <th>Pending</th>  <th>help@nci.org.au</th>   </tr>
-<tr>  <th>15</th>     <th>13/11</th>  <th>lt6605</th> <th>LinLing Tang</th>       <th>Wuhan University</th>  <th>China      </th> <th>PhD</th>    <th>Pending</th>  <th>help@nci.org.au</th>   </tr>
+<tr>  <th>15</th>     <th>13/11</th>  <th>lt6605</th> <th>LinLing Tang</th>       <th>Wuhan University</th>  <th>China      </th> <th>PhD</th>    <th></th>  <th>help@nci.org.au</th>   </tr>
 
     </tbody>
 </table>
