@@ -1,19 +1,16 @@
 # HAC vn 5.5 October
 
-TRAC vn of CABLE to HAC vn of CABLE
+https://trac.nci.org.au/trac/cable/wiki/jhan/HaC5.5Oct/Archive Archived Earlier ramblings]
 
-svn export [^/science](https://trac.nci.org.au/svn/cable/branches/Users/jxs599/CABLE/dev/2019/Merge226intoQuasitrunkFor_226/) science_cable/ --force
+[Script](https://trac.nci.org.au/trac/cable/browser/branches/Users/jxs599/HAC/MapHAC2trunk.sc) for mapping/syncing files between HAC and the trunk/ has been organized.
 
-svn export [^/util](https://trac.nci.org.au/svn/cable/branches/Users/jxs599/CABLE/dev/2019/Merge226intoQuasitrunkFor_226/) util/cable/ --force
+#224 re-organizes trunk into infrastructure format adopted by HAC.
 
-svn export [^/params](https://trac.nci.org.au/svn/cable/branches/Users/jxs599/CABLE/dev/2019/Merge226intoQuasitrunkFor_226/) params/cable/ --force
+#226 attempts to make all the files the same. The key differences are:
 
-**..and back again**
+ * removal of types
+ * USEing modules 
 
-svn export [^/science_cable](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_5.5_September5/src/) science
+It was necessary for JAC to organize CABLE-HAC to facilitate calling cable_rad_main on the first timestep (avoided in CMIP 5 & 6). This amounts to 
 
-svn export [^/util/cable](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_5.5_September5/src/) util
-
-svn export [^/params/cable](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_5.5_September5/src/) params
-
-there is als stuff in coupled/ - but at the moment is not being edited
+ * triggering "sunlit" off (cosine of) zenith angle
