@@ -112,5 +112,7 @@ Users from these institutions have registered, often working in collaboration wi
 
 54. Wuhan University, China
 
+55. University of Bristol, UK
+
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
