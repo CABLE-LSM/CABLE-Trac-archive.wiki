@@ -6,5 +6,16 @@ There is a phase difference due to the different calcs of zenith angle between t
 
 The problem was traced to snow accum. This has to be investigated in [further detail](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226/SnowAccum_dq). The proble arose @ timestp 462 due to "dq" becoming negative. As a quick fix I restricted this to +ve values, however the issue of snow depth being > 0 returns @ dt=563. 
 
-In [further detail](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226/SnowAccum_precis) this is traceable to precip making through to the ground being possible and +ve finite when the air temp is < 0.
+In [further detail](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226/SnowAccum_precis) this is traceable to precip making through to the ground being possible and +ve finite when the air temp is < 0, and then freezing and being counted as adding to the snow depth.
+
+I don't think is particularly right anyway, but nonetheless [suggested fix](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226/SnowAccum_precis) does work. Remains that scales are different though, requiring
+
+[furtherinvestigation](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226/Albedoscales).
+
+
+
    
+
+
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
