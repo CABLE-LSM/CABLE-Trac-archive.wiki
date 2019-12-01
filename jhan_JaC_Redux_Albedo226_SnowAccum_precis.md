@@ -44,6 +44,25 @@ canopy%through > 0 defined in cable_canopy(surface_wetness_factor):
 
 But for now implement top down fix, directed by comments:
 
-So %through assumed to be 100% if air temp < 0 - this is reasonable BUT restrict change to snow depth IF and only if there is actually snow as well
+So %through assumed to be 100% if air temp?? < 0 - 
+
+Where snowd is going +ve it would seem that this is catching situations where precip drizzles through canopy to sub-zero surface and instantly freezes.
+
+```
+IF( canopy%precis(i) > 0.0 .AND. ssnow%tgg(i,1) < C%TFRZ ) THEN
+ 
+ ssnow%snowd(i) = MAX(ssnow%snowd(i) + canopy%precis(i), 0.0)
+```
+
+ My own experience in snow suggests that whilst this might be true for VERY cold ground with a little bit of water, it generally isnt. Its more like:
+
+```
+IF( canopy%precis(i) > 0.0 .AND. ssnow%tgg(i,1) < C%TFRZ ) THEN
+ IF IT IS VERY COLD GROUND AND canopy%precis < tHIS AMOUNT IS TOTALLY ARBITRary ATM 
+   ssnow%snowd(i) = MAX(ssnow%snowd(i) + canopy%precis(i), 0.0)
+```
+
+
+this is reasonable BUT restrict change to snow depth IF and only if there is actually snow as well
 
 
