@@ -40,3 +40,10 @@ canopy%through > 0 defined in cable_canopy(surface_wetness_factor):
          MAX( 0.0, met%precip - met%precip_sn - canopy%wcint) )
 ```
 
+### Revisit in more detail
+
+But for now implement top down fix, directed by comments:
+
+So %through assumed to be 100% if air temp < 0 - this is reasonable BUT restrict change to snow depth IF and only if there is actually snow as well
+
+
