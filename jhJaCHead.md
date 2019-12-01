@@ -1,12 +1,8 @@
 ## JAC Pages
 
-[JaC](https://trac.nci.org.au/trac/cable/wiki/jhJaC)
+[#226 notes](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226) on testing
 
-[JaC_Redux](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
-
-[JaC correspondence](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux)
-
-[Flow](https://trac.nci.org.au/trac/cable/wiki/jhan/Flow)
+[Archived](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux_archive)
 
 
 
