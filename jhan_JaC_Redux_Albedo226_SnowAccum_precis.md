@@ -1,11 +1,16 @@
 Albedo testing 226 vs HAC reveale discrepancy in albedos. 
-mostly resolved however difference which I s ince forget led me to find albedo diff due to snowdepth spike
+Mostly resolved however difference led me to find snowdepth spike.
 
 spike first (@dt=462) due to dq going negative. See svn diff to reveal where I have now restricted this to min/max(xxx,0) or something
 
 next @dt=562-3 canopy%precis > 0, allowing it into conditional sect in snow_accum where:
 
 canopy%precis > canopy%through > canopy%wcint
+
+This all has to be cleaned up, but basically here
+
+canopy%wcint
+
 
          IF( canopy%precis(i) > 0.0 .AND. ssnow%tgg(i,1) < C%TFRZ ) THEN
  
