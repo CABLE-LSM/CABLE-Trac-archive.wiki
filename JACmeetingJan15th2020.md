@@ -31,5 +31,6 @@ Reducing this to agenda points:
 
  * Dependency on Martin’s land/sea separation work 
 
- * A detailed (ticket-level) plan of the required CABLE integration work. ????????
+ ## * A detailed (ticket-level) plan of the required CABLE integration work.
  
+  
