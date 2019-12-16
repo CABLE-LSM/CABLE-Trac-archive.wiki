@@ -8,33 +8,36 @@ cable.nml currently consists of:
 
 Suggested proposal from CABLE committee meeting 6/8/19. Namelist seperation to follow model 
 
+\\
+\\
+\\
 
-## casa_cnp_model_switches.nml
+** casa_cnp_model_switches.nml **
 
-l_casacnp 
+   l_casacnp 
 
-icycle     
+   icycle     
 
-l_laiFeedbk
+   l_laiFeedbk
 
-l_vcmaxFeedbk
-
-
-## casa_cnp_input_files.nml
-
-casafile
+   l_vcmaxFeedbk
 
 
-## cable_canopy_model_switches.nml
+** casa_cnp_input_files.nml **
 
-Medlyn
-
-
-## cable_gw_params.nml
-
-gw_params
+   casafile
 
 
-## cable_offline_files.nml
+** cable_canopy_model_switches.nml **
 
-filename 
+   Medlyn
+
+
+** cable_gw_params.nml **
+
+   gw_params
+
+
+** cable_offline_files.nml **
+
+   filename 
