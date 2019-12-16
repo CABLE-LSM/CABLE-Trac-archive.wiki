@@ -41,3 +41,20 @@ Suggested proposal from CABLE committee meeting 6/8/19. Namelist seperation to f
 ** cable_offline_files.nml **
 
    filename 
+
+\\
+\\
+\\
+This the leaves:
+
+   NAMELIST/CABLE/ cable_user, redistrb, wiltParam, satuParam,        &
+                  fprintf_dir_root, L_cable_fprint,                 &
+                  L_cable_Pyfprint, unique_subdir
+
+\\
+\\
+\\
+
+Considering all thhe dag stuff to be removed in the standard version then:
+
+   NAMELIST/CABLE/ cable_user, redistrb, wiltParam, satuParam
