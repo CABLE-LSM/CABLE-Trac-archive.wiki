@@ -1,6 +1,40 @@
 # CABLE registration
 
+CABLE is hosted by the NCI (National Computational Infrastructure). 
+
+To gain access to CABLE it is required that you join the CABLE project [at NCI](https://my.nci.org.au/mancini/).
+
+Existing members can proceed automatically to joining the CABLE projects [at NCI](https://my.nci.org.au/mancini/).
+
+Step by step instructions are 
+** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
+ 
+New users to NCI will first have to register at NCI by selecting "Sign up here" at [at NCI](https://my.nci.org.au/mancini/). 
+
+Following this, step by step instructions for joining the CABLE projects.are ** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
+
+Note: In case your institution has not dealt with NCI before, you might get an error message of "unrecognized email domain" or something similar. 
+
+If that is the case, just state the problem in your email to cable_help@nf.nci.org.au. We will sort it out and inform you to try again.
+
+
+
+
+As soon as is humanly possible CABLE will confirm your membership and direct you to the code.
+
+Note: As a project at NCI, 'CABLE' is a software project, meaning that CABLE membership will not enable you with access to NCI computing facilities.
+
+  
+
+Please also subscribe to the [CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) to receive hopefully regular updates.
+
+
+
+
 CABLE is distributed under the attached open source license (also available in each directory of the CABLE source code). 
+
+** [https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci Why register for CABLE?**
+ 
 
 CABLE registration is required 
  * to access the CABLE svn code repository, hosted at NCI. 
@@ -14,13 +48,6 @@ CABLE registration is required
 
 CABLE registration is not required if you are using CABLE as part of another model or platform, such as ACCESS or LIS, and, if any CABLE code changes are required these are for your local implementation only and are unlikely to be useful to the wider CABLE community.
 
-To register for CABLE:
- 1. Complete the [CABLE registration form](https://trac.nci.org.au/trac/cable/attachment/wiki/CableRegistration/Registration_Form_CABLE_repository.doc) and email it to **cable_help@nf.nci.org.au** (Note that two formats of the same file are available)
- 2. If you already have an NCI account, type in your credentials at the [NCI login page](https://my.nci.org.au/mancini/). Choose the 'Projects' page from the left-side menu and type 'cable' into the search box at the bottom of page. When a list of CABLE projects showed up, choose 'cable: CABLE group for access to the SVN Repository' and request to 'join' the project.
- 3. If you do not have an NCI account already, click the 'Sign up here' button in the [NCI login page](https://my.nci.org.au/mancini/). Follow through with the registration process and request to join the 'cable' project as described above. In case your institution has not dealt with NCI before, you might get an error message of "unrecognized email domain" or something similar. If that is the case, just state the problem in your email to cable_help@nf.nci.org.au. We will sort it out and inform you to try again.
-  
-
-Please also subscribe to the [CABLE email list](https://lists.csiro.au/mailman/listinfo/cable-users) to receive hopefully regular updates.
 # Attachments
 
 - [CABLE_Registration.docx](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CABLE_Registration/CABLE_Registration.docx)
