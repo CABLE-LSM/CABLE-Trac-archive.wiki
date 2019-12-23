@@ -35,7 +35,7 @@ Please also subscribe to the [CABLE email list](https://lists.csiro.au/mailman/l
 
 CABLE is distributed under the attached open source license (also available in each directory of the CABLE source code). 
 
-** [https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_why Why register for CABLE?**
+** [Why register for CABLE?](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_why)**
 
 # Attachments
 
