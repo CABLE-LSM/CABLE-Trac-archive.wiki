@@ -1,10 +1,14 @@
+== Common letters - use "Edit this page" to copy text with links
+
+# ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
 Welcome,
 
 A branch has now been made for you in the CABLE repository with your NCI user ID (e.g. ab1234).
 
 [https://trac.nci.org.au/svn/cable/branches/Users/$USERID](https://trac.nci.org.au/svn/cable/branches/Users/$USERID)
 
-Please see either of the first two links on our homepage [to get started.](https://trac.nci.org.au/trac/cable/wiki)
+Please see either of the first two links on the CABLE wiki [to get started.](https://trac.nci.org.au/trac/cable/wiki)
 
 Cheers,
 
