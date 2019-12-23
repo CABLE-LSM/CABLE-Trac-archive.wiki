@@ -1,0 +1,14 @@
+ 
+
+## CABLE registration is required
+ 
+ * to access the CABLE svn code repository, hosted at NCI. 
+ * This is the best location for all offline CABLE users to access up to date CABLE code. 
+ * This is the required location for CABLE code developers to work, so that code changes can be accepted into the CABLE trunk.
+ * to browse the CABLE source through the CABLE trac pages
+ * to edit CABLE trac pages
+ * to initiate and add to CABLE tickets for tracking CABLE development and for reporting bugs
+ * to contribute to the CABLE community and keep up to date with CABLE news. 
+ * All registered users are subscribed to the CABLE email list.
+
+CABLE registration is not required if you are using CABLE as part of another model or platform, such as ACCESS or LIS, and, if any CABLE code changes are required these are for your local implementation only and are unlikely to be useful to the wider CABLE community.
