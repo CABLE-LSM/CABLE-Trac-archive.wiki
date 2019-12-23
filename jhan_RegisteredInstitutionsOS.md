@@ -114,5 +114,8 @@ Users from these institutions have registered, often working in collaboration wi
 
 55. University of Bristol, UK
 
+56. Hohai University, China
+
+
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
