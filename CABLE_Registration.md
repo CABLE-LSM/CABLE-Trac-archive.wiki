@@ -4,16 +4,15 @@ CABLE is hosted by the NCI (National Computational Infrastructure).
 
 To gain access to CABLE it is required that you join the CABLE project [at NCI](https://my.nci.org.au/mancini/).
 
-**Existing members** can proceed automatically to joining the CABLE projects [at NCI](https://my.nci.org.au/mancini/).
+**Existing members** can proceed automatically to joining the CABLE project [at NCI](https://my.nci.org.au/mancini/).
 
-            Step by step instructions are 
-** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
+            Step by step instructions are ** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
  
 
 
 **New users to NCI** will first have to register at NCI by selecting "Sign up here" at [at NCI](https://my.nci.org.au/mancini/). 
 
-        Following this, step by step instructions for joining the CABLE projects.are ** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
+        Following this, step by step instructions for joining the CABLE project are ** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
 
 
 ```
