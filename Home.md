@@ -9,7 +9,7 @@ Enable full functionality of these trac pages by logging in with your NCI ident 
 
 **[CABLE Registration](https://trac.nci.org.au/trac/cable/wiki/CABLE_Registration)** for New Users
 
-  * CABLE is distributed under an open source license but registration is required to access the code repository 
+  * CABLE is distributed under an open source license however registration is required to access the code repository 
 
 **[ CABLE Users & Developers](https://trac.nci.org.au/trac/cable/wiki/CABLE_UsersAndDevelopers)**
 
