@@ -14,12 +14,12 @@ Reducing this to agenda points:
  
 **Possible** impacts include:
   * Removal of USE statements from the science code such that all fields (variables on land_pts etc) are passed by argument
-`Comment:Jhan::This is done for albedo/radiation. We can flag this for the rest of the code` 
+`Comment:byJhan::This is done for albedo/radiation. We can flag this for the rest of the code` 
     
 
   *** The bundling of these fields into TYPEs to keep argument list sizes down**
 
-`This initially sounds like a big change from what we have heard and possibly saving us from doing anything. After further thought I believe it actually does the opposite and forces us to ditch types.`
+`Comment:byJhan::This initially sounds like a big change from what we have heard and possibly saving us from doing anything. After further thought I believe it actually does the opposite and forces us to ditch types.`
 ----------------------------------------------------------------------------------------------------
 
 **Therefore we need to think about how we wrap the CABLE integration into the timeline to avoid project conflict
@@ -32,5 +32,5 @@ Reducing this to agenda points:
  * Dependency on Martin’s land/sea separation work 
 
  ## * A detailed (ticket-level) plan of the required CABLE integration work.
- 
-  
+
+[1 Proposal 1:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal)  
