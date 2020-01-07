@@ -1,0 +1,30 @@
+## Update Hac5.5 to HaC5.6
+
+Update Share/HaC5.5 with all mods from HaC5.5_September5/.
+
+[Branch from trunk@5.6++ ](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_5.6_trunk16253). 
+This first draft implements CABLE-HAC5.5 on top of 5.6. 
+In the first instance we will include 99% of these regardless of how appropriate they are so as to verify working at 5.6.
+
+
+See [full log here](https://code.metoffice.gov.uk/trac/jules/log/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_5.6_trunk16253).
+
+
+Later drafts will further modify these.
+
+Identified issues:
+
+[Isolated CABLE added files ](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16278%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16274%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)
+
+### To be addressed for submission
+
+**[This hardwires latitude for Loobos and MUST be addressed](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16292%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16291%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)**
+
+[Included mod from UM8.5](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16291%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16290%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253) which modifies parametrized air temperature below which precipitation is assumed to be snow.
+
+
+
+
+
+[Modified branching points to CABLE via LSM_id=2](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16290%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16278%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)
+
