@@ -14,11 +14,13 @@
 
 * Declare CABLE model types as they exist now at highest level in JULES
       
+      ```
       * Pass them to CABLE
 
-      * But do not allocate them until we get to CABLE (test this)
+      * But do not allocate them until we get to CABLE (I've tested this)
 
       * Probably don't need to this for rad% vegin% etc
+      ```
 
 * From here on CABLE is a work in progress
  
