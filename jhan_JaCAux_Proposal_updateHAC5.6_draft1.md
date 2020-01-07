@@ -15,6 +15,9 @@ See [full log here](https://code.metoffice.gov.uk/trac/jules/log/main/branches/d
 
 Later drafts will further modify the below identified issues:
 
+----------------------------------------------------------------------------------------
+**control/**
+
 **[This hardwires latitude for Loobos and MUST be addressed](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16292%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16291%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)**
 
 [Included mod from UM8.5](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16291%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16290%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253) which modifies parametrized air temperature below which precipitation is assumed to be snow.
@@ -24,4 +27,6 @@ Later drafts will further modify the below identified issues:
 This is analogous to our "cbm" routine. Here we have started declaring or mostly using data to pass. However perhaps it is more pertinent to do this from jules.F90 to maintain scope/longevity of the automatic vars. There is also a fudged call to use CABLE zenith angle which can probably be relaxed.
  
 [Modified branching points to CABLE via LSM_id=2](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16290%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16278%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)
+
+----------------------------------------------------------------------------------------
 
