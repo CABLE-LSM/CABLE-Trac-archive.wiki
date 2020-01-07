@@ -20,8 +20,8 @@ Later drafts will further modify the below identified issues:
 [Included mod from UM8.5](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16291%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16290%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253) which modifies parametrized air temperature below which precipitation is assumed to be snow.
 
 
-[https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16293%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16292%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253
-Modified timstep model driver.] This is analogous to our "cbm" routine. Here we have started declaring or mostly using data to pass. However perhaps it is more pertinent to do this from jules.F90 to maintain scope/longevity of the automatic vars. There is also a fudged call to use CABLE zenith angle which can probably be relaxed.
+[Modified timstep model driver.](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16293%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16292%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253) 
+This is analogous to our "cbm" routine. Here we have started declaring or mostly using data to pass. However perhaps it is more pertinent to do this from jules.F90 to maintain scope/longevity of the automatic vars. There is also a fudged call to use CABLE zenith angle which can probably be relaxed.
  
 [Modified branching points to CABLE via LSM_id=2](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16290%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16278%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)
 
