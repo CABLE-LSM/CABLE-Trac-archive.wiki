@@ -38,4 +38,7 @@ This is analogous to our "cbm" routine. Here we have started declaring or mostly
 
 **initialisation/**
 
+[https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16298%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16297%40main%2Fbranches%2Fdev%2Fjhanslimit howmuch of cable is initialised here - reinstate with mods
+rbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253 limit how much of cable is initialised here]. We dont need to initaialize this much of CABLE here in HAC. HOWEVER, reinstate with mods - commensurate with the general idea that we for immediate submission we are aiming to pass cable% types to cable, declared at top level, but allocated later
+ 
 
