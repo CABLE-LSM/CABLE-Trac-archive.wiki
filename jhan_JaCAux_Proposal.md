@@ -8,7 +8,7 @@
 
 * Clean up HAC as much as possible
 
-* [Update HAC](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal) to branch off JULES trunk@HEAD(16253)
+* [Update HAC](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal/updateHAC5.6_draft1) to branch off JULES trunk@HEAD(16253)
 
 * Submit Danny's ticket separately and let UMST merge new HAC ticket(maybe?)
 
