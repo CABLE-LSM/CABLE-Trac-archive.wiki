@@ -9,14 +9,11 @@ In the first instance we will include 99% of these regardless of how appropriate
 
 See [full log here](https://code.metoffice.gov.uk/trac/jules/log/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC_5.6_trunk16253).
 
-
-Later drafts will further modify these.
-
-Identified issues:
-
 [Isolated CABLE added files ](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16278%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16274%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)
 
 ### To be addressed for submission
+
+Later drafts will further modify the below identified issues:
 
 **[This hardwires latitude for Loobos and MUST be addressed](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=16292%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253&old=16291%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253)**
 
