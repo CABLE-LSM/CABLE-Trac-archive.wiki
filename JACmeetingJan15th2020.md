@@ -29,8 +29,12 @@ Reducing this to agenda points:
 
  * Get CABLE in before then
 
+
+
  * Dependency on Martin’s land/sea separation work 
 
  ## * A detailed (ticket-level) plan of the required CABLE integration work.
 
 [1 Proposal 1:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal)  
+
+[https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal Minutes:](https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020Minutes)  
