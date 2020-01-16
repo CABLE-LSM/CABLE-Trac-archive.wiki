@@ -19,6 +19,5 @@ In summary, it is a complex task to integrate CABLE into JULES, it is a complica
 [Richard Gilham was emailed re: progress of a plan for the technical release JULES-6.0](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Jan2020_letterToRichard).
 
 
- ## * A detailed (ticket-level) plan of the required CABLE integration work.
+A discussion of one [proposal](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal) was neglected at the time (mostly because I forgot about it's relevance)
 
-[1 Proposal 1:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal)  
