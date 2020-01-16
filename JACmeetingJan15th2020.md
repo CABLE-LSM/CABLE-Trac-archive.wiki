@@ -37,4 +37,4 @@ Reducing this to agenda points:
 
 [1 Proposal 1:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal)  
 
-[https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal Minutes:](https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020Minutes)  
+[Minutes:](https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020Minutes)  
