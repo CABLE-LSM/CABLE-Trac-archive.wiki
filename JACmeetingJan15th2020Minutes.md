@@ -1,4 +1,5 @@
-# CABLE-JAC Meeting January 15th 2020 - Post meeting notes - Informal minutes
+# CABLE-JAC Meeting January 15th 2020 - Post meeting notes 
+         - Informal minutes
 
 https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020 Agenda]
 
