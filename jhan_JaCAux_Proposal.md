@@ -17,7 +17,7 @@
       ```
       * Pass them to CABLE
 
-      * But do not allocate them until we get to CABLE (I've tested this)
+      * But do not allocate them until we get to CABLE (I've tested this can be done albeit in a dummy model)
 
       * Probably don't need to this for rad% vegin% etc
       ```
