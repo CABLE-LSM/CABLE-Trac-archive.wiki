@@ -5,7 +5,8 @@ This is modified since our meeting to include more detail.
 
 ## Aiming to get CABLE in for JULES-5.8
 
- * This push will leaves CABLE (lsm_id=2) non-compliant with LFRic - to the point of being unusable in LFRic (for now)
+ * This push will leaves CABLE (lsm_id=2) non-compliant with LFRic - to the point of being unusable in LFRic (for now) but that has pretty much always been the case anyway
+
 
 **Assumptions:**
 
