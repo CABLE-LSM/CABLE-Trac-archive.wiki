@@ -1,22 +1,35 @@
+### Proposals: Jhan
+
+This is modified since our meeting to include more detail. 
+
+
+## Aiming to get CABLE in for JULES-5.8
+
+ * This push will leaves CABLE (lsm_id=2) non-compliant with LFRic - to the point of being unusable in LFRic (for now)
+
 **Assumptions:**
 
  * Ticket #940 at least makes it into JULES-5.7 
  * Martin’s land/sea separation work makes it into JULES-5.7
 
-
 ## Proposal 1: Jhan
 
-* Push to incorporate CABLE in last vn5 AND next release
+Prior to release of JULES-5.7 we need to :-
+ 
+ * merge HAC into 5.6 and working on Gadi (3 working days)
+     
+      * [Update HAC](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal/updateHAC5.6_draft1) to branch off JULES trunk@HEAD(16253 - currently [this is 5.6+])
 
-* Leaves CABLE (ism_id=2) non-compliant with LFRic - to the point of being unusable in LFRic (for now)
+ * merge Ticket 940 into HAC-5.6 (5 working days)
+
+ * Clean up HAC as much as possible
+
+
+ * isolate and migrate vars to top-level scope
 
 ------------------------------------------------------------------------------------------------------------
 
 * Clean up HAC as much as possible
-
-* [Update HAC](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal/updateHAC5.6_draft1) to branch off JULES trunk@HEAD(16253 - currently [this is 5.6+])
-
-* Submit Danny's ticket separately and let UMST merge new HAC ticket(maybe?)
 
 * Declare CABLE model types as they exist now at highest level in JULES
       
@@ -27,6 +40,10 @@
 
       * Probably don't need to this for rad% vegin% etc
       ```
+
+
+------------------------------------------------------------------------------------------------------------
+
 
 * From here on CABLE is a work in progress
  
