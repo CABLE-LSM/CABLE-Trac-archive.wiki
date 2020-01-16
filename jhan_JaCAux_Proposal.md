@@ -1,3 +1,9 @@
+**Assumptions:**
+
+ * Ticket #940 at least makes it into JULES-5.7 
+ * Martin’s land/sea separation work makes it into JULES-5.7
+
+
 ## Proposal 1: Jhan
 
 * Push to incorporate CABLE in last vn5 AND next release
