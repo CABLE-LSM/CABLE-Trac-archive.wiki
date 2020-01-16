@@ -1,4 +1,4 @@
-# CABLE-JAC Meeting January 15th 2020
+# CABLE-JAC Meeting January 15th 2020 - Post meeting notes - Informal minutes
 
 https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020 Agenda]
 
@@ -21,3 +21,11 @@ In summary, it is a complex task to integrate CABLE into JULES, it is a complica
 
 A discussion of one [proposal](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal) was neglected at the time (mostly because I forgot about it's relevance)
 
+
+**Action items:**
+1. Is it worth merging with Martin's branch 
+2. If we are not going to meet up with 5.8 - what issues can we see for post 6.0 integration
+3. Seek plan update from Richard and possibly re-evaluate
+4. Issue raised by: Will processor decomp change requirements on runtime allocated fields
+5. Merge with Danny's Ticket 940 
+*6. Review/comment Jhan's proposal - new issue
