@@ -66,6 +66,7 @@ Tickets linked to
 * inputs (any remaining to do?)
 * output (any urgent changes needed? e.g. for tiled soils)
 * internal to CABLE
+* directory structure
 * implementing the definitions/allocations of CABLE TYPED variables
 * passing additional data layers to cable_radiation through JULES control (and the UM?)
 * passing additional data layers and variables to cable_explicit through JULES control (and the UM?)
