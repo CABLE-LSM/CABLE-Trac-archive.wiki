@@ -23,7 +23,8 @@
 <tr>  <th>15</th>     <th>13/11</th>  <th>lt6605</th> <th>LinLing Tang</th>     <th>Wuhan University</th>         <th>China     </th> <th>PhD</th>    <th>       </th>  <th>help@nci.org.au</th>   </tr>
 <tr>  <th>16</th>     <th>30/11</th>  <th>an3813</th> <th>Alecia Nickless</th>  <th>University of Bristol</th>    <th>UK        </th> <th>   </th>    <th>       </th>   <th>748           </th>   </tr>
 <tr>  <th>17</th>     <th>10/12</th>  <th>yh4968</th> <th>Yuanyuan Huang</th>   <th>CSIRO           </th>         <th>Australia </th> <th>   </th>    <th>       </th>   <th>local         </th>   </tr>
-<tr>  <th>18</th>     <th>24/12</th>  <th>zc2758</th> <th>Zefeng Chen   </th>  <th>Hohai University</th>          <th>China     </th> <th>   </th>    <th>       </th>   <th>819           </th>   </tr>
+<tr>  <th>18</th>     <th>24/12</th>  <th>zc2758</th> <th>Zefeng Chen   </th>  <th>Hohai University</th>          <th>China     </th> <th>        </th>    <th>       </th>   <th>819           </th>   </tr>
+<tr>  <th>19</th>     <th>04/02</th>  <th>sr2710</th> <th>Sami Rifai    </th>  <th>UNSW            </th>          <th>Australia </th> <th>Post-Doc</th>    <th></th>   <th>914</th>   </tr>
 
     </tbody>
 </table>
