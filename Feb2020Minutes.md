@@ -70,6 +70,18 @@ Preferable for closed release:
 
 A list of tickets that I (Martin) suggests we close...
 
+** Tickets remaining open for time being**
+#38 - given the manual was converted to HTML, shouldn't this now be closed?
+
+#71 - init...5 years old, what is the status here?
+
+#82 - is this still relevant? [RML: brought ticket up to date. Fixed in ACCESS-ESM1.5/CABLE2.4 but changes may need to be brought into trunk]
+
+#92 - also not clear on what the status of this is?
+
+
+
+**Closed Tickets. Comments given within those tickets.**
 
 #33 - I have embedded this functionality for offline runs in ​https://github.com/mdekauwe/CABLE_scripts and no one has proposed a solution in 6 years...
 
@@ -79,15 +91,12 @@ A list of tickets that I (Martin) suggests we close...
 
 #37 - 6 years old, if no one is going to do this...then we don't need a ticket.
 
-#38 - given the manual was converted to HTML, shouldn't this now be closed?
-
 #55 - what is the status of this float/double thing?
 
 #58 - isn't this also happening as part of JAC, I think we can close this.
 
 #64 - close, there is no description of what it is
 
-#71 - init...5 years old, what is the status here?
 
 #74 - who is this actually a problem for, who is ever going to fix this...?
 
@@ -99,15 +108,11 @@ A list of tickets that I (Martin) suggests we close...
 
 #81 - is this relevant still and if so, how?
 
-#82 - is this still relevant? [RML: brought ticket up to date. Fixed in ACCESS-ESM1.5/CABLE2.4 but changes may need to be brought into trunk]
-
 #83 - is this different from #55?
 
 #88 - what is the status of the LUC work? This ticket doesn't really say anything?
 
 #89 - was this fixed? It is unclear to me
-
-#92 - also not clear on what the status of this is?
 
 #96 - what is the status of this?
 
