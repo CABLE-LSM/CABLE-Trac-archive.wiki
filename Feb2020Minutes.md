@@ -10,11 +10,7 @@
   *. JULES closed release to follow that 
   * Meeting with JULES/UKMO/UMST Feb 4th
 
-2. Gab & Martin to update us on Benchmarking progress
-
-3. Proposed closed release - establishment of release cycle
-
-4. Increased CABLE presence in 2020
+4. Increased CABLE presence in 2020 - Proposal raise to have CABLE meeting mid-second half of 2020. Also encourage CABLE presence at CLEX meetings - Martin to consult with Anna
 
 
 #### Currently implementing - Push to trunk
@@ -30,9 +26,10 @@
 #199 - Tiled vegetation cannot be passed through met file [Fix (Anna says hack - works for site runs) provided, not implemented] - 
 - recent experience with JAC - #226 'Needs to be tested'
 
-#### Outstanding
+#### Outstanding Matters
 
 Moved on to March Agenda
+
 
 #### Old tickets closed
 
