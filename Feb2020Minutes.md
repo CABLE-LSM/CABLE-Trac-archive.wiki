@@ -30,8 +30,6 @@
 #199 - Tiled vegetation cannot be passed through met file [Fix (Anna says hack - works for site runs) provided, not implemented] - 
 - recent experience with JAC - #226 'Needs to be tested'
 
-#225 - improved remove_trans logic **diappeared - Martin?**
-
 #237 - labile spinup flag (MDK)
 
 #238 - spincasainput doesn't do anything...
@@ -58,8 +56,12 @@ Preferable for closed release:
 #230   - Establish Consistent treatment of Radiation "bands". vis/NIR, beam/diffuse - AT ToDO implementation stage''
 ```
 
+#### Tickets closed without action
 
-#### Old tickets, proposed for closure...
+#225 - improved remove_trans logic **Revisit when time**
+
+
+#### Old tickets closed
 
 A list of tickets that I (Martin) suggests we close...
 
