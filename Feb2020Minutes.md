@@ -32,53 +32,14 @@
 
 #### Outstanding
 
-#200 - 4d vars - this is an issue as it is not ALMA compliant -? **This needs to be addressed along with the time co-ordinate issue. Gab is best placed to co-ordinate this fix**
-
-
-
-**Proposed Closed Release**
-```
-#224   - Implement JAC structure
-       - Bitwise Comparable - see Ticket
-
-#226   - Within JAC structure re-write files
-       - Bitwise Comparable - see Ticket
-       - Next Stepping stone towards syncing CABLE trunk with HAC/JAC
-```
-
-Gather for closed release:
-```
-#227   - IF loop bug trapped by Martin
-
-#228   - CNP fixes - unphysical trapping NOT in trunk?
-```
-
-Preferable for closed release:
-```
-#230   - Establish Consistent treatment of Radiation "bands". vis/NIR, beam/diffuse - AT ToDO implementation stage''
-```
-
-#### Tickets closed without action
-
-#225 - improved remove_trans logic **Revisit when time**
-
+Moved on to March Agenda
 
 #### Old tickets closed
 
-A list of tickets that I (Martin) suggests we close...
-
-** Tickets remaining open for time being**
-#38 - given the manual was converted to HTML, shouldn't this now be closed?
-
-#71 - init...5 years old, what is the status here?
-
-#82 - is this still relevant? [RML: brought ticket up to date. Fixed in ACCESS-ESM1.5/CABLE2.4 but changes may need to be brought into trunk]
-
-#92 - also not clear on what the status of this is?
-
-
 
 **Closed Tickets. Comments given within those tickets.**
+
+#225 - improved remove_trans logic **Revisit when time**
 
 #33 - I have embedded this functionality for offline runs in ​https://github.com/mdekauwe/CABLE_scripts and no one has proposed a solution in 6 years...
 
