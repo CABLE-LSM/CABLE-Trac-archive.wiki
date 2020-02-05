@@ -17,22 +17,24 @@
 4. Increased CABLE presence in 2020
 
 
-#### Push to trunk
+#### Currently implementing - Push to trunk
 
 #222 - Climate from zero 
 
-**STILL Carrying**
-
 #223 - nparams in mpicommon do not match **?revisit - Martin**
-
-#200 - 4d vars - this is an issue as it is not ALMA compliant -? **Gab -Feb**
-
-#199 - Tiled vegetation cannot be passed through met file [Fix (Anna says hack - works for site runs) provided, not implemented] - 
-- recent experience with JAC - #226 'Needs to be tested'
 
 #237 - labile spinup flag (MDK)
 
 #238 - spincasainput doesn't do anything...
+
+#199 - Tiled vegetation cannot be passed through met file [Fix (Anna says hack - works for site runs) provided, not implemented] - 
+- recent experience with JAC - #226 'Needs to be tested'
+
+#### Outstanding
+
+#200 - 4d vars - this is an issue as it is not ALMA compliant -? **This needs to be addressed along with the time co-ordinate issue. Gab is best placed to co-ordinate this fix**
+
+
 
 **Proposed Closed Release**
 ```
