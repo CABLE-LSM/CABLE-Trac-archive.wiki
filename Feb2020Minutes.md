@@ -19,16 +19,9 @@
 
 #### Push to trunk
 
-**#234**
-
-[Logged revisions](https://trac.nci.org.au/trac/cable/log/trunk?action=stop_on_copy&mode=stop_on_copy&rev=6915&stop_rev=6819&limit=100&verbose=on) on trunk since last meeting.
-
-[Build script changes for Gadi](https://trac.nci.org.au/trac/cable/changeset?reponame=&new=6833%40trunk&old=6743%40trunk).
-
+#222 - Climate from zero 
 
 **STILL Carrying**
-
-#222 - Climate from zero - ??check with Ian why it was an issue?? **Emailed Ian 30/1/20 to gauge his objection status.**
 
 #223 - nparams in mpicommon do not match **?revisit - Martin**
 
