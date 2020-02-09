@@ -35,6 +35,9 @@ Where HAC-5.7 is working and verified JULES-5.6+CABLE+Danny's Ticket 940 branch 
 params/cable/ has versions of *constants that replace versions in 940.
 util/cable/ has versions that replace versions in 940.
 
-Translate changes in control/update_mod*
+### control/update_mod*
+
+Translate changes in update_mod*
+Translate/migrate changes in control.F90
 
 
