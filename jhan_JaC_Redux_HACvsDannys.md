@@ -18,10 +18,16 @@ Where HAC-5.7 is working and verified JULES-5.6+CABLE+Danny's Ticket 940 branch 
  science_cable/
 ```
 
+## SAME as HAC
+
+io/
+
 ## ONLY in HAC
 
 science_cable/
 control/cable/
+
+## From HAC
 
 params/cable/ has versions of *constants that replace versions in 940.
 util/cable/ has versions that replace versions in 940.
