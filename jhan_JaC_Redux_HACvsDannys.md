@@ -6,6 +6,17 @@ Where HAC-5.7 is working and verified JULES-5.6+CABLE+Danny's Ticket 940 branch 
 
 [Total raw diffs:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannysRawDiffs)
 
+## src/ directory:
+
+ io/
+ initialisation/
+ util/
+ params/
+ control/
+ science/
+ science_cable/
+
+
 ## ONLY in HAC
 
 science_cable/
