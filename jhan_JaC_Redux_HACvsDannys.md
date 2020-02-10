@@ -68,7 +68,7 @@ So - postulating that JULES-5.7 will look like what I have described: - followin
 `2. and 5. needs some work - 5. being fairly straightforward`
 
 
-Once we get clarification from Richard we'll know better how far off the mark we are BUT for now I strongly suggest we aim to "ignore" the closed release and aim to get CABLE into a "5.8 submission". This won't be exactly the case as we will be faced with a "6.1 submission" - however - coupled with the "known unknown" is the "known known" and that is that below surf_couple* arg lists are changing and pointers to type members. I don't think any of this changes the outlined work above needing to be done.
+Once we get clarification from Richard we'll know better how far off the mark we are BUT for now I strongly suggest we aim to "ignore" the closed release and aim to get CABLE into a "5.8 submission". This won't be exactly the case as we will be faced with a "6.1 submission" - however - coupled with the "known unknown" is the "known known" and that is that below surf_couple* arg lists are changing and pointers to type members. I don't think any of this changes the outlined work above needing to be done. I also suggest we ignore every other potential application of CABLE in JULES and focus on getting it into MOSRS as a Loobos only LSM. Potentially there will be modifications necessary just to get it working on a single site with a different tile structure. But this will be a simple submission on top of an already existing Loobos model.
 
 I think we should aim for this "5.8 submission" and then massage that into a "6.1 submission".
 
