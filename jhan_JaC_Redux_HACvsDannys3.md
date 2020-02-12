@@ -22,6 +22,9 @@ params/init_params_mod.F90:SUBROUTINE init_veg_from_vegin_JAC
 
 from attributing only these few vars required on albedo/radiation CALL to define all of veg%. We have to work out how this is being done at present.
 
+[veg/vegin/vegtaul](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannysVegin)
+
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys2)
 [Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys4)
 
