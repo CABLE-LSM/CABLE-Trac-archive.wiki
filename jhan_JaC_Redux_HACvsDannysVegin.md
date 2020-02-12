@@ -1,4 +1,4 @@
-## veg/vegin/vegtaul
+## vegin/veg/ e.g. vegtaul
 
 ### In HAC
 Broad description of process for using parameters all the way down at CABLE
