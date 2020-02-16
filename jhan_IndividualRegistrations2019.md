@@ -1,3 +1,24 @@
+## 2020
+
+```
+#!html
+<table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
+    <tbody>
+
+    <tr>  <th>Number</th>  <th>Date</th> <th>NCI ID</th> <th>Name</th>            <th>Institution</th>            <th>Country</th>   <th>Student</th>    <th>Comments</th>                 <th>CWS Ticket</th> </tr>
+<tr>  <th>1</th>     <th>04/02</th>  <th>sr2710</th> <th>Sami Rifai    </th>  <th>UNSW            </th>          <th>Australia </th> <th>Post-Doc</th>    <th></th>   <th>914</th>   </tr>
+<tr>  <th>2</th>     <th>17/02</th>  <th>yz5804</th> <th>Yahai Zhang   </th>  <th>Beijing Normal University</th> <th>China     </th> <th>Masters?</th>    <th></th>   <th>941</th>   </tr>
+
+    </tbody>
+</table>
+```
+
+where CWS Tickets [here](https://track.nci.org.au/browse/CWSHELP-269)
+
+
+
+## 2019
+
 ```
 #!html
 <table cellpadding=15 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
@@ -24,12 +45,7 @@
 <tr>  <th>16</th>     <th>30/11</th>  <th>an3813</th> <th>Alecia Nickless</th>  <th>University of Bristol</th>    <th>UK        </th> <th>   </th>    <th>       </th>   <th>748           </th>   </tr>
 <tr>  <th>17</th>     <th>10/12</th>  <th>yh4968</th> <th>Yuanyuan Huang</th>   <th>CSIRO           </th>         <th>Australia </th> <th>   </th>    <th>       </th>   <th>local         </th>   </tr>
 <tr>  <th>18</th>     <th>24/12</th>  <th>zc2758</th> <th>Zefeng Chen   </th>  <th>Hohai University</th>          <th>China     </th> <th>        </th>    <th>       </th>   <th>819           </th>   </tr>
-<tr>  <th>19</th>     <th>04/02</th>  <th>sr2710</th> <th>Sami Rifai    </th>  <th>UNSW            </th>          <th>Australia </th> <th>Post-Doc</th>    <th></th>   <th>914</th>   </tr>
-
-    </tbody>
-</table>
 ```
 
-where CWS Tickets [here](https://track.nci.org.au/browse/CWSHELP-269)
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/CableRegistrations)
