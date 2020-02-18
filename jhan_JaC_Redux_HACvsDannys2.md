@@ -23,7 +23,10 @@ The next step is to somewhat backtrack and add/modify to [Shared branch](https:/
 
 ### Danny
 1. verify [Shared branch](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/Share/vn5.7_CABLE) @16723 works with Danny's rose-stem test, lsm_id =1
-2. verify [Shared branch](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/Share/vn5.7_CABLE/) + married changes works with Danny's rose-stem test, lsm_id =1
+2. verify [Shared branch](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/Share/vn5.7_CABLE/) + [married changes](https://code.metoffice.gov.uk/trac/jules/log/main/branches/dev/jhansrbinovsky/JaC-5.7/vn5.7_CABLE_mergeHAC4) works with Danny's rose-stem test, lsm_id =1
+
+[Comparison plots](https://accessdev.nci.org.au/p66/jxs599/HaC/HaC5.7_HaC4/) of 
+[Married changes](https://code.metoffice.gov.uk/trac/jules/log/main/branches/dev/jhansrbinovsky/JaC-5.7/vn5.7_CABLE_mergeHAC4) branch compared to HAC versions to date @ Loobos (with CABLE's calculation of zenith angle in place (for the sake of CABLE-HAC vs CABLE-CABLE comparison)
 
 [Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys3)
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys)
