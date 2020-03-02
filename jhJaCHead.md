@@ -8,6 +8,9 @@
 
 [HAC-5.7 diffs vs Danny's 5.7](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys)
 
+
+[adding CABLE](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7)
+ 
  
 [Archived](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux_archive)
 
