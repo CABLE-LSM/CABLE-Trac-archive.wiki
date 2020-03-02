@@ -8,3 +8,9 @@
 **ancillaries/init_ancillaries.inc**
 
 [call allocate_cable_progs elewhere](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=17007%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC-5.7%2FJAC5.7_draft1%2Fsrc%2Finitialisation%2Fstandalone%2Fancillaries&old=16935%40main%2Ftrunk%2Fsrc%2Finitialisation%2Fstandalone%2Fancillaries).
+
+**grid/init_model_grid.inc**
+
+[CALL allocate_cable_progs](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=17008%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC-5.7%2FJAC5.7_draft1%2Fsrc%2Finitialisation%2Fstandalone%2Fgrid&old=16891%40main%2Ftrunk%2Fsrc%2Finitialisation%2Fstandalone%2Fgrid) from here. Later can CALL allocate_cable_arrays from here as well.
+ 
+
