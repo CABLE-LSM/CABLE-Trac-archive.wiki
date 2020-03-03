@@ -20,3 +20,6 @@
 **init_cable_mod.F90**
 
 [allocate L_tile_pts here instead and initialize veg TYPE](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=17010%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC-5.7%2FJAC5.7_draft1%2Fsrc%2Finitialisation%2Fstandalone&old=17009%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC-5.7%2FJAC5.7_draft1%2Fsrc%2Finitialisation%2Fstandalone) (this is veg type needed on rad pathway only need to do them all, and soil%)
+
+[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/p2) | 
+[Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/p4)
