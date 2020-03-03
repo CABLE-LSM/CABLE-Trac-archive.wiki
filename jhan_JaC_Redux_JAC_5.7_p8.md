@@ -2,17 +2,27 @@
 
 **tree**
 
-   |-albedo
-   |-canopy
-   |-casa-cnp
-   |-coupled
-   |-gw_hydro
-   |-misc
-   |-pop
-   |-radiation
-   |-roughness
-   |-sli
-   |-soilsnow
+ albedo/
+
+ canopy/
+
+ casa-cnp/
+
+ coupled/
+
+ gw_hydro/
+
+ misc/
+
+ pop/
+
+ radiation/
+
+ roughness/
+
+ sli/
+
+ soilsnow/
 
 
 
