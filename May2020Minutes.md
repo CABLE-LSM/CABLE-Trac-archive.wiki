@@ -1,4 +1,4 @@
-#### Discussion
+## Discussion Items (resolution in bold text)
 
 0. Prasantha from the Bureau of Meteorology - reply to general query 
 
@@ -24,13 +24,7 @@
 
 ** - (Danny and Jhan to discuss independently)**
 
-
-#### Still Outstanding - don't expect resolution today
-
- Proposed closed release - establishment of release cycle
-
-
-**Proposed Closed Release**
+### Proposed Closed Release
 ```
 #224   - Implement JAC structure
        - Bitwise Comparable - see Ticket
