@@ -1,9 +1,5 @@
 ## Discussion Items (resolution in bold text)
 
-0. Prasantha from the Bureau of Meteorology - reply to general query 
-
-**- addressed for now by Rachel responding with links to CABLE wiki etc**
-
 1. Jhan & Danny to update us on JaC progress
 
 **- In the process of moving cable types (canopy% etc) to top level in JULES**
