@@ -17,6 +17,7 @@ The CABLE committee meets approximately monthly, with formal meeting agendas and
 ### Meetings
 | 2nd June 2020 | [agenda](https://trac.nci.org.au/trac/cable/wiki/June2020) | [minutes](https://trac.nci.org.au/trac/cable/wiki/June2020Minutes) |
 | --- | --- | --- |
+| 5th May 2020 | [agenda](https://trac.nci.org.au/trac/cable/wiki/May2020) | [minutes](https://trac.nci.org.au/trac/cable/wiki/May2020Minutes) |
 | 3rd Apr 2020 | CANCELLED | |
 | 3rd Mar 2020 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Mar2020) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Mar2020Minutes) |
 | 4th Feb 2020 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Feb2020) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Feb2020Minutes) |
