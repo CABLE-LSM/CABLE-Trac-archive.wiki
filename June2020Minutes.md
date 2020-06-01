@@ -9,6 +9,8 @@ Email to include:
  * invitation to Webinar scheduled for week of 22nd June.
 
  * Trunk will be updated with t his new structure in August.
+ 
+ * Gauge community expectation/intentions in regard of an annual science meeting
 
 #### Discussion
 
@@ -20,9 +22,6 @@ Email to include:
 
 **Attempt to use proposed structure as test case within the next few weeks.**
 
-5. Was there a date for the annual science meeting?
-
-**3rd point in SPAM email to gauge community expectation/intentions in this regard **
 
 ** Tickets to be pushed in next month**
 
