@@ -20,7 +20,7 @@ Email to include:
 
 2. Gab & Martin to update us on Benchmarking progress
 
-**Attempt to use proposed structure as test case within the next few weeks.**
+ ** - Attempt to use proposed structure as test case within the next few weeks.**
 
 
 ** Tickets to be pushed in next month**
