@@ -1,4 +1,4 @@
-## Updates on actioned items from last meeting 
+## June 2020 Minutes 
 
 Agreed that first section and Gab's dot points to go into email:
  
