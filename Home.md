@@ -19,6 +19,8 @@
 
 **[Cable Committee](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)** 
 
+**[JAC Committee](https://trac.nci.org.au/trac/cable/wiki/JACCommittee)** 
+
 **[General CABLE information](https://trac.nci.org.au/trac/cable/wiki/GeneralCABLEinformation)**
 
 **[CABLE Science](https://trac.nci.org.au/trac/cable/wiki/CABLEScience)**
