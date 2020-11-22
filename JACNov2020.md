@@ -5,9 +5,9 @@ Ian:
 Danny:
 
 Jhan:
-```
+
  [Comparing CABLE-CABLE TO CABLE-JULES](https://accessdev.nci.org.au/p66/jxs599/HaC5.7/CABLE3-JULES_v_CABLE3-offline-Loobos/)
-```
+
 
 **Progress planned Updates:**
 
@@ -16,14 +16,13 @@ Ian:
 Danny:
 
 Jhan:
-```
+
 Following ["Comparing CABLE-CABLE TO CABLE-JULES"](https://accessdev.nci.org.au/p66/jxs599/HaC5.7/CABLE3-JULES_v_CABLE3-offline-Loobos/) have to update JAC side and CABLE "trunks".
 
 Need to get this into NCI trunk. 
 
 Need to update to JULES-5.9.
 
-```
 
 
 **Issues for discussion**
