@@ -17,6 +17,8 @@ The current CABLE committee are: Danny Eisenstein, Ian Harman and Jhan Srbinovsk
 
 Here is a [Google DOC](https://docs.google.com/document/d/1y6j1kXOGlLhGOyUZLe4fl_CYEwVAuGJx1v-I3eylPcQ/edit?ts=5f850de7) describing progress milestones.
 
+[Correspondence describing differences between HAC5.7 and JULES5.7](https://trac.nci.org.au/trac/cable/wiki/JACNov2020Correspondence) 
+
 ### Meetings
 | 24th Nov 2020 | [agenda](https://trac.nci.org.au/trac/cable/wiki/JACNov2020) | [minutes](https://trac.nci.org.au/trac/cable/wiki/JACNov2020Minutes) |
 | --- | --- | --- |
