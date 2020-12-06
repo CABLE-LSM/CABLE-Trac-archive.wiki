@@ -46,7 +46,8 @@ The community was challenged to break CABLE-3.0 back in July. This was long befo
 It is somewhat critical to implement a CABLE-3.0 trunk. Is it prohibitive to JAC that it isn't? Not entirely, however the realistic outcome of trying to maintain an ACCESS version of CABLE and a local version of CABLE would be shifting the problem we have now of updating to each new version of ACCESS 
 
 
+**Other business**
 
-  *
+  * New time for meetings
 
   *
