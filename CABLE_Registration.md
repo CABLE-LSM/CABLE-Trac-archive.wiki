@@ -10,7 +10,7 @@ To gain access to CABLE it is required that you join the CABLE project [at NCI](
  
 
 
-**New users to NCI** will first have to register at NCI by selecting "Sign up here" at [at NCI](https://my.nci.org.au/mancini/). 
+**New users to NCI** will first have to register at NCI by selecting "Sign up here" at [at NCI](https://my.nci.org.au/). 
 
         Following this, step by step instructions for joining the CABLE project are ** [here](https://trac.nci.org.au/trac/cable/wiki/CABLEregistration_nci)**.
 
