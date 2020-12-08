@@ -1,5 +1,6 @@
 ## CABLE Registrations
 
+[Admin procedure](https://trac.nci.org.au/trac/cable/wiki/jhan/AdminProcedure)
 
 [Summary of registrations to date](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
 
