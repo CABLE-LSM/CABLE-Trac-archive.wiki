@@ -6,8 +6,9 @@
     <tbody>
 
     <tr>  <th>Number</th>  <th>Date</th> <th>NCI ID</th> <th>Name</th>            <th>Institution</th>            <th>Country</th>   <th>Student</th>    <th>Comments</th>                 <th>CWS Ticket</th> </tr>
-<tr>  <th>1</th>     <th>04/02</th>  <th>sr2710</th> <th>Sami Rifai    </th>  <th>UNSW            </th>          <th>Australia </th> <th>Post-Doc</th>    <th></th>   <th>914</th>   </tr>
-<tr>  <th>2</th>     <th>17/02</th>  <th>yz5804</th> <th>Yahai Zhang   </th>  <th>Beijing Normal University</th> <th>China     </th> <th>Masters?</th>    <th></th>   <th>941</th>   </tr>
+<tr>  <th>1</th>     <th>04/02</th>  <th>sr2710</th> <th>Sami Rifai    </th>  <th>UNSW            </th>              <th>Australia </th> <th>Post-Doc</th>    <th></th>                                <th>914</th>   </tr>
+<tr>  <th>2</th>     <th>17/02</th>  <th>yz5804</th> <th>Yahai Zhang   </th>  <th>Beijing Normal University</th> <th>China     </th> <th>Masters?</th>    <th></th>                      <th>941</th>   </tr>
+<tr>  <th>3</th>     <th>09/12</th>  <th>jp6974</th> <th>Jonathan Page</th>  <th>UNSW</th>                      <th>Australia </th><th>                </th>    <th></th>                                <th>1551</th>   </tr>
 
     </tbody>
 </table>
