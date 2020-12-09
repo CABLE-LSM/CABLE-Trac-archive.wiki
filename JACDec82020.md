@@ -3,6 +3,7 @@
 Ian:
 
 Claire: I met with Danny to go over the handover information. We decided to try out Jhan's branch of the code JaC code ported to 5.9: JaC-5.9_draft1. We found nci_intel_loobos_gl4_cable test wasn't working for us. It was a problem of formatting in the rose-app-cable.conf file. This morning I successfully reformatted that file and got a successful test. But other tests are failing. There are still a few formatting issues to fix in the file (easy for me to do). 
+
 More important the metachecker test fails because normally we can't have cable_pftparm and jules_pftparm defined in the same job. Jhan is using jules_pftparm to define the LAI and canopy height. It will have to be moved to cable_pftparm. I'm pretty certain the trigger about using only one of the pftparm namelist was requested by UKMO. I'm happy to look into this.
 
 Jhan: MPI version of CABLE itself is fine at previously presented CABLE-3.0 vn. However, globally (GSWP2), we ran into a problem. This is no doubt due to the relatively infinite heterogeneity compared to running at single sites. Suspicion is that it is due to treatment on sites where it snows. (Although single site Hyytiala included snow precipitation - it was the most sensitive site tested and still worked, however GSWP2 intros many more sites of this variety that have varying configurations).
