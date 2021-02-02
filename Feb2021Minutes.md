@@ -20,6 +20,8 @@ Annette Hirch is assuming Claire's role in the LIS/WRF, CABLE application
                   - significant consequence of this is to abandon triggering of zenith angle to define sunlit regions
                   - finalised version expected within the week
 
+       * Claire to work on bringing LAI and canopy height from JULES implementation into CABLE parameter file
+
 2. Gab & Martin to update us on Benchmarking progress
 
   * Danny has left CMS completely leaving this benchmarking progress open for comment next month
