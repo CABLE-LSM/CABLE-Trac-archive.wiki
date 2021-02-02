@@ -3,6 +3,12 @@
 
 First meeting for 2021 
 
+Danny has left CMS completely leaving.
+
+Claire is taking up Danny's duties WRT to JAC
+
+Annette Hirch is assuming Claire's role in the LIS/WRF, CABLE application
+
 #### Discussion
 
 1. Jhan, Claire & Ian to update us on JaC progress
@@ -17,6 +23,7 @@ First meeting for 2021
 2. Gab & Martin to update us on Benchmarking progress
 
   * Danny has left CMS completely leaving this benchmarking progress open for comment next month
+ 
 
 3. Claire to update management of CABLE related data?
   
