@@ -18,7 +18,7 @@ To gain access to CABLE it is required that you join the CABLE project [at NCI](
 ```
 Note: In case your institution has not dealt with NCI before, you might get an error message of "unrecognized email domain" or something similar. 
 
-If that is the case, just state the problem in your email to cable_help@nf.nci.org.au. We will sort it out and inform you to try again.
+If that is the case, just state the problem in your email to cws_help@nci.org.au. We will sort it out and inform you to try again.
 ```
 
 
