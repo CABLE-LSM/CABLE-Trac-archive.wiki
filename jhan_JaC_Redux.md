@@ -35,5 +35,8 @@ It is almost expected that, in the first instance, this result will be ....erron
 
 *******[JaC_Redux Initialization](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlanInitialization)*******
 
+*******[Revision 7969 additional](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/r7969_aux)*******
+
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
 
