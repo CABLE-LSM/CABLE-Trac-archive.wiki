@@ -1,4 +1,6 @@
- # jules()
+ # jules.exe
+
+This is where it all starts. From within init() we call init_cable(). How much of the JULES initialisation actually needs to be called requires further investigation. For now, we are still doing most of it.
 
 The program starts at jules() when Jules.exe is executed:
 
