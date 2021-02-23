@@ -1,4 +1,4 @@
-# init()
+# init() - modifications
 
 call [init_cable(frac_surft)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_cable) (calls 4 other new routines AND uses data from 1)
 
