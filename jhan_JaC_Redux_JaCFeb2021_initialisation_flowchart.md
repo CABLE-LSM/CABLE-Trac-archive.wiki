@@ -1,17 +1,23 @@
-If CALLed subroutines appear at the first indent,
-
-`such as this` 
-
-then they CALL further subroutines and will subsequently appear as a headlined subroutine 
-
-If CALLed subroutines appear at the second indent,
-```
-such as this
-``` 
-then they do NOT call further subroutines.
+The program starts at jules() when Jules.exe is executed:
 
  # jules()
-` call init()`
+....
+
+....
+
+call [init()](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021subrinit)
+
+...
+...
+
+Do timestep=start,end
+
+  call control()
+
+End
+
+....
+
 
 # init()
 `call init_cable() `
