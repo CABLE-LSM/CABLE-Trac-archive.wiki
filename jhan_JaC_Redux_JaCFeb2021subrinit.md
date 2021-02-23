@@ -1,7 +1,10 @@
 # init()
-`call init_cable() `
 
-`CALL init_ancillaries( ..., progs_data%snow_surft, ...)`
+call [init_cable(frac_surft)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_cable)
+
+call [init_ancillaries( ..., progs_data%snow_surft, ...)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_ancillaries)
+
+`CALL `
 
 ```
 call init_cable_surface_types() [not shown here- reads namelist]
