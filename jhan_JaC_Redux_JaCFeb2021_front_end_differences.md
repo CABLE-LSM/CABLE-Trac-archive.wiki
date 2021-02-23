@@ -1,42 +1,21 @@
-# JULES-6.1 (WITH CABLE)
+# JULES-5.9 (WITH CABLE)
 
-## From Comparing HAC5.7 to Danny's 940
+## View Changes in JAC implementation onto of trunk@5.9+ 
 
-### i.e. trunk_5.6_Dannys_mergeHAC_dos VS dannyeisenberg/vn5.6_front-end/ src @@16693
+## Per directory:
+There are 3 brand new files here ONLY. These are too declare prognostics, declare and arrange reading of nameless to get CABLE surface types and to set some model grid constants for CABLE which can eventually be upgraded to namelist status.
 
-Where HAC-5.7 is working and verified JULES-5.6+CABLE+Danny's Ticket 940 branch in readiness for 5.7
+1. [io/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19325%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Fio&old=19297%40main%2Ftrunk%2Fsrc%2Fio)
 
-[Total raw diffs:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannysRawDiffs)
+At the initialisation stage some of the parameters/constants defined here are needed, however we have added the whole directory here in the aim of maximizing this submission. There are two files moved to a params/cable/ specific directory. "cable_types" in particular requires revision later on as this is not entirely appropriate.
 
-## src/ directory:
+2. [params/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19318%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Fparams&old=19138%40main%2Ftrunk%2Fsrc%2Fparams)
 
-```
-1. io/
-2. initialisation/
-3. util/
-4. params/
-5. control/
-6. science/
-7. science_cable/
-```
+3. [util/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19322%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Futil&old=19138%40main%2Ftrunk%2Fsrc%2Futil)
 
-## SAME as HAC
-```
-1. io/
-6. science/
-```
+4. [control/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19327%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Fcontrol&old=19311%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Fcontrol)
 
-## ONLY in HAC
-```
-7. science_cable/
-5. control/cable/
-```
-
-## From HAC
-```
-3. util/cable/ has versions that replace versions in 940.
-4. params/cable/ has versions of *constants that replace versions in 940.
-```
+5. [initialisation/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19327%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Finitialisation&old=19297%40main%2Ftrunk%2Fsrc%2Finitialisation)
 
 #### control/
 ```
