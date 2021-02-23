@@ -40,7 +40,7 @@ In general we avoided including the changes in here that are necessary to fully 
 5. [initialisation/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19327%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Finitialisation&old=19297%40main%2Ftrunk%2Fsrc%2Finitialisation)
 
 
-This is where A LOT of work is done. 
+This is where most of the new work is done. 
 
 Two files are removed. "allocate_cable_arrays" was not appropriate and replaced by several  more specific and comprehensive files. "init_cable_mod" has been moved out of the initialisation/standalone/ application directory, revised and put in the initialisation/cable directory.
 
