@@ -1,14 +1,23 @@
 ## CABLE in JULES (standalone)
 
 [initialisation flowchart](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/initialisation_flowchart)
+
+[Differences](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/front_end_differences)
+
  
-This is how things happen now. No doubt we can improve upon them down the track.
- 
+This is how things happen now. No doubt we can improve upon them down the track. 
+
+Consider this implementation in three stages. 
+
+ 1. Chages to the front end
+ 2. Chages moving through JULES to where CABLE is called
+ 3. Chages within CABLE - CABLE-3.0
+
 jules.F90
 ```
 PROGRAM jules 
 ```
-[CALL init](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/initialization)(....,......,                                    &
+**1.** [CALL init](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/initialization)(....,......,                                    &
                  , ainfo_data,                            &
                    ...,...)
 ```
@@ -22,10 +31,10 @@ DO    !  timestep
   ! Call the main model science routine
   !-----------------------------------------------------------------------------
 ```
-[ CALL control](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/Timestep_loop)(...,........,.....,)
+**3.** [ CALL control](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/Timestep_loop)(...,........,.....,)
 ```
 END  DO
 ```
 
 
-[CABLE Differences](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys)
+**1.** [CABLE Differences](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys)
