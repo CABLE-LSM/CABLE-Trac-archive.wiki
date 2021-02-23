@@ -44,7 +44,7 @@ This is where A LOT of work is done.
 
 Two files are removed. "allocate_cable_arrays" was not appropriate and replaced by several  more specific and comprehensive files. "init_cable_mod" has been moved out of the initialisation/standalone/ application directory, revised and put in the initialisation/cable directory.
 
-#### Six JULES files are edited
+Six JULES files are edited. Two are removed. ~25 are added.
 
 [This is where it all starts - init()](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/initialisation_flowchart)
 
