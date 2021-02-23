@@ -4,6 +4,15 @@ call [init_cable(frac_surft)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_R
 
 call [init_ancillaries( ..., progs_data%snow_surft, ...)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_ancillaries)
 
+call  [init_params()](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_params)
+
+```
+CALL allocate_soil_parameter_type(soil, mp)
+CALL allocate_veg_parameter_type(veg, mp)
+CALL init_cable_veg()
+CALL init_cable_soil()
+```
+
 `CALL `
 
 ```
@@ -28,11 +37,3 @@ CALL init_cable_runtime_options() [shown here- precursor to namelist dec]
 call init_active_tile_mask_cbl()
 ```
 
-### init_cable_params()
-
-```
-CALL allocate_soil_parameter_type(soil, mp)
-CALL allocate_veg_parameter_type(veg, mp)
-CALL init_cable_veg()
-CALL init_cable_soil()
-```
