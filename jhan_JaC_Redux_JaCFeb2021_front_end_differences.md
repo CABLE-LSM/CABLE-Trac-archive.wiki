@@ -4,7 +4,7 @@ The files that are added/changed here represent files that exist in the coupled/
 The params/ directory is common to offline CABLE and JAC.
 The coupled/util/ directory in CABLE-3 finds its way to both the util/cable and control/cable/util directories in  JAC, depending on how it is used within JAC, i.e. per tilmestep or at IO.
 
-## View Changes in JAC implementation onto of trunk@5.9+ 
+## View Changes in JAC implementation onto of trunk@6.0 
 
 ## Per directory:
  
