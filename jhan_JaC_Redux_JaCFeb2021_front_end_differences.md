@@ -1,4 +1,4 @@
-# JULES-5.9 (WITH CABLE)
+# JULES-6.0 (WITH CABLE)
 
 The files that are added/changed here represent files that exist in the coupled/ directory in CABLE-3.
 The params/ directory is common to offline CABLE and JAC.
@@ -7,8 +7,10 @@ The coupled/util/ directory in CABLE-3 finds its way to both the util/cable and 
 ## View Changes in JAC implementation onto of trunk@5.9+ 
 
 ## Per directory:
-
-1. [io/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19325%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC-5.9_draft3_MOSRS%2Fsrc%2Fio&old=19297%40main%2Ftrunk%2Fsrc%2Fio)
+ 
+0. [rose-stem/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19607%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC6.0_draft2%2Frose-stem&old=19532%40main%2Fbranches%2Fdev%2FShare%2FJAC6.0%2Frose-stem) config changes
+ 
+1. [io/](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=19667%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJAC6.0_draft2%2Fsrc%2Fio&old=19532%40main%2Fbranches%2Fdev%2FShare%2FJAC6.0%2Fsrc%2Fio)
 
 There are 3 brand new files here ONLY. These are too declare prognostics, declare and arrange reading of nameless to get CABLE surface types and to set some model grid constants for CABLE which can eventually be upgraded to namelist status.
 
