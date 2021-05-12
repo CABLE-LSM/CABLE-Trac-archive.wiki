@@ -2,7 +2,7 @@
 
 CSIRO employees:       29
 
-Total less  CSIRO employees:       151
+Total less  CSIRO employees:       152
 
 
 *Please Note: These numbers do not capture the likelihood of individuals moving on to other careers, especially students* 
@@ -15,7 +15,7 @@ Total less  CSIRO employees:       151
 
 [International: ](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredInstitutionsOS)                         58
 
-**Students:**                          57
+**Students:**                          58
 
 
 
