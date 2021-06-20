@@ -1,6 +1,6 @@
-**Total number of registered CABLE users:       179 **       
+**Total number of registered CABLE users:       181 **       
 
-CSIRO employees:       29
+CSIRO employees:       30
 
 Total less  CSIRO employees:       153
 
@@ -14,7 +14,7 @@ Total less  CSIRO employees:       153
 
 [International: ](https://trac.nci.org.au/trac/cable/wiki/jhan/RegisteredInstitutionsOS)                         58
 
-**Students:**                          58
+**Students:**                          59
 
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/CableRegistrations)
