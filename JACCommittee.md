@@ -33,4 +33,6 @@ Here is a [Google DOC](https://docs.google.com/document/d/1y6j1kXOGlLhGOyUZLe4fl
 If there are any issues you would like discussed by the committee, please contact 
 jhan.srbinovsky@csiro.au 
 
+[JAC Submission workflow](https://trac.nci.org.au/trac/cable/JACHandover)
+
 [Previous](https://trac.nci.org.au/trac/cable/wiki)
