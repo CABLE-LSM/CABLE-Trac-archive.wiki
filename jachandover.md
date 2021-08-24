@@ -1,8 +1,9 @@
 # JaC submission workflow
 
-Based on https://code.metoffice.gov.uk/trac/jules/wiki/WorkingPractices
+Based on [JULES Working Practices](https://code.metoffice.gov.uk/trac/jules/wiki/WorkingPractices)
 
-
+Also see 
+[JULES development tutorial](https://jules-lsm.github.io/tutorial/bg_info/tutorial_julesrose/jr_developer.html#fjrstem)
 
 1.              [Create a new ticket](https://trac.nci.org.au/trac/cable/wiki/jacstep1)
 2.             [Create a dev branch and develop code](https://trac.nci.org.au/trac/cable/wiki/jacstep2)
