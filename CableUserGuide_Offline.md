@@ -4,10 +4,35 @@
 In this section we discuss building and running CABLE offline for single-site and regional/global
 applications.
 
-We recommend the use of CABLE on UNIX/Linux platforms only. Building CABLE basically requires a
-Fortran compiler and a netcdf distribution. We recommend that you use Intel Fortran (at least version
-10.1.20). On *vayu* we use version 11.1.074. The earliest version of netcdf we have used successfully is
-version 3.6.3. In addition, use of the provided build script will require that a ksh interpreter is
+In principle, the only requirements for building and running CABLE are a
+Fortran compiler and a netcdf distribution. However, in reality it is rarely so simple as this makes it sound. 
+Whilst we have endeavoured to make CABLE as portable as possible, and indeed we have used CABLE on a 
+variety of platforms, our discussion here is limited to using CABLE on UNIX/Linux platforms only. Specifically, 
+we have tested CABLE on Gadi@NCI.
+
+We mostly use Intel Fortran. We have used gfortran on occasion as well. In principle, it shouldn't matter which 
+compiler you use, however we can't guarantee that building with other Fortran compilers will be error free. 
+
+CABLE (CABLE-3.0) has the directory structure:
+```
+science/
+util/
+params/
+offline/
+coupled/
+```
+
+All applications use `science/ util/ params/`. Offline applications also use `offline/`. In the `offline/` 
+directory a bash script `build3.sh` can be used as a template to build CABLE. In  `build3.sh` there is a 
+function `host_gadi` which is the appropriate configuration to build on gadi. The main section of this script
+(at the bottom) then directs the build through the function `host_gadi`.
+
+
+
+
+ 
+
+In addition, use of the provided build script will require that a ksh interpreter is
 installed. This will exist by default on all POSIX machines, unless you have a highly irregular setup.
 
 In principle, CABLE is not restricted to UNIX/Linux platforms. However, whilst we have built and run
