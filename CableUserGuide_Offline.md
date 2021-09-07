@@ -1,4 +1,3 @@
-
 # 3 CABLE: offline
 
 In this section we discuss building and running CABLE offline for single-site and regional/global
@@ -22,10 +21,8 @@ offline/
 coupled/
 ```
 
-All applications use `science/ util/ params/`. Offline applications also use `offline/`. In the `offline/` 
-directory a bash script `build3.sh` can be used as a template to build CABLE. In  `build3.sh` there is a 
-function `host_gadi` which is the appropriate configuration to build on gadi. The main section of this script
-(at the bottom) then directs the build through the function `host_gadi`.
+All applications use `science/ util/ params/`. Offline applications also use `offline/`. 
+
 
 
 
@@ -61,7 +58,11 @@ to modify the wrapper.
 
 ## 3.1 Building CABLE
 
-### 3.1.1 *build.ksh* and *Makefile_offline* for serial version of CABLE
+### 3.1.1 *build3.sh*, *Makefile*, *serial_cable* and ''Makefile_mpi' and  for serial version of CABLE
+In the `offline/` 
+directory a bash script `build3.sh` can be used as a template to build CABLE. In  `build3.sh` there is a 
+function `host_gadi` which is the appropriate configuration to build on gadi. The main section of this script
+(at the bottom) then directs the build through the function `host_gadi`.
 
 Having downloaded CABLE, go into the offline directory (*cd offline*/). Other than source code, this
 directory contains a Makefile (*Makefile_offline*), and an executable build script (*build.ksh*).
