@@ -23,34 +23,21 @@ coupled/
 
 All applications use `science/ util/ params/`. Offline applications also use `offline/`. 
 
+For single-site investigations, assuming you have a suitable restart file, CABLE usually executes a year of forcing data done in a matter of seconds/minutes (on a single processor). Even in the absence of a restart file, thus requiring spinup of the model, this usually doesn't take more than a few minutes. In this case a serial version of CABLE will suffice. 
 
-
-
-
- 
-
-In addition, use of the provided build script will require that a ksh interpreter is
-installed. This will exist by default on all POSIX machines, unless you have a highly irregular setup.
-
-In principle, CABLE is not restricted to UNIX/Linux platforms. However, whilst we have built and run
-CABLE on other platforms, it is generally not a straightforward endeavour. We should note however
-that we have only used open source, free compilers on other platforms. If you have a Fortran compiler,
-and Fortran netcdf libraries, then CABLE should work, provided you can interpret the Makefiles and
-shell scripts. If you use CABLE with a different compiler, libraries or platform, then expect to check the
-impact that different compiler options might have on the model.
-
-For single-site investigations, CABLE can be done within seconds using one single processor; the
-whole process including spinup would be finished within a minute usually (depending on the
-convergence threshold). Thus, a serial version of CABLE will suffice. For global (or regional) offline
+For global (or regional) offline
 runs, CABLE can still be run in serial mode (about 15 minutes/year for GSWP global run at 1x1 degree
-resolution), but would benefit from running on multiple processors to speed up the simulations (about
+resolution). 
+However, running on multiple processors speeds up the simulation considerably (about
 1 minute/year for GSWP global run).
+
+NB: These performance times are rather dated and require updating.
 
 Using the Open Message Passing Interface library (mpi), a wrapper has been developed so that it
 integrates with existing CABLE code. This mpi wrapper uses all the core code and serial offline code
 without modification, with the exception of the file *cable_driver.F90* which is replaced by
 *cable_mpimaster.F90* and *cable_mpiworker.F90*. The control file *cable_mpidrv.F90* calls the appropriate
-driver files in various CPUs and another file *cable_mpicommon.F90* contains supporting routines for
+driver files on various CPUs and another file *cable_mpicommon.F90* contains supporting routines for
 this mpi wrapper. Such a wrapper enables easy upgrading of the parallel CABLE code with future
 versions of CABLE. In case of model development requiring changes in *cable_driver.F90* and
 *cable_define_types.F90*, changes may be required for the mpi codes as well; otherwise, there is no need
