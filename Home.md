@@ -5,11 +5,11 @@
 
   * CABLE is distributed under an [open source license](https://trac.nci.org.au/trac/cable/browser/trunk/CSIRO_BSD_MIT_License_v2.0_CABLE.txt) however registration is required to access the code repository 
 
-### Quick Guides to using CABLE
+### Quick Guide to using CABLE
 
 [UberQuickGuide Assuming you have registered and are working on raijin at NCI: you might want to look at this Uber Quick Guide].
 
-[QuickGuide A more modest Quick Guide]. Further documentation exists in the [CABLE User Guide](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide).
+For a more detailed discussion of CABLE offline please see [this page](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/Offline) from the User Guide.
 
 
 #### More CABLE
