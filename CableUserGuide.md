@@ -3,14 +3,14 @@
 
 # User Guide for CABLE-3.0 (in prep)
 
- 1. [CableUserGuide/CBL3/Introduction INTRODUCTION]
- 1. [CableUserGuide/CBL3/Introduction/GettingCable GETTING CABLE]
-   1. [CableUserGuide/CBL3/Introduction/GettingCable/svn Using svn to download CABLE from the repository]
-   1. [CableUserGuide/CBL3/Introduction/GettingCable/Tools CABLE Tools]
- 1. [CableUserGuide/CBL3/Offline CABLE: offline]
-   1. [CableUserGuide/CBL3/Offline/Building Building CABLE]
-     1. [CableUserGuide/Offline/Building/serial *build.ksh* and *Makefile_offline* for serial version of CABLE]
-     1. [CableUserGuide/Offline/Building/mpi *build_mpi.ksh* and *Makefile_mpi* for parallel version of CABLE]
+ 1. [INTRODUCTION](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Introduction)
+ 1. [GETTING CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Introduction/GettingCable)
+   1. [Using svn to download CABLE from the repository](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Introduction/GettingCable/svn)
+   1. [CABLE Tools](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Introduction/GettingCable/Tools)
+ 1. [CABLE: offline](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline)
+   1. [Building CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building)
+     1. [*build.ksh* and *Makefile_offline* for serial version of CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/Offline/Building/serial)
+     1. [*build_mpi.ksh* and *Makefile_mpi* for parallel version of CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/Offline/Building/mpi)
 
 
 
