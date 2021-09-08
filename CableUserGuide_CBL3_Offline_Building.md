@@ -1,4 +1,4 @@
-# 3.1 Building CABLE
+# 3.1 Building offline CABLE
 
 In the `offline/` 
 directory a bash script `build3.sh` can be used as a template to build CABLE. In  `build3.sh` there is a 
