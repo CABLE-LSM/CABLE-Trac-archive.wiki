@@ -43,4 +43,4 @@ versions of CABLE. In case of model development requiring changes in *cable_driv
 *cable_define_types.F90*, changes may be required for the mpi codes as well; otherwise, there is no need
 to modify the wrapper.
 
-[Building Offline Model](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building) [Contents](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/)
+[Building Offline Model](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building)  ||  [Contents](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/)
