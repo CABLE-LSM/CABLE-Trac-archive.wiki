@@ -16,21 +16,19 @@ This "exchange" is of course dependent on particular characteristics of the patc
 simulation. In particular, characteristics of the vegetation cover and the underlying ground surface. 
 These characteristics are parametrised in CABLE and generally remain constant throughout the simulation.
 
+Altogether CABLE considers 17 distinct types of land cover, however two of these are generally unoccupied. Accounting for this, 
 CABLE considers 15 different types of land cover. Eleven of these are vegetation types (or Plant Functional 
-Type s[PFTs]). The remaining four are not vegetated. Altogether CABLE considers 17 types, however two of 
-these are generally unoccupied. A list of [ https://trac.nci.org.au/trac/cable/wiki/jhan/cable_surface_types CABLE surface types can be reviewed here].
+Types [PFTs]). The remaining four are not vegetated.  
 
-The characteristics of the soil and
+CABLE considers 9 different types of ground or soil. 
 
-vegetation in the regions it simulates are generally , and described
-are by CABLE's parameters. 
+In CABLE each land "patch" or "tile" must have it's soil type and vegetation type defined. A list of [ https://trac.nci.org.au/trac/cable/wiki/jhan/cable_surface_types CABLE surface types can be reviewed here].
 
-The characteristics of a  patch of land are described 
-
-
-Considering the simplest example of single patch of land, assuming characteristics of the land
-
-CABLE needs to be forced with meteorological conditions and, based on
+Having defined the soil and vegetation characteristics of the patch of land relevant to the 
+simulation, CABLE can be forced with meteorological conditions and compute the exchanges discussed above. 
+These meteorological conditions comprise of the downward radiation (short-wave and long-wave), the air 
+temperature and pressure at the defined inter-section of the atmosphere and land-surface
+based on
 these inputs, predicts fluxes (its outputs, e.g. latent heat flux, upward long-wave radiation, net
 ecosystem exchange of CO2, runoff or drainage through deep soil). 
 
