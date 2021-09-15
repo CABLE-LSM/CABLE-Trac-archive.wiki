@@ -11,6 +11,8 @@
    1. [Building CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building)
      1. [*build.ksh* and *Makefile_offline* for serial version of CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/Offline/Building/serial)
      1. [*build_mpi.ksh* and *Makefile_mpi* for parallel version of CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/Offline/Building/mpi)
+ 1. [Developers](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Developers)
+   1. [A Simple Example](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Introduction/CBL3/Developers/Simple)
 
 
 
