@@ -8,9 +8,9 @@ Branch:
 
 [@TRAC](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.19_paramsANDstructure_draft6_veginSoilin)
 
-With reference to changeset:
+With reference to changeset of the ticketed branch (inclusive of revisions covering branch from trunk to HEAD):
 
-[ changeset]
+[changeset](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21345%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.19_paramsANDstructure_draft6_veginSoilin&old=21295%40main%2Ftrunk)
 
 All of the files appearing in the changest appear here in an order that better suits documentation.
 
