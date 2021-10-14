@@ -1,7 +1,7 @@
 
-CABLE requires a set of parameters defining both PFT (eg and non-veg) and soil properties. This was previously implemented and available in the trunk. However, the way it was implemented did not facilitate initializing the vector representation of these parameters as required by CABLE. In the trunk implementation the parameters are defined in a namelist and read in in the files **init_pftparm_cable.inc, init_soilarm_cable.inc.**  The variables (members of type **vegin_type, soilin_type**) were defined in these *.inc files and as such were not available outside of this "module". Therefore they could not be used to map onto fields actually used by CABLE.
+CABLE requires a set of parameters defining both surface cover (veg and non-veg) and soil properties. This was previously implemented and available in the trunk. However, the way it was implemented did not facilitate initializing the vector representation of these parameters as required by CABLE. In the trunk implementation the parameters are defined in a namelist and read in in the files **init_pftparm_cable.inc, init_soilarm_cable.inc.**  The variables (members of type **vegin_type, soilin_type**) were defined in these *.inc files and as such were not available outside of this "module". Therefore they could not be used to map onto fields actually used by CABLE.
 
-We have rectified this by  declaring **vegin_type, soilin_type** in a separate and accessible module(s) (**soilin_cbl_pars_mod.F90, vegin_cbl_pars_mod.F90**) We have renamed/moved the .inc files to be more appropriate (**init_vegin_cable.inc, init_soilin_cable.inc**). 
+We have rectified this by  declaring **begin_type, soilin_type** in a separate and accessible module(s) (**soilin_cbl_pars_mod.F90, vegin_cbl_pars_mod.F90**) We have renamed/moved the .inc files to be more appropriate (**init_vegin_cable.inc, init_soilin_cable.inc**). 
 
 
 Branch:
