@@ -10,7 +10,7 @@ Branch:
 
 With reference to changeset:
 
-[changeset](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21342%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.19_paramsANDstructure_draft6_veginSoilin&old=21295%40main%2Ftrunk)
+[ changeset]
 
 All of the files appearing in the changest appear here in an order that better suits documentation.
 
@@ -48,6 +48,10 @@ branches/dev/jhansrbinovsky/vn6.19_paramsANDstructure_draft5/src/initialisation/
 And been modified to remove dimension parameters previossly and inconsistently USEd in declaring `vegin_type, soilin_type`. 
 ```
 branches/dev/jhansrbinovsky/vn6.19_paramsANDstructure_draft5/src/params/shared/cable_other_constants_mod.F90 (1 diff)
+```
+A trivial mod has been made here to accommodate a dimension name change
+```
+control/cable/shared/progs_cbl_vars_mod.F90
 ```
 
 Redundant file deleted.
