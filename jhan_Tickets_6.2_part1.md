@@ -37,4 +37,4 @@ src/initialisation/**cable**/prognostics/init_cable_progs.F90
 src/initialisation/**cable**/prognostics/read_cable_progs.F90
 
 
-[first draft of proposed submission](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/vn6.2_parameters_1) 
+[first draft of proposed submission](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.2_parameters_1) 
