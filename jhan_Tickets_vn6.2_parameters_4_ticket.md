@@ -1,7 +1,5 @@
 ## CABLE parameters and state vars
 
-We have been running CABLE via JULES in ACCESS variants since CMIP5, however this implementation might be most kindly described as a hacked implementation.  The aim of the JAC project is to formalize the "coupling" of CABLE into JULES, such that via the "lsm_id" switch, a user can easily toggle between CABLE or JULES. Of course it is not as simple as that, and a corresponding configuration has to also be set up (Of which we have an example in the existing loobos_gl4 rose stem test).
-
 CABLE requires different information to that which is available in JULES. These are:
 
 1. tiled soil and snow prognostics (aka prognostics variables)
