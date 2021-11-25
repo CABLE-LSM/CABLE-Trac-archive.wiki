@@ -4,28 +4,36 @@ CABLE requires different information to that which is available in JULES. These 
 
 1. tiled soil and snow prognostics (aka prognostics variables)
 2. some vegetation and soil type parameters (aka parameters)
-3. some variables that are required to be kept between pathways and timesteps (aka state variables)
+3. some variables that are required to be kept between pathways and timesteps (aka working variables)
 
-Consistent with NGMS, and following JULES methodology in this vein,  we construct *3 TYPEs containing the above variables. In a subsequent submission we aim to pick up these TYPEs at the top-level and pass them down to the surf_couple_layer.
+Consistent with NGMS, and following JULES methodology in this vein,  we construct *3 TYPEs containing the above variables. In a subsequent submission we aim to pick up two of these TYPEs at the top-level (prognostics and working) and pass them down to the surf_couple_layer. We assume that the parameters TYPE can be USEd at the surf_couple_* layer as the members of this TYPE are constant in time (albeit of vector length 17[corresponding to the number of PFTs used in CABLE]). 
 
-The prognostics were finalized and are part of the released JULES6.2.  The only change to this code is the renaming of a scalar dimension.  The "parameters" were partially implemented and part of the released version as far back as JULES5.7. We revise the parameters implementation and initialize the fields to be passed to CABLE. We implement a state variables TYPE here.
+The prognostics were finalized and are part of the released JULES6.2.  The only change to this code is the renaming of a scalar dimension(changeset linked below).  The "parameters" were partially implemented and part of the released version as far back as JULES5.7. We revise the parameters implementation to be passed to CABLE as a single TYPE. We implement a working variables TYPE here, which remains effectively empty for the time being. Subsequently we will pass this type to CABLE, and proceeded to add variables to it once have included the functioning CABLE model.
 
 The branch is at:
 
-[TRAC](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.2_parameters_4)
+[ TRAC]
 
-[svn](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/vn6.2_parameters_4)
+[ svn]
 
 
-There are 11 revisions from the trunk. Below are relevant subsets of those 11 revisions (presented in the format of from:to) and links to the changesets: 
+There are 9 revisions from the trunk. Below are relevant subsets of those 9 revisions and links to the changesets: 
 
-Changesets: [1:7](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21618%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4&old=21512%40main%2Ftrunk) simply rename and move files around not change any code. Except for allocate_cable_arrays, which could've been removed in its former state however now mirrors the functionality of its counterpart, allocate_jules_arrays.
+[Changeset 1](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21734%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21733%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) simply remove redundant files. 
 
-Changesets: [7:9](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21620%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4&old=21618%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4) implement the declaration/alloc/assign of parameters and state variables, following prognostics and the way JULES does it. Cable_fields_mod is updated to make these new fields available.
+[Changesets 2,3,4](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21737%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21734%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) simply rename and move files around not change any code. 
 
-Changes in [9:10](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21621%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4&old=21620%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4) are trivial renaming of the array dimension.
 
-Changesets: [10:11](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21622%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4&old=21621%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_4) contain the actual implementation of initializing parameters  and allocating  the "dangling" state vars.
+[Changeset 5](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21738%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21737%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) Update grid_constants to include constants to be USEd to define dimensions of CABLE arrays. Update progs_cbl to be consistent with these mods to grid_constants
+
+[Changeset 6](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21739%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21738%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) Construct parametrs TYPE to be USEd to send to CABLE
+
+[Changeset 7](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21740%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21739%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) Construct working TYPE to be USEd/passed to send to CABLE
+
+[Changeset 8](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21741%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21740%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) Updated to reflect additional TYPEs made available here
+
+[Changeset 9](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21742%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21741%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) Finally - mods to JULES files. These changes are updated to be consistent with name changes and files deleted in previos revisions here 
+
 
 
 
