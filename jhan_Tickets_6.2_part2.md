@@ -14,15 +14,15 @@ The branches are at:
 
 ### JULES
 
-[TRAC](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.2_)
+[TRAC](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.2_thread_1)
 
-[svn](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/vn6.2_)
+[svn](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/vn6.2_thread_1)
 
 ### UM
 
-[TRAC](https://code.metoffice.gov.uk/trac/um/browser/main/branches/dev/jhansrbinovsky/vn6.2_)
+[TRAC](https://code.metoffice.gov.uk/trac/um/browser/main/branches/dev/jhansrbinovsky/vn6.2_um_thread_1)
 
-[svn](https://code.metoffice.gov.uk/svn/um/main/branches/dev/jhansrbinovsky/vn6.2_)
+[svn](https://code.metoffice.gov.uk/svn/um/main/branches/dev/jhansrbinovsky/vn6.2_um_thread_1)
 
 
 For the UM there is only one revision from the trunk. For JULES, there is only 1 revisions after branching  from the trunk and merging Ticket# . Here are the changesets for:
