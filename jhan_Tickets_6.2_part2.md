@@ -22,6 +22,6 @@ The branches are at:
 
 For the UM there is only one revision from the trunk. For JULES, there is only 1 revisions after branching  from the trunk and merging Ticket# . Here are the changesets for:
 
- [UM](https://code.metoffice.gov.uk/trac/um/changeset?reponame=&new=104721%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_um_thread_1&old=104517%40main%2Ftrunk). 
+[UM](https://code.metoffice.gov.uk/trac/um/changeset?reponame=&new=104721%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_um_thread_1&old=104517%40main%2Ftrunk). 
 
-[ https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21745%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_thread_1&old=21744%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_thread_1JULES].
+[JULES](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21745%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_thread_1&old=21744%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_thread_1).
