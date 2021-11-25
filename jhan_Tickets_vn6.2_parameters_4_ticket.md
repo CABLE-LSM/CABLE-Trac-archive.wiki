@@ -1,4 +1,4 @@
-## CABLE parameters and state vars
+## CABLE parameters and working vars
 
 CABLE requires different information to that which is available in JULES. These are:
 
