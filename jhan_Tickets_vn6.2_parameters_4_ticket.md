@@ -12,9 +12,9 @@ The prognostics were finalized and are part of the released JULES6.2.  The only 
 
 The branch is at:
 
-[ TRAC]
+[TRAC](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.2_parameters_Penultimate)
 
-[ svn]
+[svn](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/vn6.2_parameters_Penultimate)
 
 
 There are 9 revisions from the trunk. Below are relevant subsets of those 9 revisions and links to the changesets: 
