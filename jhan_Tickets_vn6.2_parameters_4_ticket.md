@@ -17,7 +17,7 @@ The branch is at:
 [svn](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/jhansrbinovsky/vn6.2_parameters_Penultimate)
 
 
-There are 9 revisions from the trunk. Below are relevant subsets of those 9 revisions and links to the changesets: 
+There are 9 revisions from the trunk. Below are changesets covering those 9 revisions and brief descriptions: 
 
 [Changeset 1](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=21734%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate&old=21733%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2Fvn6.2_parameters_Penultimate) simply remove redundant files. 
 
