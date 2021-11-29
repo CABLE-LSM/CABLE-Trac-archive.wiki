@@ -15,8 +15,9 @@ The CABLE committee meets approximately monthly, with formal meeting agendas and
 [The current CABLE committee are:](https://trac.nci.org.au/trac/cable/wiki/CableMembers)
 
 ### Meetings
-| 7th Sep 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Sep2021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Sep2021Minutes) |
+| 7th Dec 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Dec2021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Dec2021Minutes) |
 | --- | --- | --- |
+| 7th Sep 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Sep2021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Sep2021Minutes) |
 | 3rd Aug 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/Aug2021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/Aug2021Minutes) |
 | 4th May 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/May2021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/May2021Minutes) |
 | 6th Apr 2021 | [Cancelled: Easter holidays](https://trac.nci.org.au/trac/cable/wiki/Apr2021) |
