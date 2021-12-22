@@ -297,6 +297,7 @@ reason.
 Notes(Shaoxiu Ma 4/12/2015): The output variable (SNOW MEAN DENSITY ON TILES) in ACCESS1.4 was moved to section:3, item:831 from section:3,171 in ACCESS1.3. 
 For more details,Please check this file "~access/umui_jobs/userstash/access1.4/cable_800_new.stash".  
 
+Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given that, on the face of it, these appear to represent the same quantity (one on tiles, the other on grid cells) and might lead to some confusion 
 
 ```
 #!html
