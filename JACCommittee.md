@@ -20,8 +20,9 @@ Here is a [Google DOC](https://docs.google.com/document/d/1y6j1kXOGlLhGOyUZLe4fl
 [Correspondence describing differences between HAC5.7 and JULES5.7](https://trac.nci.org.au/trac/cable/wiki/JACNov2020Correspondence) 
 
 ### Meetings
-| 13th Oct 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/JACOct132021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/JACOct132021Minutes) |
+| 9th Feb 2022 | [agenda](https://trac.nci.org.au/trac/cable/wiki/JACFeb092022) | [minutes](https://trac.nci.org.au/trac/cable/wiki/JACFeb092022Minutes) |
 | --- | --- | --- |
+| 13th Oct 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/JACOct132021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/JACOct132021Minutes) |
 | 24th Mar 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/JACMar242021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/JACMar242021Minutes) |
 | 10th Feb -24th Mar 2021 | meetings were held just not documented in this fashion |
 | 10th Feb 2021 | [agenda](https://trac.nci.org.au/trac/cable/wiki/JACFeb102021) | [minutes](https://trac.nci.org.au/trac/cable/wiki/JACFeb102021Minutes) |
