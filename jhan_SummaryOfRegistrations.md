@@ -1,8 +1,8 @@
-**Total number of registered CABLE users:       187 **       
+**Total number of registered CABLE users:       188 **       
 
 CSIRO employees:       30
 
-Total less  CSIRO employees:       157
+Total less  CSIRO employees:       158
 
 *Please Note: These numbers do not capture the likelihood of individuals moving on to other careers, especially students* 
 
