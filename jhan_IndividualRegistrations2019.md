@@ -9,6 +9,7 @@
 
 <tr>  <th>1</th>     <th>24/01</th>  <th>ad9701</th> <th>Anjana Devanand  </th>  <th>UNSW</th>          <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2322           </th>   </tr>
 <tr>  <th>2</th>     <th>01/02</th>  <th>rk4417</th> <th>Ramzi Kutteh</th>           <th>UNSW</th>          <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2341            </th>   </tr>
+<tr>  <th>3</th>     <th>11/02</th>  <th>bz2575</th> <th>Bo Zhong</th>  <th>Wuhan University</th>      <th>China.         </th> <th>        </th>    <th>       </th>   <th>2360            </th>   </tr>
 
 ```
 
