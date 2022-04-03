@@ -7,9 +7,10 @@
 
     <tr>  <th>Number</th>  <th>Date</th> <th>NCI ID</th> <th>Name</th>            <th>Institution</th>            <th>Country</th>   <th>Student</th>    <th>Comments</th>                 <th>CWS Ticket</th> </tr>
 
-<tr>  <th>1</th>     <th>24/01</th>  <th>ad9701</th> <th>Anjana Devanand  </th>  <th>UNSW</th>          <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2322           </th>   </tr>
-<tr>  <th>2</th>     <th>01/02</th>  <th>rk4417</th> <th>Ramzi Kutteh</th>           <th>UNSW</th>          <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2341            </th>   </tr>
-<tr>  <th>3</th>     <th>11/02</th>  <th>bz2575</th> <th>Bo Zhong</th>  <th>Wuhan University</th>      <th>China.         </th> <th>        </th>    <th>       </th>   <th>2360            </th>   </tr>
+<tr>  <th> 1</th>     <th>24/01</th>  <th>ad9701</th> <th>Anjana Devanand  </th>  <th>UNSW                    </th>     <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2322           </th>   </tr>
+<tr>  <th> 2</th>     <th>01/02</th>  <th>rk4417</th> <th>Ramzi Kutteh.  </th>         <th>UNSW                   </th>     <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2341            </th>   </tr>
+<tr>  <th> 3</th>     <th>11/02</th>  <th>bz2575</th> <th>Bo Zhong.       </th>         <th>Wuhan University</th>      <th>China.         </th> <th>        </th>    <th>       </th>   <th>2360            </th>   </tr>
+<tr>  <th> 4</th>     <th>04/04</th> <th>ars599</th> <th>Arnold Sullivan</th>        <th>CSIRO                   </th>      <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2360            </th>   </tr>
 
 ```
 
