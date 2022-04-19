@@ -22,7 +22,7 @@ Types [PFTs]). The remaining four are not vegetated.
 
 CABLE considers 9 different types of ground or soil. 
 
-In CABLE each land "patch" or "tile" must have it's soil type and vegetation type defined. A list of [ https://trac.nci.org.au/trac/cable/wiki/jhan/cable_surface_types CABLE surface types can be reviewed here].
+In CABLE each land "patch" or "tile" must have it's soil type and vegetation type defined. A list of [CABLE surface types can be reviewed here](https://trac.nci.org.au/trac/cable/wiki/jhan/cable_surface_types).
 
 Having defined the soil and vegetation characteristics of the patch of land relevant to the 
 simulation, CABLE can be forced with meteorological conditions and compute the exchanges discussed above. 
