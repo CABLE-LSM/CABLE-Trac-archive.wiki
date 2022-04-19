@@ -1,16 +1,20 @@
 # Uber Quick Guide
 
+1. Checkout the source code:
+```
+svn checkout https://trac.nci.org.au/svn/cable/trunk MyCABLE
+cd MyCABLE
+```
 
-  1. svn checkout https://trac.nci.org.au/svn/cable/trunk MyCABLE
-  2. cd MyCABLE
+2. Build a serial version of CABLE
+```
+./build3.sh
+```
 
-To produce a serial version of CABLE
-
-  3. ./build3.sh
-
-To execute this serial version of CABLE
-
-  4. ./cable
+3. Execute this serial version of CABLE
+```
+./cable
+```
 
 The CABLE executable (./cable) is configured via the namelist cable.nml. By default the provided cable.nml points to 4-year meteorological forcing from the [Tumbarumba](http://sites.fluxdata.org/AU-Tum/) fluxnet site. NB: spinning up the model has been switched off in cable.nml (spinup=.FALSE.)
 
