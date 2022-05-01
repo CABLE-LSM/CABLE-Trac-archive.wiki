@@ -12,7 +12,7 @@ If you have any comments on these documents, especially any ideas for improving 
 The following scientific literature is of fundamental relevance to CABLE
 
  * [Kowalczyk et al., CMAR tech report, 2006.](http://www.cmar.csiro.au/e-print/open/kowalczykea_2006a.pdf)
- * [Wang et al., JGR, 2011](http://www.agu.org/pubs/crossref/2011/2010JG001385.shtml), Appendix describes CABLE
+ * [Wang et al., JGR, 2011](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2010JG001385), Appendix describes CABLE
  * [Wang et al., BG, 2010](http://www.biogeosciences.net/7/2261/2010/) describes the biogeochemical module, CASA-CNP.
 
 and other documents/resources
