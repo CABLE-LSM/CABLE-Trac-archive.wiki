@@ -3,7 +3,7 @@
 
 **[CABLE Registration](https://trac.nci.org.au/trac/cable/wiki/CABLE_Registration)** for New Users
 
-  * CABLE is distributed under an [open source license](https://trac.nci.org.au/trac/cable/browser/trunk/CSIRO_BSD_MIT_License_v2.0_CABLE.txt) however registration is required to access the code repository 
+  * CABLE is distributed under an [open source license](https://trac.nci.org.au/trac/cable/browser/tags/CABLE-2.3.4/CSIRO_BSD_MIT_License_v2.0_CABLE.txt) however registration is required to access the code repository 
 
 ### Quick Guide to using CABLE
 
