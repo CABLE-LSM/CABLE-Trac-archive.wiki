@@ -3,7 +3,7 @@
 1. Checkout the source code:
 ```
 svn checkout https://trac.nci.org.au/svn/cable/trunk MyCABLE
-cd MyCABLE
+cd MyCABLE/offline
 ```
 
 2. Build a serial version of CABLE
