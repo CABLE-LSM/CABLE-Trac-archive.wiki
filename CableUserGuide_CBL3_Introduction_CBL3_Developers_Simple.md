@@ -30,9 +30,9 @@ svn checkout $SVN_CABLE_Tickets/302
 ```
 
 ### 4. Get the branch URL and add that to your ticket
-[[
+```
 cd 302/
-]}
+```
 ```
 svn info
 ```
