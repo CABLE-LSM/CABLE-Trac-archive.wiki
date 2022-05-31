@@ -523,8 +523,8 @@ Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given 
 1: If namelist variable LEAF_RESPIRATION=’on’ only canopy%fpn is written into the GPP
 variables
 
-== ACCESS1.5 STASH variables
-The previous table is for older version of ACCESS. ACCESS1.5 has some tile-based variables listed as UNKNOWN VARIABLE in the NetCDF output. These are section 3 items 8?? and contain the new CASA-CNP variables, among other things. They are listed here for future reference.
+== ACCESS-ESM1.5 STASH variables
+The previous table is for older version of ACCESS. ACCESS-ESM1.5 has some tile-based variables listed as UNKNOWN VARIABLE in the NetCDF output. These are section 3 items 8?? and contain the new CASA-CNP variables, among other things. They are listed here for future reference.
 ```
 #!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
