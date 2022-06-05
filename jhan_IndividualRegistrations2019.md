@@ -12,7 +12,7 @@
 <tr>  <th> 3</th>     <th>11/02</th>  <th>bz2575</th> <th>Bo Zhong.       </th>         <th>Wuhan University</th>      <th>China.         </th> <th>        </th>    <th>       </th>   <th>2360            </th>   </tr>
 <tr>  <th> 4</th>     <th>04/04</th> <th>ars599</th> <th>Arnold Sullivan</th>        <th>CSIRO                   </th>      <th>Australia     </th> <th>        </th>    <th>       </th>   <th>2442            </th>   </tr>
 <tr>  <th> 5</th>     <th>01/04</th> <th>ars599</th> <th>Tammas Laughran</th>   <th>CSIRO                   </th>      <th>Australia     </th> <th>        </th>    <th>Post Doc   </th>   <th>2442            </th>   </tr>
-<tr>  <th> 6</th>     <th>25/05</th> <th>dh7190</th> <th>Drew Holzworth</th>        <th>CSIRO                   </th>      <th>Australia     </th> <th>        </th>    <th>                    </th><th>2536            </th>   </tr>
+<tr>  <th> 6</th>     <th>25/05</th> <th>dh7190</th> <th>Drew Holzworth</th>      <th>Uni of Western Sydney</th><th>Australia     </th> <th>        </th>    <th>                    </th><th>2536            </th>   </tr>
 <tr>  <th> 7</th>     <th>06/06</th> <th>lw9370</th> <th>Lingfei Wang.  </th>        <th>UNSW                    </th>      <th>Australia     </th> <th>        </th>    <th>PhD       </th>   <th>2552            </th>   </tr>
 
 ```
