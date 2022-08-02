@@ -3,7 +3,7 @@
 
 **[CABLE Registration](https://trac.nci.org.au/trac/cable/wiki/CABLE_Registration)** for New Users
 
-  * CABLE is distributed under an [open source license](https://trac.nci.org.au/trac/cable/license) however registration is required to access the code repository 
+  * CABLE is distributed under an [open source license](https://trac.nci.org.au/trac/cable/wiki/license) however registration is required to access the code repository 
 
 ### Quick Guide to using CABLE
 
