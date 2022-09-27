@@ -15,6 +15,7 @@
 <tr>  <th> 6</th>     <th>25/05</th> <th>dh7190</th> <th>Drew Holzworth</th>      <th>Uni of Western Sydney</th><th>Australia     </th> <th>        </th>    <th>                    </th><th>2536            </th>   </tr>
 <tr>  <th> 7</th>     <th>06/06</th> <th>lw9370</th> <th>Lingfei Wang  </th>        <th>UNSW                    </th>      <th>Australia     </th> <th>        </th>    <th>PhD       </th>   <th>2552            </th>   </tr>
 <tr>  <th> 8</th>     <th>03/08</th> <th>lw9370</th> <th>Yi Liu               </th>        <th>Overseas University</th>   <th>China          </th> <th>        </th>    <th>              </th>   <th>2625            </th>   </tr>
+<tr>  <th> 9</th>     <th>28/09</th> <th>yg9225</th> <th>Yuanyi Gao      </th>        <th>Overseas University</th>   <th>China          </th> <th>        </th>    <th>              </th>   <th>2701            </th>   </tr>
 
 ```
 
