@@ -7,7 +7,8 @@
 
     <tr>  <th>Number</th>  <th>Date</th> <th>NCI ID</th> <th>Name</th>            <th>Institution</th>            <th>Country</th>   <th>Student</th>    <th>Comments</th>                 <th>CWS Ticket</th> </tr>
 
-<tr>  <th> 1</th>     <th>03/02</th> <th>lz3286</th> <th>Litian Zhu               </th>        <th>Nandiang Information Science and Technology</th>   <th>China          </th> <th>        </th>    <th>              </th>   <th>2829            </th>   </tr>
+<tr>  <th> 1</th>     <th>03/02</th> <th>lz3286</th> <th>Litian Zhu       </th>   <th>Nandiang Info. Sci. & Tech.</th>   <th>China   </th> <th>    </th>    <th>      </th>   <th>2829  </tr>           
+<tr>  <th> 2</th>     <th>20/02</th> <th>a19843</th> <th>Antony Liu     </th>   <th>Sun-Yat_Sen University      </th>   <th>China   </th> <th>    </th>    <th>      </th>   <th>2850  </th>            
 
 ```
 
