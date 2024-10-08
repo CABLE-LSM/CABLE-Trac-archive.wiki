@@ -1,6 +1,6 @@
-# ﻿Cable Minutes -  July 2019  - [and this link to corresponding Agenda](https://trac.nci.org.au/trac/cable/wiki/July2019)
+# ﻿Cable Minutes -  July 2019  - [[and this link to corresponding Agenda|July2019]]
 
-[Previous meeting](https://trac.nci.org.au/trac/cable/wiki/May2019)
+[[Previous meeting|May2019]]
 
 Apologies: Jhan Srbinovsky
 
@@ -48,4 +48,4 @@ Martin has created a branch with this in and tested it and found no difference. 
 
 
  
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
+[[Previous|CableMinutes]]

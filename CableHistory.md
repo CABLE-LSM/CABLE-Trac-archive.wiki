@@ -11,7 +11,7 @@ Release date 01/05/19, tagged from version of CABLE used in ACCESS-CM2.
  * This version of CABLE originated from the trunk @ [3939].
  * Development of CABLE in the interim took place in the [UK Met Office Science Repository (MOSRS)](https://code.metoffice.gov.uk/svn/jules/main/branches/dev/Share/vn10.6_CABLE)
  * Periodically developments were ported back to [this local branch](https://trac.nci.org.au/trac/cable/log/branches/Share/CMIP6-MOSRS)
- *[A list of CABLE Tickets](https://trac.nci.org.au/trac/cable/wiki/CMIP6Tickets) included in this branch and tagged version.
+ *[[A list of CABLE Tickets|CMIP6Tickets]] included in this branch and tagged version.
  * Apart from the reasonable chance that this linked list may suffer incompleteness, the CM2 version of CABLE experienced significant and rigorous development over a period of two years.
 
 

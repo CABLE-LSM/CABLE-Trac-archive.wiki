@@ -1,6 +1,6 @@
-# ﻿Cable Agenda - 2nd April 2019  - [and this link to corresponding Minutes](https://trac.nci.org.au/trac/cable/wiki/April2019Minutes)
+# ﻿Cable Agenda - 2nd April 2019  - [[and this link to corresponding Minutes|April2019Minutes]]
 
-[Previous meeting](https://trac.nci.org.au/trac/cable/wiki/March2019)
+[[Previous meeting|March2019]]
 
 
 1. Tickets list below.
@@ -49,4 +49,4 @@
   * problems in C4 simulations (#140)
 
  
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
+[[Previous|CableMinutes]]

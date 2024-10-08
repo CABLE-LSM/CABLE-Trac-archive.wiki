@@ -45,4 +45,4 @@ Ticket #218 is about the C3/C4 split in the canopy code. Martin has created a br
 Ying-Ping agreed with Martin that the existing code was fine, this ticket can be closed. Action: **Jhan**
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)
+[[Previous|CableCommittee]]

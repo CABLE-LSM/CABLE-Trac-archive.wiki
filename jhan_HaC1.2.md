@@ -48,4 +48,4 @@ cable_radiation*  - PACKS passed vars
 
 
 
-[HaC](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
+[[HaC|jhHaC]]

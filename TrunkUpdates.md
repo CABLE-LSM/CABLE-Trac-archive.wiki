@@ -10,7 +10,7 @@ Your changes will need to be approved by the CABLE committee (CableCommittee). S
  * Benchmarking results should be described briefly. For ACCESS runs, include the UMUI job code (and do not reuse this for another simulation).
  * Any appropriate technical documentation, user guide modifications or more detailed benchmarking results should be attached.
 
-For more information, see section 4 of the [Guidelines for CABLE users and developers](https://trac.nci.org.au/trac/cable/wiki/DevelopmentGuidelines).
+For more information, see section 4 of the [[Guidelines for CABLE users and developers|DevelopmentGuidelines]].
 
 ## What do CABLE version numbers mean?
 

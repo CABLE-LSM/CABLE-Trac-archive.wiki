@@ -6,9 +6,9 @@
 
  * Following user feedback via CWShelp, at the entrance to the CABLE Wiki:
 
-      [A "quick guide" ](https://trac.nci.org.au/trac/cable/wiki/QuickGuide) 
+      [[A "quick guide" |QuickGuide]] 
 
-      [and also a VERY quick guide.](https://trac.nci.org.au/trac/cable/wiki/UberQuickGuide) 
+      [[and also a VERY quick guide.|UberQuickGuide]] 
 
 #### Pushed to trunk
 
@@ -66,4 +66,4 @@ Part iii. JULES-5.6 will include a revised and much simplified pathway which we 
 -----------------------------------------------------------------------
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)
+[[Previous|CableCommittee]]

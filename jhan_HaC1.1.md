@@ -1,6 +1,6 @@
 ## HaC version 1.1
 
-First we note that [the variables actually required at the radiation call](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway_1) have been overstated in previous implementations.
+First we note that [[the variables actually required at the radiation call|JaC_radiation_pathway_1]] have been overstated in previous implementations.
 
   * We first remove these superfluous variables from our calls.  
   * We separate the albedo, radiation subroutines and files into seperate modules so we can exclusively use these on the radiation call. 
@@ -35,4 +35,4 @@ Bitwise reproducability will be compromised in version 1.3.
 [[HaC version 1.0|jhan_HaC1.0]]
 
 
-[HaC](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
+[[HaC|jhHaC]]

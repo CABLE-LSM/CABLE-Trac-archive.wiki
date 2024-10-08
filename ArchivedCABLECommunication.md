@@ -1,3 +1,3 @@
-[2017 and older](https://trac.nci.org.au/trac/cable/wiki/VeryOldNewsLetters)
+[[2017 and older|VeryOldNewsLetters]]
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CABLECommunication)
+[[Previous|CABLECommunication]]

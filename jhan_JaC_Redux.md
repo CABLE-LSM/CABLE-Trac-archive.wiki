@@ -1,6 +1,6 @@
 # JaC Redux
 
-[First read about JaC in general](https://trac.nci.org.au/trac/cable/wiki/jhJaC) - This is the previous page added that is "public". This one is "private".
+[[First read about JaC in general|jhJaC]] - This is the previous page added that is "public". This one is "private".
 
 A revised strategy has been embarked upon to progress JaC. The ACCESS-CM2 version of CABLE has been ported to JULES 5.3. 
 In general changes are made on two fronts to allow CABLE to be run as the Land-Surface Model [LSM]. 
@@ -8,7 +8,7 @@ These are changes to the rose-cylc suite and changes to the source code.
 In the first instance we are concerned with running CABLE through JULES standalone [SA] at the single flux site of Point Loobos.
 
 ##  HaC 
-[HaC link here:](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
+[[HaC link here:|jhHaC]]
 
 
 

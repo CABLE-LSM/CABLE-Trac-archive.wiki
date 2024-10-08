@@ -92,4 +92,4 @@ Potential dates:
 
 ** Jhan to draft document for distribution amongst committee members outlining proposed new structure (motivation/ramifications/etc). Following consultation this "proposal" will be distributed amongst CABLE community **
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)
+[[Previous|CableCommittee]]

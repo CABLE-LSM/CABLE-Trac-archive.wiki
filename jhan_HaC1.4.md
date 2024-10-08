@@ -33,4 +33,4 @@ The "radiation" pathway through CABLE begins with the call to
 So to get [[alb_surft|jhan_alb_surft]], alb_tile it is called in CABLE, we UNPACK from the calculated variables  describing the effective surface reflectance, **EffSurfRefl_beam(dif)** (formerly known as rad%reffdf and rad%reffbm).
  
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
+[[Previous|jhHaC]]

@@ -17,7 +17,7 @@ Archived at July 2020
 
 ========================================
 
-[JaC](https://trac.nci.org.au/trac/cable/wiki/jhJaC)
+[[JaC|jhJaC]]
 
 [[JaC_Redux|jhan_JaC_Redux]]
 
@@ -25,4 +25,4 @@ Archived at July 2020
 
 [[Flow|jhan_Flow]]
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhJaCHead)
+[[Previous|jhJaCHead]]

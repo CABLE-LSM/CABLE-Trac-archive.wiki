@@ -8,9 +8,9 @@
 
 ----
 
-**[CABLE Registration](https://trac.nci.org.au/trac/cable/wiki/CABLE_Registration)** for New Users
+**[[CABLE Registration|CABLE_Registration]]** for New Users
 
-  * CABLE is distributed under an [open source license](https://trac.nci.org.au/trac/cable/wiki/license) however registration is required to access the code repository 
+  * CABLE is distributed under an [[open source license|license]] however registration is required to access the code repository 
 
 ### Quick Guide to using CABLE
 
@@ -22,19 +22,19 @@ For a more detailed discussion of CABLE offline please see [[this page|CableUser
 #### More CABLE
 
 
-**[ CABLE Users & Developers](https://trac.nci.org.au/trac/cable/wiki/CABLE_UsersAndDevelopers)**
+**[[ CABLE Users & Developers|CABLE_UsersAndDevelopers]]**
 
-**[Cable Committee](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)** 
+**[[Cable Committee|CableCommittee]]** 
 
-**[JAC Committee](https://trac.nci.org.au/trac/cable/wiki/JACCommittee)** 
+**[[JAC Committee|JACCommittee]]** 
 
-**[General CABLE information](https://trac.nci.org.au/trac/cable/wiki/GeneralCABLEinformation)**
+**[[General CABLE information|GeneralCABLEinformation]]**
 
-**[CABLE Science](https://trac.nci.org.au/trac/cable/wiki/CABLEScience)**
+**[[CABLE Science|CABLEScience]]**
 
-**[CABLE Communication & Management](https://trac.nci.org.au/trac/cable/wiki/CABLECommunication)**
+**[[CABLE Communication & Management|CABLECommunication]]**
 
-**[Other potentially useful information](https://trac.nci.org.au/trac/cable/wiki/OtherInformation)**
+**[[Other potentially useful information|OtherInformation]]**
 
 
 Enable full functionality of these trac pages by logging in with your NCI ident and password. Trac login is at the top right of this page.

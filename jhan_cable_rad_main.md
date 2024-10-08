@@ -13,4 +13,4 @@ In addition, init_radiation() and albedo() share several variables previously de
 init_radiation() also computes the beam fraction of SW radiation in NIR and VIS bands. This calculation however is not necessary at this stage of the model, i.e. in the radiation/albedo pathway.
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/HaC1.4)
+[[Previous|HaC1.4]]

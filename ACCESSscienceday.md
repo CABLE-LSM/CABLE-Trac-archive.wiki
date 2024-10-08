@@ -1,7 +1,7 @@
 # ACCESS Science Day 2 
 
 This may be better viewed 
-[here](https://trac.nci.org.au/trac/cable/wiki/ACCESSscienceday)
+[[here|ACCESSscienceday]]
 
 An ACCESS science day is being planned for 24th May, 2019 (9.30am-4.00pm), open to anyone who works with or is interested in the Australian Community Climate and Earth System Simulator (ACCESS). The aim is to share current work with ACCESS and both science and technical presentations are welcome. To allow for maximum participation, presentations will be short (10 minutes, maximum 5 slides).
  

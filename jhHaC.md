@@ -17,7 +17,7 @@ However, there were complications, at which point it was decided to proceed with
 The complications arose on the implicit call and could be revisited later when we get to that stage.
 
 Our idea for now is that although the "output" *may* not be 100% physically correct, HaC1.0 still allows us progress JaC submissions.
-In our current implementations of CABLE in all ACCESS (JULES)variants, we [skip the radiiation call on the first timestep](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway).
+In our current implementations of CABLE in all ACCESS (JULES)variants, we [[skip the radiiation call on the first timestep|JaC_radiation_pathway]].
 Ultimately we want to be able to call cable in the radiation pathway on the first timestep.
 The obstacle to this, in short, is that some properties of the surface which are needed, are not defined until the explicit pathway is activated. 
   
@@ -50,7 +50,7 @@ We make use of a variable
 
 [[RestructureAlbedoPlan|jhan_HaC1.2_RestructureAlbedoPlan]]
 
-[HaC version X (Template)](https://trac.nci.org.au/trac/cable/wiki/jhHaCX) 
+[[HaC version X (Template)|jhHaCX]] 
 
 
 

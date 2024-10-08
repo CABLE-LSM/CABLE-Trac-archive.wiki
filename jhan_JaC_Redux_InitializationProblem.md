@@ -8,6 +8,6 @@ However, running CABLE (through JULES) this is not the case.
 
 Excluding any other possibilities, this will not be the case as we avoid calling the radiation on the first timestep.
 
-See [here](https://trac.nci.org.au/trac/cable/wiki/JaC_radiation_pathway) for further explanation.
+See [[here|JaC_radiation_pathway]] for further explanation.
 
 [[Previous|jhan_JaC_Redux]]

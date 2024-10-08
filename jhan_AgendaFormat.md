@@ -14,7 +14,7 @@
 
 #### Push to trunk ?
 
-**Carried over from last** [meeting](https://trac.nci.org.au/trac/cable/wiki/Aug2019Minutes)
+**Carried over from last** [[meeting|Aug2019Minutes]]
 
 Ticket #
 
@@ -31,4 +31,4 @@ Ticket #
 -----------------------------------------------------------------------
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableCommittee)
+[[Previous|CableCommittee]]

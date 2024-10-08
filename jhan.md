@@ -1,6 +1,6 @@
 [[CableRegistrations|jhan_CableRegistrations]]
 
-[JaC](https://trac.nci.org.au/trac/cable/wiki/jhJaCHead)
+[[JaC|jhJaCHead]]
 
 [[Tickets - Extra information for me|jhan_TicketAux]]
 
@@ -15,5 +15,5 @@
 [[Documentation&Headers|jhan_Docs]]
 
 
-**[Templates](https://trac.nci.org.au/trac/cable/wiki/jhTemplates)**
+**[[Templates|jhTemplates]]**
 

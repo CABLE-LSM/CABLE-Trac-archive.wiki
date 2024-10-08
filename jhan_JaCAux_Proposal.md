@@ -90,4 +90,4 @@ One key decision that needs some thought concerns how/where CABLE updates it's s
 
 A discussion around whether CABLE could have a TYPED variable inside JULES so that we can pass stuff like this around in one structure.
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020)
+[[Previous|JACmeetingJan15th2020]]

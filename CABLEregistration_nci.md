@@ -8,4 +8,4 @@
  * Choose the 'join' tab from the top
  * Hit 'Request Membership'
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CABLE_Registration)
+[[Previous|CABLE_Registration]]

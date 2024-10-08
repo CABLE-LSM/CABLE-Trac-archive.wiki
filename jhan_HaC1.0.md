@@ -46,4 +46,4 @@ The intent is mainly to have a version against which to compare official JaC sub
 
 [[HaC version 1.1|jhan_HaC1.1]]
 
-[HaC](https://trac.nci.org.au/trac/cable/wiki/jhHaC)
+[[HaC|jhHaC]]

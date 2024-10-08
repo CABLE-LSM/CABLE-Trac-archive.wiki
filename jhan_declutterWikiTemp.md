@@ -11,7 +11,7 @@ to enable full functionality of these trac pages. Trac login is at the top right
  * [CableHistory](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableHistory): lists CABLE version numbers and release dates
  * [CablePlans](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePlans): ideas for future releases of CABLE.
  * [CABLE web page on CAWCR site](http://www.cawcr.gov.au/research/cable/)
- * [JaC:](https://trac.nci.org.au/trac/cable/wiki/JaC) initiative to integrate CABLE into the UM release cycle (via JULES) for future ACCESS based research
+ * [[JaC:|JaC]] initiative to integrate CABLE into the UM release cycle (via JULES) for future ACCESS based research
  
 ## CABLE Users & Developers
 

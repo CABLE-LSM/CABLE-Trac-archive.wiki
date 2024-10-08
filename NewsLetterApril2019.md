@@ -12,7 +12,7 @@ Discussions are occurring concerning the appropriate approach needed to ensure t
 
 ## Coding standards
 
-As CABLE prepares to transition to the UK Met Office repository we need to begin to start adopting their coding standards (see attached document at the bottom of this  [linked page](https://trac.nci.org.au/trac/cable/wiki/CableCodingConvention) ). The expectation for users developing new science (from today) is that they adhere to this broad structure moving forward. Please contact the committee if you have any questions/issues.
+As CABLE prepares to transition to the UK Met Office repository we need to begin to start adopting their coding standards (see attached document at the bottom of this  [[linked page|CableCodingConvention]] ). The expectation for users developing new science (from today) is that they adhere to this broad structure moving forward. Please contact the committee if you have any questions/issues.
 
 ## CABLE benchmarking
 
@@ -72,4 +72,4 @@ These developments have now been ported back to the trunk and a version tagged.
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CABLE_usersNewsLetters)
+[[Previous|CABLE_usersNewsLetters]]

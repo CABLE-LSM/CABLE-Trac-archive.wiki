@@ -1,6 +1,6 @@
-# ﻿Cable Minutes -  May 2019  - [and this link to corresponding Minutes](https://trac.nci.org.au/trac/cable/wiki/May2019Minutes)
+# ﻿Cable Minutes -  May 2019  - [[and this link to corresponding Minutes|May2019Minutes]]
 
-[Previous meeting](https://trac.nci.org.au/trac/cable/wiki/April2019)
+[[Previous meeting|April2019]]
 
 ```
 1. Report on actionable from the previous meeting.
@@ -25,7 +25,7 @@ Extensive discussion about what underlies the current LAI used in the gridinfo f
 Ticketing system and development guidelines need to be reviewed and documented. - **Jhan** 
 
 Tagged versions need to be documented - **Jhan**  
-**[DONE](https://trac.nci.org.au/trac/cable/wiki/CableHistory)**
+**[[DONE|CableHistory]]**
 
 
 ```
@@ -90,7 +90,7 @@ Yes and make note that users can add to the agenda and/or attend the meeting.
 
 ACCESS Science meeting 24th May add to CABLE newsletter
 
-Add a link to newsletter archive from CABLE communication - Jhan [DONE](https://trac.nci.org.au/trac/cable/wiki/CABLECommunication)
+Add a link to newsletter archive from CABLE communication - Jhan [[DONE|CABLECommunication]]
 
 
 
@@ -98,8 +98,8 @@ Add a link to newsletter archive from CABLE communication - Jhan [DONE](https://
 
 Ticket #214 and #215 have been pushed to the trunk. 
 
-Otherwise Tickets from [Previous meeting](https://trac.nci.org.au/trac/cable/wiki/April2019) have not yet been processed. 
+Otherwise Tickets from [[Previous meeting|April2019]] have not yet been processed. 
 
 
  
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
+[[Previous|CableMinutes]]

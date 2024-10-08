@@ -14,4 +14,4 @@ The Sow Modified surface albedo (considering that their  may be snow present (Al
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhHaC1.4)
+[[Previous|jhHaC1.4]]

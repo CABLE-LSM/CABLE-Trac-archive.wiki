@@ -1,6 +1,6 @@
-# ﻿Cable Minutes - 2nd April 2019  - [and this link to corresponding Agenda](https://trac.nci.org.au/trac/cable/wiki/April2019)
+# ﻿Cable Minutes - 2nd April 2019  - [[and this link to corresponding Agenda|April2019]]
 
-[Previous meeting](https://trac.nci.org.au/trac/cable/wiki/March2019)
+[[Previous meeting|March2019]]
 
 
 ```
@@ -140,4 +140,4 @@ Anna and Gab have a fix for this.
 **Action Martin:** test this fix with benchmarking suite.
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
+[[Previous|CableMinutes]]

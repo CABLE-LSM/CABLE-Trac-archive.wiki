@@ -1,4 +1,4 @@
-# ﻿Cable Agenda - 5th March 2019 - [and this link to corresponding Minutes](https://trac.nci.org.au/trac/cable/wiki/March2019Minutes)
+# ﻿Cable Agenda - 5th March 2019 - [[and this link to corresponding Minutes|March2019Minutes]]
 
 
 1. Discuss tickets
@@ -63,5 +63,5 @@ an issue as they use much simpler format.
   
   * soil emissivity \=1 incorrect (#203)
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/CableMinutes)
+[[Previous|CableMinutes]]
 
