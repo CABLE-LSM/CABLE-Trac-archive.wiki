@@ -238,4 +238,4 @@ The basic templates for other types of program units are similar to that of a `M
 
 # Attachments
 
-- [UMDP3 Coding standards.pdf](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableCodingConvention/UMDP3 Coding standards.pdf)
+- [UMDP3 Coding standards.pdf](../../blob/add-attachments/attachments/wiki/CableCodingConvention/UMDP3 Coding standards.pdf)

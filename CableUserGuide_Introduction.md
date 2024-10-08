@@ -38,4 +38,4 @@ additional climate models.
 
 # Attachments
 
-- [model_schematic.jpg](file:///g/data/tm70/trac/data/trac/cable/files/attachments//CableUserGuide/Introduction/model_schematic.jpg)
+- [model_schematic.jpg](../../blob/add-attachments/attachments/wiki/CableUserGuide/Introduction/model_schematic.jpg)

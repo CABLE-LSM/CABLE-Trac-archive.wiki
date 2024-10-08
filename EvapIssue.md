@@ -43,5 +43,5 @@ Ying-Ping - comments, 'known' issue with CABLE?
 
 Back to [CableForum](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableForum)# Attachments
 
-- [Picture1.jpg](file:///g/data/tm70/trac/data/trac/cable/files/attachments//EvapIssue/Picture1.jpg)
-- [Picture2.jpg](file:///g/data/tm70/trac/data/trac/cable/files/attachments//EvapIssue/Picture2.jpg)
+- [Picture1.jpg](../../blob/add-attachments/attachments/wiki/EvapIssue/Picture1.jpg)
+- [Picture2.jpg](../../blob/add-attachments/attachments/wiki/EvapIssue/Picture2.jpg)
