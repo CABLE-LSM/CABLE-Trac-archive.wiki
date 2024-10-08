@@ -27,4 +27,4 @@ Workshop presentations are attached and the workshop was [recorded](http://video
 - [Law_CABLE_update.pdf](../blob/add-attachments/attachments/wiki/CableWorkshop/Law_CABLE_update.pdf)
 - [Pak_CABLEworkshop_dec2014_v2.pdf](../blob/add-attachments/attachments/wiki/CableWorkshop/Pak_CABLEworkshop_dec2014_v2.pdf)
 - [Srbinovsky_CABLE_workshop2014.pdf](../blob/add-attachments/attachments/wiki/CableWorkshop/Srbinovsky_CABLE_workshop2014.pdf)
-- [Wang_cable-workshop2014-canberra-A few thoughts on CABLE.pdf](../blob/add-attachments/attachments/wiki/CableWorkshop/Wang_cable-workshop2014-canberra-A few thoughts on CABLE.pdf)
+- [Wang_cable-workshop2014-canberra-A-few-thoughts-on-CABLE.pdf](../blob/add-attachments/attachments/wiki/CableWorkshop/Wang_cable-workshop2014-canberra-A-few-thoughts-on-CABLE.pdf)
