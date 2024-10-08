@@ -9,9 +9,9 @@
  * [attachment:Zhang.pdf Huqiang Zhang] *Preliminary results on using Transpose-AMIP for testing CABLE potential application for NWP*
 # Attachments
 
-- [Haverd.pdf](../../blob/add-attachments/attachments/wiki/VideoMay2015/Haverd.pdf)
-- [Stevens.pdf](../../blob/add-attachments/attachments/wiki/VideoMay2015/Stevens.pdf)
-- [Trudinger.pdf](../../blob/add-attachments/attachments/wiki/VideoMay2015/Trudinger.pdf)
-- [Ukkola.pdf](../../blob/add-attachments/attachments/wiki/VideoMay2015/Ukkola.pdf)
-- [Zhang.pdf](../../blob/add-attachments/attachments/wiki/VideoMay2015/Zhang.pdf)
-- [dissectingPLUMBER_slideshow.pdf](../../blob/add-attachments/attachments/wiki/VideoMay2015/dissectingPLUMBER_slideshow.pdf)
+- [Haverd.pdf](../blob/add-attachments/attachments/wiki/VideoMay2015/Haverd.pdf)
+- [Stevens.pdf](../blob/add-attachments/attachments/wiki/VideoMay2015/Stevens.pdf)
+- [Trudinger.pdf](../blob/add-attachments/attachments/wiki/VideoMay2015/Trudinger.pdf)
+- [Ukkola.pdf](../blob/add-attachments/attachments/wiki/VideoMay2015/Ukkola.pdf)
+- [Zhang.pdf](../blob/add-attachments/attachments/wiki/VideoMay2015/Zhang.pdf)
+- [dissectingPLUMBER_slideshow.pdf](../blob/add-attachments/attachments/wiki/VideoMay2015/dissectingPLUMBER_slideshow.pdf)

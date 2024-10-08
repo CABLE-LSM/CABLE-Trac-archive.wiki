@@ -27,10 +27,10 @@ and other documents/resources
  * [attachment:Harman_2018_CoE_progress_report.pdf CABLE within ACCESS-CM2: Status update and progress (Harman, 2018)]
  * [attachment:Harman_2019_CoE_final_report_revised.pdf CABLE within ACCESS-CM2: Project final report (Harman et al., 2019)]# Attachments
 
-- [CSIRO BSD MIT License v2.0_CABLE.pdf](../../blob/add-attachments/attachments/wiki/CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
-- [Harman_2016_CoE_progress_report_accepted.pdf](../../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2016_CoE_progress_report_accepted.pdf)
-- [Harman_2017_CoE_progress_report_accepted.pdf](../../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2017_CoE_progress_report_accepted.pdf)
-- [Harman_2018_CoE_progress_report.pdf](../../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2018_CoE_progress_report.pdf)
-- [Harman_2019_CoE_final_report_revised.pdf](../../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2019_CoE_final_report_revised.pdf)
-- [Registration_Form_CABLE_licence_v2.0.doc](../../blob/add-attachments/attachments/wiki/CableDocuments/Registration_Form_CABLE_licence_v2.0.doc)
-- [Registration_Form_CABLE_licence_v2.0.pdf](../../blob/add-attachments/attachments/wiki/CableDocuments/Registration_Form_CABLE_licence_v2.0.pdf)
+- [CSIRO BSD MIT License v2.0_CABLE.pdf](../blob/add-attachments/attachments/wiki/CableDocuments/CSIRO BSD MIT License v2.0_CABLE.pdf)
+- [Harman_2016_CoE_progress_report_accepted.pdf](../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2016_CoE_progress_report_accepted.pdf)
+- [Harman_2017_CoE_progress_report_accepted.pdf](../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2017_CoE_progress_report_accepted.pdf)
+- [Harman_2018_CoE_progress_report.pdf](../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2018_CoE_progress_report.pdf)
+- [Harman_2019_CoE_final_report_revised.pdf](../blob/add-attachments/attachments/wiki/CableDocuments/Harman_2019_CoE_final_report_revised.pdf)
+- [Registration_Form_CABLE_licence_v2.0.doc](../blob/add-attachments/attachments/wiki/CableDocuments/Registration_Form_CABLE_licence_v2.0.doc)
+- [Registration_Form_CABLE_licence_v2.0.pdf](../blob/add-attachments/attachments/wiki/CableDocuments/Registration_Form_CABLE_licence_v2.0.pdf)

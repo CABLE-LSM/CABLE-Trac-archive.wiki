@@ -59,4 +59,4 @@ Australia, BIOS framework | | | | |
 | --- | --- | --- | --- | --- |
 # Attachments
 
-- [LeafAreaIndex_standard_and_perPFT.pdf](../../blob/add-attachments/attachments/wiki/LandUse/LeafAreaIndex_standard_and_perPFT.pdf)
+- [LeafAreaIndex_standard_and_perPFT.pdf](../blob/add-attachments/attachments/wiki/LandUse/LeafAreaIndex_standard_and_perPFT.pdf)

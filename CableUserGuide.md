@@ -20,4 +20,4 @@
 
 [Back to CABLE Documents](https://trac.nci.org.au/trac/cable/wiki/CableDocuments)# Attachments
 
-- [Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf](../../blob/add-attachments/attachments/wiki/CableUserGuide/Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf)
+- [Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf](../blob/add-attachments/attachments/wiki/CableUserGuide/Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf)

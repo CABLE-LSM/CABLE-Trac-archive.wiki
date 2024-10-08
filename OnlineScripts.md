@@ -37,4 +37,4 @@ Back to [CableScripts](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Cabl
 
 # Attachments
 
-- [Umplot_User_Guide.doc](../../blob/add-attachments/attachments/wiki/OnlineScripts/Umplot_User_Guide.doc)
+- [Umplot_User_Guide.doc](../blob/add-attachments/attachments/wiki/OnlineScripts/Umplot_User_Guide.doc)

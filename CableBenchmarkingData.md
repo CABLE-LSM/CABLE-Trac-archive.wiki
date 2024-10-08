@@ -146,6 +146,6 @@ Please refer to any basic SVN tutorial on how to use svn.
 
 # Attachments
 
-- [Beck_submitted_CABLE-2.pdf](../../blob/add-attachments/attachments/wiki/CableBenchmarkingData/Beck_submitted_CABLE-2.pdf)
-- [documentation.pdf](../../blob/add-attachments/attachments/wiki/CableBenchmarkingData/documentation.pdf)
-- [readme_GLEAM_v2.pdf](../../blob/add-attachments/attachments/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
+- [Beck_submitted_CABLE-2.pdf](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/Beck_submitted_CABLE-2.pdf)
+- [documentation.pdf](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/documentation.pdf)
+- [readme_GLEAM_v2.pdf](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)

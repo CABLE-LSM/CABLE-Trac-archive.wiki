@@ -253,5 +253,5 @@ If you have a code change that you would like to be part of the official CABLE c
 
 # Attachments
 
-- [cable_directory_stricture.jpg](../../blob/add-attachments/attachments/wiki/CableUserGuide/ModelCode/cable_directory_stricture.jpg)
-- [cable_directory_structure.jpg](../../blob/add-attachments/attachments/wiki/CableUserGuide/ModelCode/cable_directory_structure.jpg)
+- [cable_directory_stricture.jpg](../blob/add-attachments/attachments/wiki/CableUserGuide/ModelCode/cable_directory_stricture.jpg)
+- [cable_directory_structure.jpg](../blob/add-attachments/attachments/wiki/CableUserGuide/ModelCode/cable_directory_structure.jpg)

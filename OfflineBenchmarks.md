@@ -20,4 +20,4 @@ GPP and LE are compared to observational products in the document attached below
 
 Back to [CableBenchmarking](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableBenchmarking)# Attachments
 
-- [Offline_benchmark_CABLE-2.0.pdf](../../blob/add-attachments/attachments/wiki/OfflineBenchmarks/Offline_benchmark_CABLE-2.0.pdf)
+- [Offline_benchmark_CABLE-2.0.pdf](../blob/add-attachments/attachments/wiki/OfflineBenchmarks/Offline_benchmark_CABLE-2.0.pdf)

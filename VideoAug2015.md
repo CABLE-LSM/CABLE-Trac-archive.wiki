@@ -5,6 +5,6 @@
  * [attachment:Law_ACCESS_CableVid_260815.pdf Rachel Law] *The carbon cycle in ACCESS-ESM1: Model description and pre-industrial simulation*
 # Attachments
 
-- [Chappell.pdf](../../blob/add-attachments/attachments/wiki/VideoAug2015/Chappell.pdf)
-- [Kala.pdf](../../blob/add-attachments/attachments/wiki/VideoAug2015/Kala.pdf)
-- [Law_ACCESS_CableVid_260815.pdf](../../blob/add-attachments/attachments/wiki/VideoAug2015/Law_ACCESS_CableVid_260815.pdf)
+- [Chappell.pdf](../blob/add-attachments/attachments/wiki/VideoAug2015/Chappell.pdf)
+- [Kala.pdf](../blob/add-attachments/attachments/wiki/VideoAug2015/Kala.pdf)
+- [Law_ACCESS_CableVid_260815.pdf](../blob/add-attachments/attachments/wiki/VideoAug2015/Law_ACCESS_CableVid_260815.pdf)

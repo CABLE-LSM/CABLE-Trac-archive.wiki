@@ -8,7 +8,7 @@
 
 # Attachments
 
-- [CABLE-LUC-TRENDY-161025.pptx](../../blob/add-attachments/attachments/wiki/VideoOct2016/CABLE-LUC-TRENDY-161025.pptx)
-- [CABLE_management_discussion_261016.pdf](../../blob/add-attachments/attachments/wiki/VideoOct2016/CABLE_management_discussion_261016.pdf)
-- [Rewriting CABLE IO.pptx](../../blob/add-attachments/attachments/wiki/VideoOct2016/Rewriting CABLE IO.pptx)
-- [traceabilility frame for land surface modeling-yingping wang.pdf](../../blob/add-attachments/attachments/wiki/VideoOct2016/traceabilility frame for land surface modeling-yingping wang.pdf)
+- [CABLE-LUC-TRENDY-161025.pptx](../blob/add-attachments/attachments/wiki/VideoOct2016/CABLE-LUC-TRENDY-161025.pptx)
+- [CABLE_management_discussion_261016.pdf](../blob/add-attachments/attachments/wiki/VideoOct2016/CABLE_management_discussion_261016.pdf)
+- [Rewriting CABLE IO.pptx](../blob/add-attachments/attachments/wiki/VideoOct2016/Rewriting CABLE IO.pptx)
+- [traceabilility frame for land surface modeling-yingping wang.pdf](../blob/add-attachments/attachments/wiki/VideoOct2016/traceabilility frame for land surface modeling-yingping wang.pdf)
