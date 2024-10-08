@@ -32,7 +32,7 @@ CABLE
 
 Hi,
 
-Thanks for your interest in CABLE. Could you please fill in the [registration form](https://trac.nci.org.au/trac/cable/attachment/wiki/CableRegistration/Registration_Form_CABLE_repository.doc) as in step 1 of the registration process. 
+Thanks for your interest in CABLE. Could you please fill in the [registration form](../blob/add-attachments/attachments/wiki/CableRegistration/Registration_Form_CABLE_repository.doc) as in step 1 of the registration process. 
 
 https://trac.nci.org.au/trac/cable/wiki/CableRegistration
 
