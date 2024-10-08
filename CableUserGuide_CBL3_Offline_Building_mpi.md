@@ -14,4 +14,4 @@ and parallel CABLE. This includes all of the `science/`, `util/`, and `params/` 
 executable `cable-mpi`.
 
 
-[Building serial CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building/serial)  |. [Back to Building Offline CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building)  
+[[Building serial CABLE|CableUserGuide_CBL3_Offline_Building_serial]]  |. [[Back to Building Offline CABLE|CableUserGuide_CBL3_Offline_Building]]  

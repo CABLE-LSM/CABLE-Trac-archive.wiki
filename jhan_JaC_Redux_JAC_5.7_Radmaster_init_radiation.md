@@ -24,7 +24,7 @@ xk(:,:) = 0.0
 ! Compute common scaling co-efficients used throughout init_radiation
 ```
 
-**call [Common_InitRad_Scalings(....)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/Common_InitRad_Scalings)**
+**call [[Common_InitRad_Scalings(....)|jhan_JaC_Redux_JAC-5.7_Radmaster_Common_InitRad_Scalings]]**
 
 ```
 ! Limiting Initializations for stability
@@ -40,7 +40,7 @@ Ccoszen_tols_tiny = Ccoszen_tols * 1e-2
 ! [Formerly rad%extkb, rad%extkd]  
 ```
 
-**call [ExtinctionCoeff(....)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/ExtinctionCoeff)**
+**call [[ExtinctionCoeff(....)|jhan_JaC_Redux_JAC-5.7_Radmaster_ExtinctionCoeff]]**
 
 ```
 ! Define effective Extinction co-efficient for direct beam/diffuse radiation
@@ -49,7 +49,7 @@ Ccoszen_tols_tiny = Ccoszen_tols * 1e-2
 ! [Formerly rad%extkbm, rad%extkdm ]
 ```
 
-**call [EffectiveExtinctCoeffs(....)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/EffectiveExtinctCoeffs)**
+**call [[EffectiveExtinctCoeffs(....)|jhan_JaC_Redux_JAC-5.7_Radmaster_EffectiveExtinctCoeffs]]**
 
 ```
 ! Offline/standalone forcing gives us total downward Shortwave. We have
@@ -59,4 +59,4 @@ Ccoszen_tols_tiny = Ccoszen_tols * 1e-2
 
 IF( cbl_standalone .OR. jls_standalone .AND. .NOT. jls_radiation ) &
            
-  **CALL [BeamFraction(....)](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/BeamFraction)**
+  **CALL [[BeamFraction(....)|jhan_JaC_Redux_JAC-5.7_Radmaster_BeamFraction]]**

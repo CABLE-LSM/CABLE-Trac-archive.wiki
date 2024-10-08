@@ -27,5 +27,5 @@ ExtCoeff_beam = 0.5
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Extinction_coeffs)
+[[Previous|jhan_temp_Extinction_coeffs]]
 

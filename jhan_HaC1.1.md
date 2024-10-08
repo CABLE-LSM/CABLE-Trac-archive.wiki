@@ -13,7 +13,7 @@ first working with code
 [TRAC differences from HaC1.0](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=14310%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC_vn5.4_r14197_2&old=14246%40main%2Fbranches%2Fdev%2FShare%2FHaC_vn5.4_r14197#file25)
 
 
-In [HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2) we plan to: 
+In [[HaC version 1.2|jhan_HaC1.2]] we plan to: 
   
   1. Further tidy this implementation. 
   
@@ -29,10 +29,10 @@ Bitwise reproducability will be compromised in version 1.3.
 
 
 
-[HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2)
+[[HaC version 1.2|jhan_HaC1.2]]
 
 
-[HaC version 1.0](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.0)
+[[HaC version 1.0|jhan_HaC1.0]]
 
 
 [HaC](https://trac.nci.org.au/trac/cable/wiki/jhHaC)

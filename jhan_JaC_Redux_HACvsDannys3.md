@@ -5,7 +5,7 @@ As @ 13/2/2020 (and initially) [Shared branch vn5.7_CABLE](https://code.metoffic
 
 The development branch [vn5.7_CABLE_mergeHAC1](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn5.7_CABLE_mergeHAC1) is vn5.7_CABLE plus elements merged from working HAC-5.7 BUT only up to the point of calling CABLE. i.e. we have left off the working part that calls CABLE and only included the changes therein that affect, are necessary, or removed un-necessary bits from the front-end.
 
-This corresponds mainly to 2., 3. and 4. [here](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys) with one small difference in io/ as well.
+This corresponds mainly to 2., 3. and 4. [[here|jhan_JaC_Redux_HACvsDannys]] with one small difference in io_ as well.
 
 ** The mods in params/ and util/ **
 
@@ -22,9 +22,9 @@ params/init_params_mod.F90:SUBROUTINE init_veg_from_vegin_JAC
 
 from attributing only these few vars required on albedo/radiation CALL to define all of veg%. We have to work out how this is being done at present.
 
-[vegin/veg/e.g vegtaul](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannysVegin)
+[[vegin_veg_e.g vegtaul|jhan_JaC_Redux_HACvsDannysVegin]]
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys2)
-[Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys4)
+[[Previous|jhan_JaC_Redux_HACvsDannys2]]
+[[Next|jhan_JaC_Redux_HACvsDannys4]]
 

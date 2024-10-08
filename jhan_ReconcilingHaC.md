@@ -19,18 +19,18 @@ science
 
 **control**
 
-[Comparing CMIP6 to HaC](https://trac.nci.org.au/trac/cable/wiki/jhan/ReconcilingHaCcontrol)
+[[Comparing CMIP6 to HaC|jhan_ReconcilingHaCcontrol]]
 
 **initialisation**
 
-[Comparing CMIP6 to HaC](https://trac.nci.org.au/trac/cable/wiki/jhan/ReconcilingHaCinit)
+[[Comparing CMIP6 to HaC|jhan_ReconcilingHaCinit]]
 
 **science**
 
-[Comparing CMIP6 to HaC](https://trac.nci.org.au/trac/cable/wiki/jhan/ReconcilingHaCscience)
+[[Comparing CMIP6 to HaC|jhan_ReconcilingHaCscience]]
 
 
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/ModificationsToJULES)
+[[Previous|jhan_ModificationsToJULES]]

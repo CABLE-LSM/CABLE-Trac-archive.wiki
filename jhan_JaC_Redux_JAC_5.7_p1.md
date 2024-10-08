@@ -13,5 +13,5 @@
 
 There is no beam fraction until cable calculates it. VIS+NIR=sw_down which goes through to cable every timestep and then it gets split up. It might be harder to try and do this at this point than just go with what we have.
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/) | 
-[Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/p2)
+[[Previous|jhan_JaC_Redux_JAC-5.7_]] | 
+[[Next|jhan_JaC_Redux_JAC-5.7_p2]]

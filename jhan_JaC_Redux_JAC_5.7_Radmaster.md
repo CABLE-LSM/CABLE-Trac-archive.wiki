@@ -6,28 +6,28 @@ The code shown herein does not include argument lists or headers. Inline comment
 
 ## src/science_cable/radiation
 
-[cbl_init_radiation.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/init_radiation)
+[[cbl_init_radiation.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_init_radiation]]
 
-[cbl_radiation.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/radiation)
+[[cbl_radiation.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_radiation]]
 
-[cbl_rhoch.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/rhoch)
+[[cbl_rhoch.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_rhoch]]
 
-[cbl_sinbet.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/sinbet)
+[[cbl_sinbet.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_sinbet]]
 
-[cbl_spitter.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/spitter)
+[[cbl_spitter.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_spitter]]
 
 
 
 
 ## src/science_cable/albedo
 
-[ cbl_albedo.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/albedo)
+[[ cbl_albedo.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_albedo]]
 
-[ cbl_snow_albedo.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/snow_albedo)
+[[ cbl_snow_albedo.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_snow_albedo]]
 
-[ cbl_soilColour_albedo.F90](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster/soilColour_albedo)
-
-
+[[ cbl_soilColour_albedo.F90|jhan_JaC_Redux_JAC-5.7_Radmaster_soilColour_albedo]]
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/p8)
+
+
+[[Previous|jhan_JaC_Redux_JAC-5.7_p8]]

@@ -48,7 +48,7 @@ Two files are removed. "allocate_cable_arrays" was not appropriate and replaced 
 
 Six JULES files are edited. Two are removed. ~25 are added.
 
-[This is where it all starts - init()](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/initialisation_flowchart)
+[[This is where it all starts - init()|jhan_JaC_Redux_JaCFeb2021_initialisation_flowchart]]
 
 
 

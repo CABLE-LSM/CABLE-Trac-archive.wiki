@@ -1,16 +1,16 @@
 ## CABLE Registrations
 
-[Admin procedure](https://trac.nci.org.au/trac/cable/wiki/jhan/AdminProcedure)
+[[Admin procedure|jhan_AdminProcedure]]
 
-[Summary of registrations to date](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
+[[Summary of registrations to date|jhan_SummaryOfRegistrations]]
 
-[IndividualRegistrations2019](https://trac.nci.org.au/trac/cable/wiki/jhan/IndividualRegistrations2019)
+[[IndividualRegistrations2019|jhan_IndividualRegistrations2019]]
 
 These pages are under version control ([here](https://trac.nci.org.au/svn/cable/branches/Registration/Web)) and should be kept in sync.
 
 
-*[3 Most common Letters in Registration](https://trac.nci.org.au/trac/cable/wiki/jhan/Letters)*
+*[[3 Most common Letters in Registration|jhan_Letters]]*
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
+[[Previous|jhan_]]

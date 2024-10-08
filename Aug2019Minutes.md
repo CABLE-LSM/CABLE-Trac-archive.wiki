@@ -16,7 +16,7 @@ Claire was unable to attend. Postponed
 Preliminary suggestion: https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cablenml
 ```
 
-Proposal to separate namelist as per model. [e.g.](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cablenml)
+Proposal to separate namelist as per model. [[e.g.|jhan_temp_cablenml]]
 
 This is not a high priority issue for JAC, however it is logical that it should be implemented in JAC first, eradicating the need to USE cable_common everywhere in the JAC implementation. Later it can be substituted into the offline app, and so the trunk. **Jhan** to update ticket.
  

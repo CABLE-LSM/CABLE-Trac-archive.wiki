@@ -2,7 +2,7 @@
 
  * #218 - Closed
 
- * Ticket #217 revised. See also: [Letter to Committee re #217, #224 - bring HAC-CABLE into trac-CABLE](https://trac.nci.org.au/trac/cable/wiki/jhan/CommitteeLetterSep)
+ * Ticket #217 revised. See also: [[Letter to Committee re #217, #224 - bring HAC-CABLE into trac-CABLE|jhan_CommitteeLetterSep]]
 
  * Following user feedback via CWShelp, at the entrance to the CABLE Wiki:
 

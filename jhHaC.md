@@ -1,6 +1,6 @@
 #  HaC 
 
-[HaC version 1.0](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.0) is the first "working" implementation of CABLE @ Point Loobos. It is based on JULES 5.4.
+[[HaC version 1.0|jhan_HaC1.0]] is the first "working" implementation of CABLE @ Point Loobos. It is based on JULES 5.4.
 
 
 We do not expect this version to be physically correct.
@@ -36,22 +36,22 @@ We make use of a variable
 
     Modification to SW in (and so far a lot of the changes) we get diff in output bitwise reproducibility variable
 
-[HaC version 1.1](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.1) 
+[[HaC version 1.1|jhan_HaC1.1]] 
 
-[HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2)
+[[HaC version 1.2|jhan_HaC1.2]]
 
-[HaC version 1.3](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.3)
+[[HaC version 1.3|jhan_HaC1.3]]
 
-[HaC version 1.4](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.4)
+[[HaC version 1.4|jhan_HaC1.4]]
 
-[HaC version 5.5 - October2019](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC5.5Oct)
+[[HaC version 5.5 - October2019|jhan_HaC5.5Oct]]
 
-[HaC Diary](https://trac.nci.org.au/trac/cable/wiki/jhan/HaCDiary)
+[[HaC Diary|jhan_HaCDiary]]
 
-[RestructureAlbedoPlan](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan)
+[[RestructureAlbedoPlan|jhan_HaC1.2_RestructureAlbedoPlan]]
 
 [HaC version X (Template)](https://trac.nci.org.au/trac/cable/wiki/jhHaCX) 
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
+[[Previous|jhan_JaC_Redux]]

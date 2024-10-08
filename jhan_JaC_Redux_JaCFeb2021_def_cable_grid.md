@@ -25,4 +25,4 @@ mp = SUM(surft_pts)
 ```
 
 
-[CALL init_active_tile_mask_cbl](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_active_tile_mask_cbl)()
+[[CALL init_active_tile_mask_cbl|jhan_JaC_Redux_JaCFeb2021_init_active_tile_mask_cbl]]()

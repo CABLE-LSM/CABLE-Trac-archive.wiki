@@ -31,4 +31,4 @@ As of Thursday 14th February I manged to build and run with CABLE format, readin
 I have made changes necessary to all code and calls BUT this is following CM2 - So some vars, especially thosed USEd through modules do not exist - or live elsewhere in JULES - we have to find these and organize passing of everything from surf_couple_* down so that we can just use sf_* I hope as close as possible to existing.
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Radiation)
+[[Previous|jhan_JaC_Redux_Radiation]]

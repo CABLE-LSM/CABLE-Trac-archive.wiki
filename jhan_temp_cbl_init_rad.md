@@ -29,7 +29,7 @@ The subroutines called in this subroutine are also linked here to wiki versions 
 ! with only model dependence being on Effctive LAI considering snow coverage
 ```
 
-call [Common_InitRad_Scalings(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/common_init_rad)
+call [[Common_InitRad_Scalings(...)|jhan_temp_common_init_rad]]
 
 ```
 ! Define Raw extinction co-efficients for direct beam/diffuse radiation
@@ -37,7 +37,7 @@ call [Common_InitRad_Scalings(...)](https://trac.nci.org.au/trac/cable/wiki/jhan
 ! [Formerly rad%extkb, rad%extkd]  
 ```
 
-call [ExtinctionCoeff(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Extinction_coeffs) 
+call [[ExtinctionCoeff(...)|jhan_temp_Extinction_coeffs]] 
 
 ```
 ! Define effective Extinction co-efficient for direct beam/diffuse radiation
@@ -46,7 +46,7 @@ call [ExtinctionCoeff(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Ex
 ! [Formerly rad%extkbm, rad%extkdm ]
 ```
 
-call [EffectiveExtinctCoeffs(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/EffExtinction_coeffs)
+call [[EffectiveExtinctCoeffs(...)|jhan_temp_EffExtinction_coeffs]]
 
 ``` 
 ! Offline/standalone forcing gives us total downward Shortwave. We have
@@ -55,6 +55,6 @@ call [EffectiveExtinctCoeffs(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/
 ```
 
 IF( jls_standalone .AND. .NOT. jls_radiation )  &
-  CALL [BeamFraction(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/beamFraction) 
+  CALL [[BeamFraction(...)|jhan_temp_beamFraction]] 
 
 **End subroutine**

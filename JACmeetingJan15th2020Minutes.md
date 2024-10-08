@@ -3,7 +3,7 @@
 
 https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020 Agenda]
 
-[Richard's email in full](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Dec2019_Richard)
+[[Richard's email in full|jhan_JaCAux_Dec2019_Richard]]
 
 We are hesitant in detailing a strategy as such a plan seems to be contingent on:
 
@@ -17,10 +17,10 @@ In summary, it is a complex task to integrate CABLE into JULES, it is a complica
 
 **This beggars the question: Is it worth simply waiting for JULES-6.0 when in principle the "impossible" issue at least will be largely removed.**
 
-[Richard Gilham was emailed re: progress of a plan for the technical release JULES-6.0](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Jan2020_letterToRichard).
+[[Richard Gilham was emailed re: progress of a plan for the technical release JULES-6.0|jhan_JaCAux_Jan2020_letterToRichard]].
 
 
-A discussion of one [proposal](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal) was neglected at the time (mostly because I forgot about it's relevance)
+A discussion of one [[proposal|jhan_JaCAux_Proposal]] was neglected at the time (mostly because I forgot about it's relevance)
 
 
 **Action items:**

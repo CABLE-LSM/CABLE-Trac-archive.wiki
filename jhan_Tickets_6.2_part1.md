@@ -39,6 +39,6 @@ src/initialisation/**cable**/prognostics/read_cable_progs.F90
 
 [first draft of proposed submission](https://code.metoffice.gov.uk/trac/jules/browser/main/branches/dev/jhansrbinovsky/vn6.2_parameters_1) 
 
-[draft of pending submission](https://trac.nci.org.au/trac/cable/wiki/jhan/Tickets/vn6.2_parameters_4_ticket) 
+[[draft of pending submission|jhan_Tickets_vn6.2_parameters_4_ticket]] 
 
 

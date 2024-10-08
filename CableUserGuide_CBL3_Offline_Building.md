@@ -17,4 +17,4 @@ and perhaps worse still, they will be overwritten and lost.
 
 
 
-[Building serial CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building/serial)  | [Building parallel CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building/mpi)  | [Back to CABLE Offline](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/)  | 
+[[Building serial CABLE|CableUserGuide_CBL3_Offline_Building_serial]]  | [[Building parallel CABLE|CableUserGuide_CBL3_Offline_Building_mpi]]  | [[Back to CABLE Offline|CableUserGuide_CBL3_Offline_]]  | 

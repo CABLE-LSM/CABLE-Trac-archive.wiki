@@ -18,5 +18,5 @@ ExtCoeff_dif = 0.7
 **End subroutine ExtinctionCoeff_dif**
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/Extinction_coeffs)
+[[Previous|jhan_temp_Extinction_coeffs]]
 

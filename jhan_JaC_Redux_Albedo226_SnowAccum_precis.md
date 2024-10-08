@@ -65,4 +65,4 @@ IF( canopy%precis(i) > 0.0 .AND. ssnow%tgg(i,1) < C%TFRZ ) THEN
 
 this is reasonable BUT restrict change to snow depth IF and only if there is actually snow as well
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226)
+[[Previous|jhan_JaC_Redux_Albedo226]]

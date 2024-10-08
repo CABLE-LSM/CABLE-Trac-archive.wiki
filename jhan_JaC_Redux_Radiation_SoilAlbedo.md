@@ -8,4 +8,4 @@ USE allocate_cable_arrays_mod [all cable progs declared [tiled soil]]
 
 fudge endstep - Notes from 8.5 suggest it isnt avail in SA
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Radiation)
+[[Previous|jhan_JaC_Redux_Radiation]]

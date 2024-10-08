@@ -21,6 +21,6 @@ END IF
 ! Declare/allocate/initialize - params,progs,state vars for CABLE
 IF ( lsm_id == cable ) THEN
 ```
-[CALL init_cable](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_cable) (ainfo_data%frac_surft)
+[[CALL init_cable|jhan_JaC_Redux_JaCFeb2021_init_cable]] (ainfo_data%frac_surft)
 
 

@@ -3,7 +3,7 @@
 We get alb_surtf by UNPACKing the calculated variables describing the effective surface reflectance, **EffSurfRefl_beam(dif)** (formerly known as rad%reffdf and rad%reffbm).
 
 
-The direct beam and diffuse components describing the [Effective Surface Reflectance](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan) appear to be computed slightly differently than they were previously, however they are scientifically identical to the previous calculation.
+The direct beam and diffuse components describing the [[Effective Surface Reflectance|jhan_HaC1.2_RestructureAlbedoPlan]] appear to be computed slightly differently than they were previously, however they are scientifically identical to the previous calculation.
 
 The links herein are specific to beam and diffuse calculation.
 

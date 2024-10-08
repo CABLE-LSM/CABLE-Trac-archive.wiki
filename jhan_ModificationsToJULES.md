@@ -87,8 +87,8 @@ surface/sf_flux_cable.F90
 [difference](https://code.metoffice.gov.uk/trac/jules/changeset?old_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux.F90&old=9650&new_path=%2Fmain%2Fbranches%2Fdev%2FShare%2Fvn10.6_CABLE%2Fsrc%2Fscience%2Fsurface%2Fsf_flux_cable.F90&new=9650)
 
 
-[Reconciling with chages already made in HaC](https://trac.nci.org.au/trac/cable/wiki/jhan/ReconcilingHaC)
+[[Reconciling with chages already made in HaC|jhan_ReconcilingHaC]]
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
+[[Previous|jhan_JaC_Redux]]
 

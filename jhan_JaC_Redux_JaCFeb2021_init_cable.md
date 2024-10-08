@@ -16,18 +16,18 @@ real,intent(in) :: frac_surft(:,:)
 ! Declare/allocate/initialize - params,progs,state vars for CABLE
 ```
 
-[CALL init_cable_runtime_options](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_cable_runtime_options)() ` ! allocates/initializes veg/soil from vegin/soilin`
+[[CALL init_cable_runtime_options|jhan_JaC_Redux_JaCFeb2021_init_cable_runtime_options]]() ` ! allocates_initializes veg_soil from vegin_soilin`
 
-[CALL def_cable_grid](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/def_cable_grid)(mp)  ` ! init. #active tiles,define mask for active tiles` 
+[[CALL def_cable_grid|jhan_JaC_Redux_JaCFeb2021_def_cable_grid]](mp)  ` ! init. #active tiles,define mask for active tiles` 
 
-[CALL init_cable_params](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_cable_params)(mp) 
+[[CALL init_cable_params|jhan_JaC_Redux_JaCFeb2021_init_cable_params]](mp) 
 
 ```
 ! allocates/initializes veg/soil from vegin/soilin
 ! params already read from namelist via init_params.inc
 ```
 
-[CALL init_cable_state](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/init_state)(mp)
+[[CALL init_cable_state|jhan_JaC_Redux_JaCFeb2021_init_state]](mp)
 
 ```
 !CALL set_cable_progs() ! alloc/inits - BUT called from init_ancillaries.inc

@@ -25,12 +25,12 @@ surf_couple_radiation() -> cable_rad_main() - etc. The required variables to be 
               *Actually we can aggregate alb_surft to create land_albedo anywhere so we only need one thing back from CABLE really, alb_surft. However we do this aggregate within CABLE.*
 
 The "radiation" pathway through CABLE begins with the call to 
-[cable_rad_main()](https://trac.nci.org.au/trac/cable/wiki/jhan/cable_rad_main)
+[[cable_rad_main()|jhan_cable_rad_main]]
 
 
 
 
-So to get [alb_surft](https://trac.nci.org.au/trac/cable/wiki/jhan/alb_surft), alb_tile it is called in CABLE, we UNPACK from the calculated variables  describing the effective surface reflectance, **EffSurfRefl_beam(dif)** (formerly known as rad%reffdf and rad%reffbm).
+So to get [[alb_surft|jhan_alb_surft]], alb_tile it is called in CABLE, we UNPACK from the calculated variables  describing the effective surface reflectance, **EffSurfRefl_beam(dif)** (formerly known as rad%reffdf and rad%reffbm).
  
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki/jhHaC)

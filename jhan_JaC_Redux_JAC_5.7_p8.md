@@ -3,7 +3,7 @@
 
 **tree**
 
-[albedo/](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster)
+[[albedo_|jhan_JaC_Redux_JAC-5.7_Radmaster]]
 
  canopy/
 
@@ -17,7 +17,7 @@
 
  pop/
 
-[ radiation/](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/Radmaster)
+[[ radiation_|jhan_JaC_Redux_JAC-5.7_Radmaster]]
 
  roughness/
 
@@ -44,5 +44,5 @@
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/p7) | 
-[Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JAC-5.7/p9)
+[[Previous|jhan_JaC_Redux_JAC-5.7_p7]] | 
+[[Next|jhan_JaC_Redux_JAC-5.7_p9]]

@@ -2,7 +2,7 @@
 
 In general the first inclination of a new member entering the system is via an email titled: **NCI Project membership request**.
 
-This email includes a link to approve the request. This email should be forwarded to CWS_help@nci.org.au where it is registered as a Ticketed issue. The idea is that in the below [IndividualRegistrations](https://trac.nci.org.au/trac/cable/wiki/jhan/IndividualRegistrations2019) details this "ticket" number can be used as the primary identifier. Hence referred to as the "258".
+This email includes a link to approve the request. This email should be forwarded to CWS_help@nci.org.au where it is registered as a Ticketed issue. The idea is that in the below [[IndividualRegistrations|jhan_IndividualRegistrations2019]] details this "ticket" number can be used as the primary identifier. Hence referred to as the "258".
 
 Once the new user has been approved AND has un NCI $userID then the new user needs to be allocated a branch in the repository ([https://trac.nci.org.au/svn/cable/branches/Users](https://trac.nci.org.au/svn/cable/branches/Users)).
 
@@ -19,14 +19,14 @@ The user needs to be granted write permissions to his/her own branch. These perm
 email Cathy.Clegg@anu.edu.au and request $NEWuserID to be added to the authz file for CABLE
 ```
 
-Update registration Details: @ [IndividualRegistrations2019](https://trac.nci.org.au/trac/cable/wiki/jhan/IndividualRegistrations2019)
+Update registration Details: @ [[IndividualRegistrations2019|jhan_IndividualRegistrations2019]]
 
-Update registration Statistics: @ [Summary of registrations to date](https://trac.nci.org.au/trac/cable/wiki/jhan/SummaryOfRegistrations)
+Update registration Statistics: @ [[Summary of registrations to date|jhan_SummaryOfRegistrations]]
 
 Send the user a welcome letter.
 
-*[3 Most common Letters in Registration](https://trac.nci.org.au/trac/cable/wiki/jhan/Letters)*
+*[[3 Most common Letters in Registration|jhan_Letters]]*
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
+[[Previous|jhan_]]

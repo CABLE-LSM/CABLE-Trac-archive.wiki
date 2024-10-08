@@ -51,4 +51,4 @@ vs
 vs
 [surf_couple_radiation_mod.HaC](https://code.metoffice.gov.uk/trac/jules/changeset/14158/main/branches/dev/jhansrbinovsky/JaC_Redux/HaC1/src/control/shared/surf_couple_radiation_mod.F90?old=13068&old_path=main%2Ftrunk%2Fsrc%2Fcontrol%2Fshared%2Fsurf_couple_radiation_mod.F90) 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/ReconcilingHaC)
+[[Previous|jhan_ReconcilingHaC]]

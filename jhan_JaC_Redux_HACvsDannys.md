@@ -6,7 +6,7 @@
 
 Where HAC-5.7 is working and verified JULES-5.6+CABLE+Danny's Ticket 940 branch in readiness for 5.7
 
-[Total raw diffs:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannysRawDiffs)
+[[Total raw diffs:|jhan_JaC_Redux_HACvsDannysRawDiffs]]
 
 ## src/ directory:
 
@@ -48,7 +48,7 @@ Where HAC-5.7 is working and verified JULES-5.6+CABLE+Danny's Ticket 940 branch 
 
 ### 2. initialisation/
 
-This is where a lot of work is Go through this above link ([Total raw diffs:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannysRawDiffs)
+This is where a lot of work is Go through this above link ([[Total raw diffs:|jhan_JaC_Redux_HACvsDannysRawDiffs]]
 ).
 
 
@@ -74,7 +74,7 @@ I think we should aim for this "5.8 submission" and then massage that into a "6.
 
 
 
-[Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys2)
+[[Next|jhan_JaC_Redux_HACvsDannys2]]
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/)
+[[Previous|jhan_JaC_Redux_]]
 

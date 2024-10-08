@@ -2,10 +2,10 @@
 ...
 ...
 
-call [common_InitRad_coeffs(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/common_coeffs)
+call [[common_InitRad_coeffs(...)|jhan_temp_common_coeffs]]
 
-CALL [calc_rhoch(...)](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/calc_rhoch)
+CALL [[calc_rhoch(...)|jhan_temp_calc_rhoch]]
 
 **End subroutine Common_InitRad_Scalings**
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cbl_init_rad)
+[[Previous|jhan_temp_cbl_init_rad]]

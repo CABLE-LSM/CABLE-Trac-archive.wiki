@@ -24,7 +24,7 @@ See our most recent submission; [Ticket # 799](https://code.metoffice.gov.uk/tra
 
 See [As yet unticketed work in progress. (somewhat abandoned/superceded)](https://trac.nci.org.au/trac/wiki)
 
-See [JaC Redux](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux)
+See [[JaC Redux|jhan_JaC_Redux]]
 
  
 

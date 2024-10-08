@@ -1,12 +1,12 @@
 ## JAC Pages
 
-[JaC-6.0](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021)
+[[JaC-6.0|jhan_JaC_Redux_JaCFeb2021]]
 
-[July 2020](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/July2020)
+[[July 2020|jhan_JaC_Redux_July2020]]
 
  
-[Archived](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux_archive)
+[[Archived|jhan_JaC_Redux_archive]]
 
-[Tickets](https://trac.nci.org.au/trac/cable/wiki/jhan/Tickets)
+[[Tickets|jhan_Tickets]]
 
 

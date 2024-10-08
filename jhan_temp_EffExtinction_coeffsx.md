@@ -23,4 +23,4 @@ enddo
 **End subroutine EffectiveExtinctCoeff**
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/EffExtinction_coeffs)
+[[Previous|jhan_temp_EffExtinction_coeffs]]

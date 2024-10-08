@@ -1,6 +1,6 @@
 # CABLE-JAC Meeting January 15th 2020
 
-[Richard's email in full](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Dec2019_Richard)
+[[Richard's email in full|jhan_JaCAux_Dec2019_Richard]]
 
 Reducing this to agenda points:
 
@@ -35,6 +35,6 @@ Reducing this to agenda points:
 
  ## * A detailed (ticket-level) plan of the required CABLE integration work.
 
-[1 Proposal 1:](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal)  
+[[1 Proposal 1:|jhan_JaCAux_Proposal]]  
 
 [Minutes:](https://trac.nci.org.au/trac/cable/wiki/JACmeetingJan15th2020Minutes)  

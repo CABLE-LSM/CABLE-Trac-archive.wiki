@@ -1,6 +1,6 @@
 # HAC vn 5.5
 
-[Archived Earlier ramblings](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC5.5Oct/Archive)
+[[Archived Earlier ramblings|jhan_HaC5.5Oct_Archive]]
 
 [Script](https://trac.nci.org.au/trac/cable/browser/branches/Users/jxs599/HAC/MapHAC2trunk.sc) for mapping/syncing files between HAC and the trunk/ has been organized.
 

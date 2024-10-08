@@ -16,7 +16,7 @@
 
 [UberQuickGuide Assuming you have registered and are working on raijin at NCI: you might want to look at this Uber Quick Guide].
 
-For a more detailed discussion of CABLE offline please see [this page](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/Offline) from the User Guide.
+For a more detailed discussion of CABLE offline please see [[this page|CableUserGuide_Offline]] from the User Guide.
 
 
 #### More CABLE
@@ -42,6 +42,6 @@ Enable full functionality of these trac pages by logging in with your NCI ident 
 
 
 Incase you are lost in this new format, here is the
-[ WIKI front page before 2019 declutter](https://trac.nci.org.au/trac/cable/wiki/jhan/declutterWikiTemp).  
+[[ WIKI front page before 2019 declutter|jhan_declutterWikiTemp]].  
 
 

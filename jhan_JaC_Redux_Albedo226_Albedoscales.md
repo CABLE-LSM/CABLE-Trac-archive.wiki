@@ -16,4 +16,4 @@
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/Albedo226)
+[[Previous|jhan_JaC_Redux_Albedo226]]

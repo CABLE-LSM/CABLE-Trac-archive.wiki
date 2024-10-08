@@ -15,5 +15,5 @@ executable `cable`.
 
 
 
-[Building parallel CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building/mpi)  |. [Back to Building Offline CABLE](https://trac.nci.org.au/trac/cable/wiki/CableUserGuide/CBL3/Offline/Building)  
+[[Building parallel CABLE|CableUserGuide_CBL3_Offline_Building_mpi]]  |. [[Back to Building Offline CABLE|CableUserGuide_CBL3_Offline_Building]]  
 

@@ -28,7 +28,7 @@ The changes to the code from standard version 5.3 are
 [here.](https://code.metoffice.gov.uk/trac/jules/changeset?reponame=&new=14158%40main%2Fbranches%2Fdev%2Fjhansrbinovsky%2FJaC_Redux%2FHaC1%2Fsrc&old=13068%40main%2Ftrunk%2Fsrc)
 
 
-A more complete treatment of the differences is [here.](https://trac.nci.org.au/trac/cable/wiki/jhan/ModificationsToJULES)
+A more complete treatment of the differences is [[here.|jhan_ModificationsToJULES]]
 
 
 1.  The CABLE/ code added is equivalent to our code running in ACCESS-CM2 - LESS some changes in the cable_*_main.F90 routines that are the initial contact points with CABLE in both models. 
@@ -44,6 +44,6 @@ In the effort to get a working version quickly, the more cumbersome of these wer
 Considering both 1. and 2. we do not expect this version to be physically correct.
 The intent is mainly to have a version against which to compare official JaC submissions.
 
-[HaC version 1.1](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.1)
+[[HaC version 1.1|jhan_HaC1.1]]
 
 [HaC](https://trac.nci.org.au/trac/cable/wiki/jhHaC)

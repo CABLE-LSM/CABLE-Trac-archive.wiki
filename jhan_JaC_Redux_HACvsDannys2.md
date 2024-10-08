@@ -9,7 +9,7 @@ The [Shared branch](https://code.metoffice.gov.uk/trac/jules/browser/main/branch
 Includes Danny's ticket 940 AND HaC.
 
 A branch was made from here to begin implementation of the Plan outlined on the 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys) page. 
+[[Previous|jhan_JaC_Redux_HACvsDannys]] page. 
 
 The major work will be to the initialisation/ branch. A large part of this will entail stitching together what is already available using the Quasi-trunk and what has been HaCked together to make CABLE work. We decided before we began to make sure we could go all the way and make CABLE-HAC work.
 
@@ -28,5 +28,5 @@ The next step is to somewhat backtrack and add/modify to [Shared branch](https:/
 [Comparison plots](https://accessdev.nci.org.au/p66/jxs599/HaC/HaC5.7_HaC4/) of 
 [Married changes](https://code.metoffice.gov.uk/trac/jules/log/main/branches/dev/jhansrbinovsky/JaC-5.7/vn5.7_CABLE_mergeHAC4) branch compared to HAC versions to date @ Loobos (with CABLE's calculation of zenith angle in place (for the sake of CABLE-HAC vs CABLE-CABLE comparison)
 
-[Next](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys3)
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/HACvsDannys)
+[[Next|jhan_JaC_Redux_HACvsDannys3]]
+[[Previous|jhan_JaC_Redux_HACvsDannys]]

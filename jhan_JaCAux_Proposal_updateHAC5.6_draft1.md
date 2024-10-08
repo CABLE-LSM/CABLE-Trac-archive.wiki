@@ -42,4 +42,4 @@ This is analogous to our "cbm" routine. Here we have started declaring or mostly
 rbinovsky%2FJaC_Redux%2FHaC_5.6_trunk16253 limit how much of cable is initialised here]. We dont need to initaialize this much of CABLE here in HAC. HOWEVER, reinstate with mods - commensurate with the general idea that we for immediate submission we are aiming to pass cable% types to cable, declared at top level, but allocated later
  
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/JaCAux_Proposal)
+[[Previous|jhan_JaCAux_Proposal]]

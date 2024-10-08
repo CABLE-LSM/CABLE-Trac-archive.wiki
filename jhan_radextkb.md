@@ -5,7 +5,7 @@ where sunlit and vegetated (or rather coszen > because we have found that fsd ca
 
 rad%exkb = F(xphi1, met%coszen, xphi2)
 
-where xphi1 nad xphi2 are described [here](https://trac.nci.org.au/trac/cable/wiki/jhan/xk)
+where xphi1 nad xphi2 are described [[here|jhan_xk]]
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/radextkbm)
+[[Previous|jhan_radextkbm]]

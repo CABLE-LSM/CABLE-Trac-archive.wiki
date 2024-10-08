@@ -12,7 +12,7 @@ There were no dates when everyone on the committee was free, that time period is
 
 
 
-2. Danny to discuss issues in relation to JaC arising from Jhan's visit to the Met Office. (https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan2)
+2. Danny to discuss issues in relation to JaC arising from Jhan's visit to the Met Office. (https:__trac.nci.org.au_trac_cable_wiki_jhan_JaC_ReduxPlan2)
 
 ```
 Danny took us through Jhan's summary of the state of play with JaC. There was general optimism about meeting the October JULES release deadline. 

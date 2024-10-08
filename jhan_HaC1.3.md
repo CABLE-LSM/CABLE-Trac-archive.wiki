@@ -9,10 +9,10 @@ We plan to:
   3. Comput vlaiw and hruff independently
 
 
-[HaC version 1.4](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.4) 
+[[HaC version 1.4|jhan_HaC1.4]] 
 
 
-[HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2) 
+[[HaC version 1.2|jhan_HaC1.2]] 
 
 
 

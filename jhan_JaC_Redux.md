@@ -26,17 +26,17 @@ In this sense whether we run CABLE using CABLE offline (CABLE-CABLE) or through 
 
 It is almost expected that, in the first instance, this result will be ....erroneous.   
 
-[Further discussion](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/InitializationProblem) of the "initialization" problem.
+[[Further discussion|jhan_JaC_Redux_InitializationProblem]] of the "initialization" problem.
 
 
-*******[JaC_Redux Plan](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan)*******
+*******[[JaC_Redux Plan|jhan_JaC_ReduxPlan]]*******
 
-*******[JaC_Redux Plan 2](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlan2)*******
+*******[[JaC_Redux Plan 2|jhan_JaC_ReduxPlan2]]*******
 
-*******[JaC_Redux Initialization](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_ReduxPlanInitialization)*******
+*******[[JaC_Redux Initialization|jhan_JaC_ReduxPlanInitialization]]*******
 
-*******[Revision 7969 additional](https://trac.nci.org.au/trac/cable/wiki/jhan/JaC_Redux/JaCFeb2021/r7969_aux)*******
+*******[[Revision 7969 additional|jhan_JaC_Redux_JaCFeb2021_r7969_aux]]*******
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/)
+[[Previous|jhan_]]
 

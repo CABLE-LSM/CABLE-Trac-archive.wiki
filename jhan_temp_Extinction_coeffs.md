@@ -5,9 +5,9 @@
 ...
 
 
-call [ExtinctionCoeff_dif( )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffs)
+call [[ExtinctionCoeff_dif( )|jhan_temp_effExtinction_coeffs]]
 
-call [ExtinctionCoeff_beam(  )](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/effExtinction_coeffsB)
+call [[ExtinctionCoeff_beam(  )|jhan_temp_effExtinction_coeffsB]]
 
 
 **End subroutine ExtinctionCoeff**
@@ -15,4 +15,4 @@ call [ExtinctionCoeff_beam(  )](https://trac.nci.org.au/trac/cable/wiki/jhan/tem
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/cbl_init_rad)
+[[Previous|jhan_temp_cbl_init_rad]]

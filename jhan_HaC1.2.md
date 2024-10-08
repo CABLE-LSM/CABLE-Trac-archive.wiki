@@ -27,7 +27,7 @@ cable_radiation*  - PACKS passed vars
                       aggregates land_albedo_cable (land_albedo [row_length,rows,4]) from alb_tile
 
 
-[What needs to be done is (re)-structuring of cable_surface_Albedo](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan)
+[[What needs to be done is (re)-structuring of cable_surface_Albedo|jhan_HaC1.2_RestructureAlbedoPlan]]
 
                
 
@@ -39,11 +39,11 @@ cable_radiation*  - PACKS passed vars
 
 
 
-[HaC version 1.3](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.3) 
+[[HaC version 1.3|jhan_HaC1.3]] 
 
 
 
-[HaC version 1.2](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2) 
+[[HaC version 1.2|jhan_HaC1.2]] 
 
 
 

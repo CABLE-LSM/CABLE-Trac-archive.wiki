@@ -5,7 +5,7 @@
 **snow%albsoilsn is first initialized as:**
 
 snow%albsoilsn = F( 
-[soil%albsoilf](https://trac.nci.org.au/trac/cable/wiki/jhan/soilalbsoil),  sfact )
+[[soil%albsoilf|jhan_soilalbsoil]],  sfact )
 
  both of these come from IN soil%
  
@@ -38,5 +38,5 @@ where met%coszen will if it hasnt alrready be packed - even on the RAD call
 This is remarkable. What appears to be the Total albedo as seen by incoming radiation uses a soil albedo modified for snow! but what about there being n snow at all. despite the dozen variables and "numbers" here which are not referenced at all.     
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/HaC1.2/RestructureAlbedoPlan)
+[[Previous|jhan_HaC1.2_RestructureAlbedoPlan]]
 

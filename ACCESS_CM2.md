@@ -14,7 +14,7 @@ Key metrics that should be checked include
 
 As part of the development process a new recommended CABLE configuration for ACCESS should be defined.  CABLE has many different parametrization options, such that not every new switch can be tested independently in AMIP simulations.
 
-[Please add your own preference on this linked page](https://trac.nci.org.au/trac/cable/wiki/ACCESS-CM2/AMIPconfigTests)
+[[Please add your own preference on this linked page|ACCESS-CM2_AMIPconfigTests]]
 
 
 

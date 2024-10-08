@@ -17,4 +17,4 @@
 
 
 
-[Previous](https://trac.nci.org.au/trac/cable/wiki/jhan/temp/common_init_rad)
+[[Previous|jhan_temp_common_init_rad]]
