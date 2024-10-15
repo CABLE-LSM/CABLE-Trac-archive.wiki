@@ -31,7 +31,7 @@ release of CABLE was for offline applications only. This release of CABLE-2.0 su
 CABLE and one *online* application. The supported *online* model is the Australian Community Climate
 and Earth System Simulator (ACCESS). The atmospheric component of ACCESS is the UK Met Office
 Unified Model (UM). In the implementation described here, CABLE replaces the Met Office Surface
-Exchange Scheme (MOSES). In Sections [CableUserGuide/Offline 3] and [CableUserGuide/AccessUm 4]
+Exchange Scheme (MOSES). In Sections [[3|CableUserGuide_Offline]] and [[4|CableUserGuide_AccessUm]]
 respectively, we describe in detail the *offline* and *online*
 implementations of CABLE. It is anticipated that future CABLE releases will support CABLE coupled to
 additional climate models.

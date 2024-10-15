@@ -127,7 +127,7 @@ Section [CableUserGuide/GettingCable 2.2]).
 
 Having copied a *cable.nml* to the directory in which you are running CABLE, CABLE will continue
 running up to the point where it begins looking for necessary input data. This input data is discussed
-in section [CableUserGuide/Configuration 5]. (**Note:** There are several files from which data for the same variable or parameter can be
+in section [[5|CableUserGuide_Configuration]]. (**Note:** There are several files from which data for the same variable or parameter can be
 read. To be certain of what input data is being used by the model it is advisable to check the log file.)
 The paths to these input files are read from *cable.nml* and will need to be edited as appropriate for
 your set-up. Examples of this data are in *CABLE-AUX.*

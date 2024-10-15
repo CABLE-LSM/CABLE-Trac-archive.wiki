@@ -436,7 +436,7 @@ patterns in the pre-simulation period is available, avPrecip should be set appro
 ## 5.4 CASA-CNP set up
 
 This release of CABLE comes with a set of CASA-CNP codes which are compiled with CABLE by default
-in the offline case only (Section [CableUserGuide/EndMatter 7]. notes the status of the ACCESS version of CASA-CNP). Also, when using
+in the offline case only (Section [[7|CableUserGuide_EndMatter]]. notes the status of the ACCESS version of CASA-CNP). Also, when using
 CASA-CNP in an offline simulation, please note that the spin-up of initial pool sizes is preliminary and
 not yet available with this release; users should do their own spin-up to get suitable initial values of all
 pool sizes.
