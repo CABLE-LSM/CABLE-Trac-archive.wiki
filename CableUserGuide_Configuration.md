@@ -17,7 +17,7 @@ land point.
 
 CABLE’s behaviour is determined by the values chosen for a large number of parameters. These
 parameters are often set to vary by vegetation type and soil type. In the CABLE v2.0 distribution, we
-provide default parameter sets for a particular set of vegetation types [CableUserGuide/Appendices (Appendix A]) and soil types.
+provide default parameter sets for a particular set of vegetation types [[(Appendix A|CableUserGuide_Appendices]]) and soil types.
 However there is no requirement for CABLE to use these default values or this particular set of
 vegetation types, except that vegetation type 16 is currently reserved for lakes, and vegetation type 17
 is reserved for permanent ice. Permanent ice must always have a patch fraction of 1.0. For ACCESS,
@@ -141,10 +141,10 @@ be used by setting the CABLE namelist variable *vegparmnew=.false.*.
 It is important to note that there are cases where CABLE will overwrite values that have been set in
 the vegetation parameter file:
 ACCESS cases: canopy height is overwritten by spatially explicit canopy height, read in from a UM
-ancillary file (see Section [CableUserGuide/Configuration 5.1.4]); for non-vegetated surfaces canopy height is set to zero in the CABLE code,
+ancillary file (see Section [[5.1.4|CableUserGuide_Configuration]]); for non-vegetated surfaces canopy height is set to zero in the CABLE code,
 overwriting values in the parameter file and the ancillary file.
 Offline cases: parameter values will be overwritten by any site-specific values that are provided in the
-meteorological forcing file (Section [CableUserGuide/Configuration 5.1.5]) or in a restart file (Section [CableUserGuide/Configuration 5.1.6]).
+meteorological forcing file (Section [[5.1.5|CableUserGuide_Configuration]]) or in a restart file (Section [[5.1.6|CableUserGuide_Configuration]]).
 
 The chosen parameter values in offline cases can be checked against pre-defined realistic parameter
 value ranges using the CABLE namelist variable *check%ranges=.true.* .
@@ -159,8 +159,8 @@ For offline CABLE cases, the parameters from this file are only used when the CA
 *soilparmnew* is set to .FALSE.. For ACCESS cases, the parameter values in the file for isoil=9 are used
 for grid-cells with permanent ice, and the rhosoil and css values for isoil=2 are used for all non-ice
 tiles. Other soil variables (and rhosoil and css in the offline case) are now input as spatially explicit
-fields in the files described in Section [CableUserGuide/Configuration 5.1.4]. Finally in the offline case, site-specific soil parameters can
-also be read from the meteorological forcing file (Section [CableUserGuide/Configuration 5.1.5]) or the restart file (Section [CableUserGuide/Configuration 5.1.6]).
+fields in the files described in Section [[5.1.4|CableUserGuide_Configuration]]. Finally in the offline case, site-specific soil parameters can
+also be read from the meteorological forcing file (Section [[5.1.5|CableUserGuide_Configuration]]) or the restart file (Section [[5.1.6|CableUserGuide_Configuration]]).
 
 
 ### 5.1.4 Surface forcing data / vegetation and soil ancillary files
@@ -178,7 +178,7 @@ following variables are required:
     integer vegetation types and patchfrac(longitude, latitude, patch), containing the fraction of the
     grid-cell with that type. The patch dimension is the maximum number of different vegetation types
     defined for each grid-cell. The size of the patch dimension is read from the input file. An example
-    file is *CABLE-AUX/offline/gridinfo_CSIRO_1x1.nc* based on the vegetation types listed in [CableUserGuide/Appendices Appendix A].
+    file is *CABLE-AUX/offline/gridinfo_CSIRO_1x1.nc* based on the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
     The vegetation distribution is applicable to 2005 and is based on Lawrence et al. (2012) with some
     aggregation of types as described in Kowalczyk et al. (submitted to AMOJ). In this case only one
     vegetation type is used for each grid-cell, the patch dimension is set equal to 1, and the patch
@@ -186,7 +186,7 @@ following variables are required:
     patches are active and need to be simulated; those with a patch fraction of zero are ignored.
     In single-site offline cases, a default vegetation type will be read from this ‘gridinfo’ file based on
     the site location. The vegetation type can be overwritten if it is set in the meteorological forcing
-    file (Section [CableUserGuide/Configuration 5.1.5]).
+    file (Section [[5.1.5|CableUserGuide_Configuration]]).
     
 
     **For ACCESS atmosphere only simulations,**the vegetation distribution is set through the UM
@@ -213,7 +213,7 @@ following variables are required:
     
 
  
-    The example files for both offline and ACCESS simulations use the vegetation types listed in [CableUserGuide/Appendices Appendix A].
+    The example files for both offline and ACCESS simulations use the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
  b. **Leaf Area Index (LAI).**A time-varying field, usually derived from satellite data. When CASA-CNP
     is fully functional, LAI can be simulated rather than prescribed.
     
@@ -252,15 +252,15 @@ following variables are required:
     **For offline simulations,**the method for setting soil properties is determined by the CABLE
     namelist variable *soilparmnew*. If *soilparmnew*=.false., the variable isoil(longitude, latitude) is read
     from the surface data input file to define the soil type. The soil type is used with the parameters in
-    the soil parameter file (Section [CableUserGuide/Configuration 5.1.3]) to set soil properties. For single-site simulations, the default soil
+    the soil parameter file (Section [[5.1.3|CableUserGuide_Configuration]]) to set soil properties. For single-site simulations, the default soil
     type from the surface data input file will be overwritten by any soil type set in the meteorological
-    forcing file (Section [CableUserGuide/Configuration 5.1.5]). Default soil properties for that type will then be used. In the example file,
+    forcing file (Section [[5.1.5|CableUserGuide_Configuration]]). Default soil properties for that type will then be used. In the example file,
     soil type is based on Zobler (1998). Snow-free surface albedo split by radiation band (variable
     name, Albedo) is also read.
     
 
     If *soilparmnew=.true.,* spatially varying soil texture (clay, silt and sand percentages), soil properties
-    (swilt, sfc, ssat, bch, hyds, sucs, rhosoil, cnsd, css – see [CableUserGuide/Appendices Appendix C]) and snow-free ground albedo
+    (swilt, sfc, ssat, bch, hyds, sucs, rhosoil, cnsd, css – see [[Appendix C|CableUserGuide_Appendices]]) and snow-free ground albedo
     (albedo2, not split by radiation band) will be read from the surface data input file. In the example
     file, the soil properties are generated from the same data sources as used in the UM (IGBP-DIS;
     Global Soil Data Task, 2000 , http://daac.ornl.gov/SOILS/guides/igbp-surfaces.html) and are
@@ -338,7 +338,7 @@ CABLE's 'met' arrays with the correct units. The filename is set using the CABLE
     using an integer *mask(x,y)* variable; a value of 1 implies a land gridpoint, anything else is assumed
     to be ocean. For the single dimension land only “compression by gathering” grid (see
     http://www.lmd.jussieu.fr/~polcher/ALMA/dataformats.html),
-    a single spatial dimension is used. An example of the netcdf header from such a file is shown in [CableUserGuide/Appendices Appendix F].
+    a single spatial dimension is used. An example of the netcdf header from such a file is shown in [[Appendix F|CableUserGuide_Appendices]].
  c. Note that the number of points simulated by offline CABLE is not specified in the code, but
     determined here using the number of land points found in the met file. If a *patch* dimension exists,
     the *patchfrac* variable gives the fraction of each vegetation patch in each land gridpoint. CABLE
@@ -355,7 +355,7 @@ CABLE's 'met' arrays with the correct units. The filename is set using the CABLE
  e. Site-specific parameters recorded in the met file will overwrite the default values obtained during
     initialization. For example, the default value of za (reference height or measurement height) is 40
     m; it will be overwritten by the value read from the restart file, if present, and then overwritten by
-    the value read from the met file, if present. Please see [CableUserGuide/Appendices Appendix B] for the symbols/names and
+    the value read from the met file, if present. Please see [[Appendix B|CableUserGuide_Appendices]] for the symbols/names and
     dimensions used for each parameter. Except for LAI, all these parameters are expected to be
     constant in time and mostly of dimension (x,y) or (land). With LAI, CABLE can distinguish constant,
     monthly, daily or time step values and read in accordingly.
@@ -375,7 +375,7 @@ za, iveg and frac4) which are now present in the file provided. This allows the 
 CABLE on their own systems. Output from the run should be uploaded to PALS for plotting and
 comparison to the default case.
 
-As discussed in Section [CableUserGuide/Offline 3.2.3], the global offline simulations use multiple met files, one for each
+As discussed in Section [[3.2.3|CableUserGuide_Offline]], the global offline simulations use multiple met files, one for each
 meteorological variable recorded in compressed grid method. These met forcing data can be
 downloaded from the GSWP-2 website. If you are interested in global offline simulations, please
 contact [mailto:Bernard.Pak@csiro.au Bernard.Pak@csiro.au].
@@ -383,7 +383,7 @@ contact [mailto:Bernard.Pak@csiro.au Bernard.Pak@csiro.au].
 ### 5.1.6 Restart file
 
 In the offline case, restart files are optional as input to CABLE. The path to the restart file can be set in
-*cable.nml* (Section [CableUserGuide/Configuration 5.1.1]) using the *filename%restart_in* variable. The restart data file
+*cable.nml* (Section [[5.1.1|CableUserGuide_Configuration]]) using the *filename%restart_in* variable. The restart data file
 contains initial state values for necessary variables, as well as a complete set of the parameters which were used in the run
 which created the restart file. The driver will by default look for a restart file.
 
@@ -393,7 +393,7 @@ present in the met file will overwrite their corresponding default values. To cr
 set the namelist variable *output%restart=.true.* – then when a run finishes, the final states and
 parameters used will be written to a restart file. The name of the output restart file is set by the
 namelist variable *filename%restart_out* variable. This facility is useful in conjunction with the spin-up
-facility (Section [CableUserGuide/Configuration 5.3]) – if *output%restart=.TRUE.* for the spin-up simulation, when states have converged, a
+facility (Section [[5.3|CableUserGuide_Configuration]]) – if *output%restart=.TRUE.* for the spin-up simulation, when states have converged, a
 restart file will be written saving the need to spin-up again if a repeat run is required.
 
 **ACCESS simulations**: prognostic variables required to restart CABLE are written into the UM dump
@@ -401,7 +401,7 @@ restart file will be written saving the need to spin-up again if a repeat run is
 
 ## 5.2 Warnings
 
-*Precedence of input methods*: As described in Section [CableUserGuide/Configuration 5.1], CABLE receives input values by a
+*Precedence of input methods*: As described in Section [[5.1|CableUserGuide_Configuration]], CABLE receives input values by a
 variety of methods. It is important that users are clear about how their parameters are being set, and which
 input method takes precedence. For offline simulations, the log file provides information about what
 parameter values were used in the simulation.
@@ -444,7 +444,7 @@ pool sizes.
 **Controls**: The use of CASA-CNP can be controlled by the CABLE namelist variables *icycle* and
 *l_casacnp*. The switch *l_casacnp* is redundant although it still has to be switched on (value set to
 .TRUE.) when *icycle* is non-zero. The module also requires the use of the spatially-specific soil texture
-values activated by setting the CABLE namelist variable *soilparmnew* to .TRUE. (Section [CableUserGuide/Configuration 5.1.4]).
+values activated by setting the CABLE namelist variable *soilparmnew* to .TRUE. (Section [[5.1.4|CableUserGuide_Configuration]]).
 These settings will be checked by the offline code. As the soil textures (sand, silt and clay fractions) have been
 part of the CABLE parameter set from the start, these values can be introduced via the meteorological
 forcing file, overwriting any values given in the surface data file. Note that other CASA-CNP parameters
@@ -494,13 +494,13 @@ have not been set up to take site-specific values from the meteorological forcin
 ```
 
 Normally, CABLE uses prescribed LAI read from the input file specified by the *filename%type* variable
-(Section [CableUserGuide/Configuration 5.1.4]) or from the meteorological forcing file. When the CABLE namelist variable *l_laiFeedbk* is
+(Section [[5.1.4|CableUserGuide_Configuration]]) or from the meteorological forcing file. When the CABLE namelist variable *l_laiFeedbk* is
 switched on, CASA-CNP will calculate LAI values to be passed back to CABLE for use. These prognostic
 LAI values would be written out in the output file. When in this configuration, the code will check to
 make sure that CASA-CNP has been turned on.
 
 CASA-CNP can also be used to predict the vegetation parameter *vcmax* which is normally prescribed in
-the input file specified by the *filename%veg* variable (e.g. *def_veg_params.txt* mentioned in Section [CableUserGuide/Configuration 5.1.2]).
+the input file specified by the *filename%veg* variable (e.g. *def_veg_params.txt* mentioned in Section [[5.1.2|CableUserGuide_Configuration]]).
 This is controlled by the CABLE namelist variable *l_vcmaxFeedbk* and requires the nitrogen cycle to be
 turned on (i.e. *icycle* =2 or 3).
 
@@ -509,7 +509,7 @@ turned on (i.e. *icycle* =2 or 3).
 
  1. The example file *CABLE-AUX/offline/gridinfo_CSIRO_1x1.nc* as specified by *filename%type* contains
     datasets needed for CASA-CNP, namely grid area, soil order, soil textures and nutrients. They have
-    been described in Section [CableUserGuide/Configuration 5.1.4].
+    been described in Section [[5.1.4|CableUserGuide_Configuration]].
  2. Another file specified by the CABLE namelist variable *casafile%cnpipool* is needed to initialize the
     nutrient pool sizes within CASA-CNP. An example file is provided for the single-site standard test
     (*CABLE-AUX/core/biogeochem/poolcnpInTumbarumba.csv)*. For regional or global offline simulations,

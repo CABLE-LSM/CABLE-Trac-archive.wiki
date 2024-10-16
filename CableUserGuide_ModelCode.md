@@ -182,7 +182,7 @@ The best way to keep track of those changes, and hopefully later to contribute t
 code, is to use the CABLE repository.
 
 The first step is to create a branch in the repository for yourself and to check out a copy of the code
-(Section [CableUserGuide/GettingCable 2.1]). You might create your branch from the tagged CABLE-2.0 release, the trunk (if it has been
+(Section [[2.1|CableUserGuide_GettingCable]]). You might create your branch from the tagged CABLE-2.0 release, the trunk (if it has been
 updated since the release due to a bug fix etc), or a shared branch that a group of people are working
 on. Once you have a working copy of CABLE, under version control, the general development workflow
 is as follows:
@@ -203,7 +203,7 @@ modified files relative to the repository branch. *svn revert* will revert these
 at a time, one directory, etc., with all of these commands.
 
 *svn commit* will record these changes to the branch in the repository you checked out from i.e. in the
-example from Section [CableUserGuide/GettingCable 2.1] this is *!^branches/Users/***NCI_login** */CABLE-2.0_feature1.* This can also work on a single file or directory if specified, otherwise by default it will commit everything that is revealed by
+example from Section [[2.1|CableUserGuide_GettingCable]] this is *!^branches/Users/***NCI_login** */CABLE-2.0_feature1.* This can also work on a single file or directory if specified, otherwise by default it will commit everything that is revealed by
 *svn status*(Except the *‘?’* files and a few others we will not go into here). Entering *svn commit* will bring
 up your designated editor, prompting for a log message. DO NOT waste time entering your name, the
 date, the files that were changed, the code changes etc. All of this is recorded automatically by *svn*. DO

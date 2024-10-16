@@ -96,9 +96,9 @@ In the last section we built the CABLE executable, *cable**, from source code. I
 three methods of running CABLE. In all the instances described, a minimum requirement is that an
 appropriately configured *cable.nml* must be located in the same directory as the executable *cable*.*
 
-CABLE can be run by simply executing *cable*.* In this case, discussed in Section [CableUserGuide/Offline 3.2.1],
+CABLE can be run by simply executing *cable*.* In this case, discussed in Section [[3.2.1|CableUserGuide_Offline]],
 all runtime configuration of the model is defined in *cable.nml*. We also provide a script, *run.ksh*
-(Section [CableUserGuide/Offline 3.2.2]), which allows CABLE to be run over multiple sites defined in *sites.txt*.
+(Section [[3.2.2|CableUserGuide_Offline]]), which allows CABLE to be run over multiple sites defined in *sites.txt*.
 In general, the requirement in this case
 is that *sites.txt* must be in the same directory as *cable*,* as well as *cable.nml*. One might also choose to
 use *run.ksh* on a single-site for the additional bookkeeping features that the script provides. The user
@@ -114,16 +114,16 @@ field to be appended to it for use with CABLE. This was done using the script, *
 in *CABLE-AUX/offline/)*. Following a successful run, output can be compared with files available at
 https://trac.nci.org.au/trac/cable/wiki/StandardRuns.
 
-Finally, we briefly describe the procedure for offline, global runs in serial mode (Section [CableUserGuide/Offline 3.2.3]) and in parallel mode (Section [CableUserGuide/Offline 3.2.4]).
+Finally, we briefly describe the procedure for offline, global runs in serial mode (Section [[3.2.3|CableUserGuide_Offline]]) and in parallel mode (Section [[3.2.4|CableUserGuide_Offline]]).
 
 ### 3.2.1 Executing *cable**
 
 Subsequent to successfully building CABLE, an executable *cable** is produced. Running CABLE is
-essentially as simple as executing this binary (also see the *run.ksh* section [CableUserGuide/Offline 3.2.2]
+essentially as simple as executing this binary (also see the *run.ksh* section [[3.2.2|CableUserGuide_Offline]]
 below). However, hastily doing so will crash the model almost immediately. One of the very first things *cable** does is to
 look for the *namelist* file (*cable.nml*). This *namelist* configures many aspects of CABLE and is discussed
-in Section [CableUserGuide/Configuration 5.1.1]. An example namelist can be found in *CABLE-AUX*/ *offline* (see
-Section [CableUserGuide/GettingCable 2.2]).
+in Section [[5.1.1|CableUserGuide_Configuration]]. An example namelist can be found in *CABLE-AUX*/ *offline* (see
+Section [[2.2|CableUserGuide_GettingCable]]).
 
 Having copied a *cable.nml* to the directory in which you are running CABLE, CABLE will continue
 running up to the point where it begins looking for necessary input data. This input data is discussed
@@ -134,7 +134,7 @@ your set-up. Examples of this data are in *CABLE-AUX.*
 
 Further assuming for the moment that the necessary input data is found and are of acceptable format,
 CABLE should continue running until completion. By default, CABLE will first run the complete set of
-forcing data a few times to spin-up soil temperature and moisture profiles (Section [CableUserGuide/Configuration 5.3]). This spin-up
+forcing data a few times to spin-up soil temperature and moisture profiles (Section [[5.3|CableUserGuide_Configuration]]). This spin-up
 process is recommended unless a suitable restart file is available. The switch *spinup* and threshold
 values of *delsoilM* and *delsoilT* are present in *cable.nml* for users to control the spin-up process. CABLE
 will then make a final run to write some output files. The default output files produced by CABLE are:
@@ -142,13 +142,13 @@ will then make a final run to write some output files. The default output files 
  a. a run time log file, by default called *log_cable.txt*.
  b. an output file describing time dependent CABLE variables. By default called *out_cable.nc*.
     The content of the output file is determined by the *output%* variables in the CABLE
-    namelist as listed in [CableUserGuide/Appendices Appendix D]. The output file format follows that of the input met
-    forcing file (Section [CableUserGuide/Configuration 5.1.5]), either with x-y dimensions or a single land dimension. The format of
+    namelist as listed in [[Appendix D|CableUserGuide_Appendices]]. The output file format follows that of the input met
+    forcing file (Section [[5.1.5|CableUserGuide_Configuration]]), either with x-y dimensions or a single land dimension. The format of
     this output file is recognized by [the PALS website](http://www.pals.unsw.edu.au/pals/Welcome.action). Output files can be uploaded (specifying the relevant PALS forcing dataset) and a range of plots are automatically created. PALS
     currently supports single-site cases only.
  c. a restart file recording state variables at the last time step, by default called *restart_out.nc*.
     Repeat runs of the same site can make use of this restart file, skipping the spin-up process.
-    Restart files use the land-compressed file format (Section [CableUserGuide/Configuration 5.1.5]).
+    Restart files use the land-compressed file format (Section [[5.1.5|CableUserGuide_Configuration]]).
 
 
 ### 3.2.2 *run.ksh* and multiple-sites
@@ -162,7 +162,7 @@ failsafe to accidently over-writing output data from a previous run. An example 
 ### 3.2.3 Single-site vs global grid
 
 Offline CABLE can be run for a single site or multiple points up to the whole globe. This is determined
-by reading the number of points in the met forcing file (Section [CableUserGuide/Configuration 5.1.5]). Normally, single-site input files comprise a few years of all required met forcing data. As the met forcing file size gets larger with more
+by reading the number of points in the met forcing file (Section [[5.1.5|CableUserGuide_Configuration]]). Normally, single-site input files comprise a few years of all required met forcing data. As the met forcing file size gets larger with more
 points, there is an option to separate the met forcing by variable type and year. This is activated by
 setting the *cable.nml* variable *ncciy* to a non-zero year. The *cable.nml* variables
 gswpfile%variable_name then become active. See the example *cable.nml* provided in CABLE-

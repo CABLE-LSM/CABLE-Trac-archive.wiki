@@ -24,7 +24,7 @@ in *def_veg_params.1.8a.txt*. This issue would benefit from continued work; a pa
 snow-free soil albedo is being explored at UNSW.
 
 **Carbon / CASA-CNP:** CABLE-2.0 is provided with the CASA-CNP biogeochemical pool code but this is
-not fully set up. CASA-CNP is coupled to CABLE-2.0 for offline simulations (Section [CableUserGuide/Configuration 5.4]) but reliable
+not fully set up. CASA-CNP is coupled to CABLE-2.0 for offline simulations (Section [[5.4|CableUserGuide_Configuration]]) but reliable
 simulations require a process for spinning up the carbon pools (and nitrogen and phosphorus pools if
 nutrient limitation is switched on). Spin-up procedures for CASA-CNP will be provided with the next
 CABLE release. If you wish to test CABLE with CASA-CNP, please note that CASA-CNP has a daily
