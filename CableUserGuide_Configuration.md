@@ -35,8 +35,6 @@ cases. Each file type will be discussed in turn.
 
 Table 1: Input files used by CABLE in offline and online implementations
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr>
@@ -88,8 +86,6 @@ Table 1: Input files used by CABLE in offline and online implementations
     </tr>
     </tbody>
 </table>
-```
-
 
 
 ### 5.1.1 Namelist file
@@ -113,8 +109,6 @@ in the ACCESS1.3 CMIP5 runs.) Parameters are provided for 11 vegetated types, an
 types with 3 types currently not used (12, 13, 15-urban). Also note that type 10 (c4 crop) is not
 currently used in ACCESS cases. For each vegetation type, the file format is:
 
-```
-#!html
 <pre>
 1   <span style='color:red;'>forest     evergreen_needleleaf</span>        !  veg number, <span style='color:red;'>type and name</span>
 17.0   0.01   0.001   0.055   0.0          !  canopy hgt(m),leaf angle,lf width(m),lf length(m),C4 frac
@@ -127,8 +121,6 @@ currently used in ACCESS cases. For each vegetation type, the file format is:
 <span style='color:blue;'>200    10217  876     184     367          !  pool: leaf, wood, root, soilfast, soilslow (gC/m2)</span>
 <span style='color:blue;'>1.0    0.03   0.14    2.0     0.5          !  rate: leaf, wood, root, soilfast, soilslow (/year)</span>
 </pre>
-```
-
 
 Note that parameters and names in red are not used in CABLE-2.0 while parameters/names in blue are
 only used under some circumstances. The carbon pool and rate parameters and rp20, vegcf and rs20
@@ -450,8 +442,6 @@ part of the CABLE parameter set from the start, these values can be introduced v
 forcing file, overwriting any values given in the surface data file. Note that other CASA-CNP parameters
 have not been set up to take site-specific values from the meteorological forcing file yet.
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 border=1 style='background-color:#f8f8f8;'>
     <tbody>
         <tr>
@@ -491,7 +481,6 @@ have not been set up to take site-specific values from the meteorological forcin
         </tr>
     </tbody>
 </table>
-```
 
 Normally, CABLE uses prescribed LAI read from the input file specified by the *filename%type* variable
 (Section [[5.1.4|CableUserGuide_Configuration]]) or from the meteorological forcing file. When the CABLE namelist variable *l_laiFeedbk* is
