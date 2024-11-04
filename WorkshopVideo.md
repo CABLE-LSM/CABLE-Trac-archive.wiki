@@ -2,6 +2,8 @@
 
 ## Programs and presentations
 
+[All presentations](https://forum.access-hive.org.au/t/past-cable-workshops-presentations/3867) for the workshops listed below are now hosted on the ACCESS-Hive forum. Please ignore any link below. 
+
  * [October 2012 workshop](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations#) 
  * [November 2013 workshop](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2013#)
  * [June and October 2014 video conferences](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePresentations2014#)
