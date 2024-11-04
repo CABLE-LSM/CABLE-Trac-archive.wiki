@@ -235,7 +235,3 @@ The "Contact" should be the author, or someone who is familiar with the code. Th
 A basic template for a module, which includes one subroutine and one function within it, has been provided and is available on the CABLE Trac site (https://trac.nci.org.au/trac/cable/wiki/CableDocuments).
 
 The basic templates for other types of program units are similar to that of a `MODULE`.
-
-# Attachments
-
-- [UMDP3-Coding-standards.pdf](../blob/add-attachments/attachments/wiki/CableCodingConvention/UMDP3-Coding-standards.pdf)
