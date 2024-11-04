@@ -38,5 +38,5 @@ CABLE is distributed under the attached open source license (also available in e
 
 # Attachments
 
-- [CABLE_Registration.docx](../blob/add-attachments/attachments/wiki/CABLE_Registration/CABLE_Registration.docx)
-- [CABLE_Registration.pdf](../blob/add-attachments/attachments/wiki/CABLE_Registration/CABLE_Registration.pdf)
+- [CABLE_Registration.docx](../blob/main/attachments/wiki/CABLE_Registration/CABLE_Registration.docx)
+- [CABLE_Registration.pdf](../blob/main/attachments/wiki/CABLE_Registration/CABLE_Registration.pdf)

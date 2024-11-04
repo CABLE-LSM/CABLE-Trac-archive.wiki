@@ -11,6 +11,6 @@
 
 Attached:
 
-[CABLE_annualreport_1213.pdf](../blob/add-attachments/attachments/wiki/WikiStart/CABLE_annualreport_1213.pdf) 
+[CABLE_annualreport_1213.pdf](../blob/main/attachments/wiki/WikiStart/CABLE_annualreport_1213.pdf) 
 
-[CABLE_workshop_2013.pdf](../blob/add-attachments/attachments/wiki/WikiStart/CABLE_workshop_2013.pdf)
+[CABLE_workshop_2013.pdf](../blob/main/attachments/wiki/WikiStart/CABLE_workshop_2013.pdf)

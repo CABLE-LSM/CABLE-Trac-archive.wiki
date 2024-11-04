@@ -10,7 +10,7 @@
 
    * [UMPLOT](https://trac.nci.org.au/trac/cable/browser/branches/Users/lxs599/umplot): A post-processing and plotting tool. 
  
-    [Documentation](../blob/add-attachments/attachments/wiki/OnlineScripts/Umplot_User_Guide.doc) 
+    [Documentation](../blob/main/attachments/wiki/OnlineScripts/Umplot_User_Guide.doc) 
 
     Author & Contact: Lauren Stevens, CSIRO.
 
@@ -37,4 +37,4 @@ Back to [CableScripts](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/Cabl
 
 # Attachments
 
-- [Umplot_User_Guide.doc](../blob/add-attachments/attachments/wiki/OnlineScripts/Umplot_User_Guide.doc)
+- [Umplot_User_Guide.doc](../blob/main/attachments/wiki/OnlineScripts/Umplot_User_Guide.doc)

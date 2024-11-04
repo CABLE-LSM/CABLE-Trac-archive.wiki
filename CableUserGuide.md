@@ -20,4 +20,4 @@
 
 [[Back to CABLE Documents|CableDocuments]]# Attachments
 
-- [Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf](../blob/add-attachments/attachments/wiki/CableUserGuide/Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf)
+- [Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf](../blob/main/attachments/wiki/CableUserGuide/Raupach-etal-1997-Soil-Canopy-Atmosphere-Model.pdf)

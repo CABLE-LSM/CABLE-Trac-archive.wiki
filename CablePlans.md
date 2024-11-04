@@ -7,6 +7,6 @@ This page contains
 
 # Attachments
 
-- [CABLE_meeting_slides_250313.pdf](../blob/add-attachments/attachments/wiki/CablePlans/CABLE_meeting_slides_250313.pdf)
-- [UNSW_CABLE_dev_meeting_2013.pdf](../blob/add-attachments/attachments/wiki/CablePlans/UNSW_CABLE_dev_meeting_2013.pdf)
-- [VideoConference_slides_07Aug13.pdf](../blob/add-attachments/attachments/wiki/CablePlans/VideoConference_slides_07Aug13.pdf)
+- [CABLE_meeting_slides_250313.pdf](../blob/main/attachments/wiki/CablePlans/CABLE_meeting_slides_250313.pdf)
+- [UNSW_CABLE_dev_meeting_2013.pdf](../blob/main/attachments/wiki/CablePlans/UNSW_CABLE_dev_meeting_2013.pdf)
+- [VideoConference_slides_07Aug13.pdf](../blob/main/attachments/wiki/CablePlans/VideoConference_slides_07Aug13.pdf)

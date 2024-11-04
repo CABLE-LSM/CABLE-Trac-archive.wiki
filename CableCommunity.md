@@ -5,5 +5,5 @@ Below is a mind map of CABLE users' research interests. This was a quick sketch 
 
 ![CABLEusers.jpg, 90%](/CableCommunity/CABLEusers.jpg, 90%)# Attachments
 
-- [CABLEusers.jpg](../blob/add-attachments/attachments/wiki/CableCommunity/CABLEusers.jpg)
-- [Registered_users_CABLE.xlsx](../blob/add-attachments/attachments/wiki/CableCommunity/Registered_users_CABLE.xlsx)
+- [CABLEusers.jpg](../blob/main/attachments/wiki/CableCommunity/CABLEusers.jpg)
+- [Registered_users_CABLE.xlsx](../blob/main/attachments/wiki/CableCommunity/Registered_users_CABLE.xlsx)

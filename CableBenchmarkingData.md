@@ -52,7 +52,7 @@ Please refer to any basic SVN tutorial on how to use svn.
 /g/data1/wd9/BenchMarking/GLEAM-ET/
 ```
 
- * [Documentation](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
+ * [Documentation](../blob/main/attachments/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
  * Description: The v2A product based on gauge precipitation and reanalysis radiation among the other (satellite) inputs. The v2B product is an priori better-but-shorter 12-year (2000-2011) product based on satellite inputs from the new generation satellites only. **Users of this data-set MUST notify Diego Miralles (Diego.Miralles@bristol.ac.uk) if they intend to use this data-set for scientific publications.**  
  * Format: netCDF-4 (you can run ncdump -k on the files if you wish to double-check)
  * Spatial resolution: 0.25 by 0.25 degrees (v2A 90N-90S, v2B 59N-59S)
@@ -125,9 +125,9 @@ Please refer to any basic SVN tutorial on how to use svn.
 ```
 /g/data1/wd9/BenchMarking/GSCD/
 ```
- * [Documentation](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/documentation.pdf)
- * [Presentation](../blob/add-attachments/attachments/wiki/CablePresentations2014/VanDijk_CABLEmeeting_24jun.pdf)
- * [Paper](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/Beck_submitted_CABLE-2.pdf) Please see Table 1 of the paper to understand the file naming. Files with _obs are the observations, files with _unc have the uncertainty of the artificial neural network (ANN) estimate, no suffix is the ANN estimate itself.
+ * [Documentation](../blob/main/attachments/wiki/CableBenchmarkingData/documentation.pdf)
+ * [Presentation](../blob/main/attachments/wiki/CablePresentations2014/VanDijk_CABLEmeeting_24jun.pdf)
+ * [Paper](../blob/main/attachments/wiki/CableBenchmarkingData/Beck_submitted_CABLE-2.pdf) Please see Table 1 of the paper to understand the file naming. Files with _obs are the observations, files with _unc have the uncertainty of the artificial neural network (ANN) estimate, no suffix is the ANN estimate itself.
  * Description:The Global Streamflow Characteristics Dataset (GSCD) consists of global maps of 17 stream flow characteristics, such as mean annual streamflow and baseflow index, providing information about catchment behavior for the entire land surface including ungauged regions. The maps are unique in the sense that they were derived using a data-driven (top down) approach based on stream ow observations from approximately 7500 catchments around the globe, rather than using a physically-based (bottom up) process model. In addition to best estimate maps with global coverage, partial coverage maps of gridded observed metrics are also available **Users of this data-set MUST notify Albert Van Dijk (albert.vandijk@anu.edu.au) if they intend to use this data-set for scientific publications.**
  * Format: GeoTIFF
  * Spatial resolution: 0.125 degrees 
@@ -146,6 +146,6 @@ Please refer to any basic SVN tutorial on how to use svn.
 
 # Attachments
 
-- [Beck_submitted_CABLE-2.pdf](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/Beck_submitted_CABLE-2.pdf)
-- [documentation.pdf](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/documentation.pdf)
-- [readme_GLEAM_v2.pdf](../blob/add-attachments/attachments/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)
+- [Beck_submitted_CABLE-2.pdf](../blob/main/attachments/wiki/CableBenchmarkingData/Beck_submitted_CABLE-2.pdf)
+- [documentation.pdf](../blob/main/attachments/wiki/CableBenchmarkingData/documentation.pdf)
+- [readme_GLEAM_v2.pdf](../blob/main/attachments/wiki/CableBenchmarkingData/readme_GLEAM_v2.pdf)

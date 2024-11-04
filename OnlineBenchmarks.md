@@ -21,4 +21,4 @@ Further details and figures are in the attached document (below).
 
 Back to [CableBenchmarking](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CableBenchmarking)# Attachments
 
-- [CABLE_in_ACCESS_benchmark.pdf](../blob/add-attachments/attachments/wiki/OnlineBenchmarks/CABLE_in_ACCESS_benchmark.pdf)
+- [CABLE_in_ACCESS_benchmark.pdf](../blob/main/attachments/wiki/OnlineBenchmarks/CABLE_in_ACCESS_benchmark.pdf)

@@ -7,4 +7,4 @@
 
 Back to [CablePublications](https://github.com/CABLE-LSM/CABLE-Trac-archive/wiki/CablePublications)# Attachments
 
-- [Law_poster_AMOS2013.pdf](../blob/add-attachments/attachments/wiki/CablePosters/Law_poster_AMOS2013.pdf)
+- [Law_poster_AMOS2013.pdf](../blob/main/attachments/wiki/CablePosters/Law_poster_AMOS2013.pdf)

@@ -57,4 +57,4 @@ jhan.srbinovsky@csiro.au
 
 [Previous](https://trac.nci.org.au/trac/cable/wiki)# Attachments
 
-- [CABLE_slides_200219.pdf](../blob/add-attachments/attachments/wiki/CableCommittee/CABLE_slides_200219.pdf)
+- [CABLE_slides_200219.pdf](../blob/main/attachments/wiki/CableCommittee/CABLE_slides_200219.pdf)

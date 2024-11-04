@@ -9,5 +9,5 @@ A description on how the dataset for CABLE was produced is attached (Merge_CLMRe
 The new dataset is @raijin: /home/561/rzl561/input_data/cable_vegfunc_LAIperPFT_N96.nc 
 # Attachments
 
-- [LeafAreaIndex_standard_and_perPFT.pdf](../blob/add-attachments/attachments/wiki/LAIDefinedForEachPFT/LeafAreaIndex_standard_and_perPFT.pdf)
-- [Merge_CLMReto_pfts_to_CABLE.docx](../blob/add-attachments/attachments/wiki/LAIDefinedForEachPFT/Merge_CLMReto_pfts_to_CABLE.docx)
+- [LeafAreaIndex_standard_and_perPFT.pdf](../blob/main/attachments/wiki/LAIDefinedForEachPFT/LeafAreaIndex_standard_and_perPFT.pdf)
+- [Merge_CLMReto_pfts_to_CABLE.docx](../blob/main/attachments/wiki/LAIDefinedForEachPFT/Merge_CLMReto_pfts_to_CABLE.docx)

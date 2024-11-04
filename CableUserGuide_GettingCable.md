@@ -173,4 +173,4 @@ should not affect CABLE in other modes. You can use the zero_diff tool to verify
 Further documentation of this tool is available within the zero_diff directory. 
 # Attachments
 
-- [cable_svn_layout.jpg](../blob/add-attachments/attachments/wiki/CableUserGuide/GettingCable/cable_svn_layout.jpg)
+- [cable_svn_layout.jpg](../blob/main/attachments/wiki/CableUserGuide/GettingCable/cable_svn_layout.jpg)
