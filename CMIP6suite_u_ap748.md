@@ -28,7 +28,7 @@ Assuming this is roughly indicative of the relative times required by each model
 
 [cable.nml placement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/337)
 
-[cable.nml read from top_level](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/ticket/338)
+[cable.nml read from top_level](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/338)
 
 
 
