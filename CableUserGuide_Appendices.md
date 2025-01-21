@@ -35,8 +35,6 @@ Please note that some of the vegetation parameters are there for historical reas
 used any more and are therefore absent in the following table. Please check the cable_common.F90 file 
 where these parameters are read in.
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
         <tr>
@@ -152,8 +150,6 @@ where these parameters are read in.
         </tr>
     </tbody>
 </table>
-```
-
 
 # Appendix C: Variables to be initialized
 
@@ -161,8 +157,6 @@ The following variables are initialized at the start of running CABLE offline, m
 within cable_init_module. The list is especially useful when coupling CABLE to another
 host model.
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr><td>canopy%cansto</td> <td>canopy water storage (mm or kg/m2)</td></tr>
@@ -185,20 +179,15 @@ host model.
     <tr><td>ssnow%tgg</td> <td>soil temperature – dimension (mp,6)</td></tr>
     </tbody>
 </table>
-```
 
 and the following cumulative variables need to be initialised at 0.0:
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr><td>Type sum_flux%</td> <td>sumpn, sumrp, sumrpw , sumrpr, sumrs, sumrd, dsumpn, dsumrp, dsumrd.</td></tr>
     <tr><td>Type bal%</td> <td>:precip_tot, rnoff_tot, evap_tot, wbal_tot, ebal_tot, drybal, wetbal</td></tr>
     </tbody>
 </table>
-```
-
 
 # Appendix D: Output data available for offline simulations
 
@@ -296,8 +285,6 @@ For more details,Please check this file "~access/umui_jobs/userstash/access1.4/c
 
 Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given that, on the face of it, these appear to represent the same quantity (one on tiles, the other on grid cells) and might lead to some confusion 
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr>
@@ -515,15 +502,13 @@ Peter Vorhalik notes: the inconsistency between STASH-3430 and STASH-3465 given 
     </tr>
     </tbody>
 </table>
-```
 
 1: If namelist variable LEAF_RESPIRATION=’on’ only canopy%fpn is written into the GPP
 variables
 
 == ACCESS-ESM1.5 STASH variables
 The previous table is for older version of ACCESS. ACCESS-ESM1.5 has some tile-based variables listed as UNKNOWN VARIABLE in the NetCDF output. These are section 3 items 8?? and contain the new CASA-CNP variables, among other things. They are listed here for future reference.
-```
-#!html
+
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
 <thead>
   <tr>
@@ -1130,7 +1115,6 @@ The previous table is for older version of ACCESS. ACCESS-ESM1.5 has some tile-b
   </tr>
 </tbody>
 </table>
-```
 
 # Appendix F: Example netcdf header of meteorological forcing file with land compression
 
