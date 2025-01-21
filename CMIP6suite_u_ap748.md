@@ -16,19 +16,19 @@ icycle=0   Walltime Used: 00:43:09
 
 icycle=3   Walltime Used: 00:59:50
 
-Assuming this is roughly indicative of the relative times required by each model this likley gives us ~20 months per day with CASA on and ~26 months per day with CASA off.
+Assuming this is roughly indicative of the relative times required by each model this likely gives us ~20 months per day with CASA on and ~26 months per day with CASA off.
 
 
 
-**Note:**Known issues (Ticketed [with ACCESS-CM2 development Tickets](https://accessdev.nci.org.au/trac/wiki/access/ACCESS-CM2/DevelopmentIssues))
+**Note:**Known issues (Ticketed [with ACCESS-CM2 development Tickets](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_DevelopmentIssues))
 
-[CABLE](https://accessdev.nci.org.au/trac/ticket/335)
+[CABLE](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/335)
 
-[STASHmaster_A](https://accessdev.nci.org.au/trac/ticket/336)
+[STASHmaster_A](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/336)
 
-[cable.nml placement](https://accessdev.nci.org.au/trac/ticket/337)
+[cable.nml placement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/337)
 
-[cable.nml read from top_level](https://accessdev.nci.org.au/trac/ticket/338)
+[cable.nml read from top_level](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/ticket/338)
 
 
 
