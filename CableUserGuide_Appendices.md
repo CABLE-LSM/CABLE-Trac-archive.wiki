@@ -1,8 +1,6 @@
 
 # Appendix A: Vegetation types used in example files
 
-```
-#!html
 <table cellpadding=5 cellspacing=0 style='background-color:#f8f8f8; border-top: 1px solid black; border-bottom: 1px solid black;'>
     <tbody>
     <tr><th>Number</th> <th>Type</th></tr>
@@ -25,7 +23,6 @@
     <tr><td>17</td> <td>Ice</td></tr>
     </tbody>
 </table>
-```
 
 
 # Appendix B: CABLE parameters
