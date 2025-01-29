@@ -203,6 +203,7 @@ following variables are required:
     vegetation distribution is read from the start dump.
     
 The example files for both offline and ACCESS simulations use the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
+
  b. **Leaf Area Index (LAI).** A time-varying field, usually derived from satellite data. When CASA-CNP
     is fully functional, LAI can be simulated rather than prescribed.
     
@@ -223,6 +224,7 @@ For single-site simulations, site-specific LAI can be included in the meteorolog
     (Kowalczyk et al., submitted to AMOJ), has a single LAI value for each grid-cell regardless of
     vegetation type. In the example file LAI has monthly temporal resolution and in ACCESS1.3
     simulations this was interpolated to a 5 day frequency.
+
  c. **Canopy height.**Not applicable to offline cases. Can include temporal variation.
     
 **For ACCESS atmosphere-only simulations,** canopy height is prescribed in the same ‘plant
@@ -230,6 +232,7 @@ For single-site simulations, site-specific LAI can be included in the meteorolog
     type, at the same values as in the example vegetation parameter file. The vegetation parameter file
     values are overwritten by those in this ancillary file. Note that the ancillary file also includes a
     canopy conductance field but this is not used by CABLE-2.0.
+
  d. **Soil type and soil properties.** Soil properties are either determined based on soil type (offline
     only) or each soil property field is set separately (offline and online).
     
@@ -256,7 +259,8 @@ If *soilparmnew=.true.,* spatially varying soil texture (clay, silt and sand per
     (which uses values from the soil parameter file)**.** The ancillary file contains two fields that are not
     used: soil carbon content and the field labeled ‘Stash code = 8’ (believed to be soil density). Soil
     density (rhosoil) and soil specific heat capacity (css) are set through the soil parameter file and use
-    the values for soil type 2 everywhere except for permanent ice, which uses the soil type 9 values. 
+    the values for soil type 2 everywhere except for permanent ice, which uses the soil type 9 values.
+ 
  e. **CASA-CNP inputs.** Nitrogen and phosphorus inputs, soil order and grid area
     
 **For offline simulations** Ndep, Nfix, Pwea, Pdust, soil order and grid area are read from the surface
@@ -266,6 +270,7 @@ If *soilparmnew=.true.,* spatially varying soil texture (clay, silt and sand per
     
 **For online simulations,** input will be through a UM ancillary file. This has not been set up for the
     CABLE-2.0 release.
+
  f. **Soil moisture, temperature and snow depth** – initialization values
     
 **For offline simulations,** initial soil moisture (SoilMoist), soil temperature (SoilTemp) and snow
@@ -305,6 +310,7 @@ The "time" value for regional or global simulations is assumed to be GMT, while 
     
 CABLE’s time step size is calculated from the first two values of the *time* variable, and the run
     length of the simulation is decided by the length of this same variable.
+
  b. Multiple site/regional/global simulations can use either an x-y grid input file or a land only
     compressed grid-type input file. For the x-y grid, an "x" and a "y" dimension must be present, even
     if the simulation is only a single site/gridpoint. Additionally, single precision variables named
@@ -314,11 +320,13 @@ CABLE’s time step size is calculated from the first two values of the *time* v
     to be ocean. For the single dimension land only “compression by gathering” grid (see
     http://www.lmd.jussieu.fr/~polcher/ALMA/dataformats.html),
     a single spatial dimension is used. An example of the netcdf header from such a file is shown in [[Appendix F|CableUserGuide_Appendices]].
+
  c. Note that the number of points simulated by offline CABLE is not specified in the code, but
     determined here using the number of land points found in the met file. If a *patch* dimension exists,
     the *patchfrac* variable gives the fraction of each vegetation patch in each land gridpoint. CABLE
     counts the number of ‘active’ patches (patches with non-zero patchfrac) as the number of points
     for simulation.
+
  d. Meteorological variables, broadly conforming to the ALMA standard, are of dimension 3 (x,y,t) or 4
     (x,y,z,t) if using the x-y grid, or 2 (land, t) if using the compressed grid. All must have a text "units"
     field. Essential variables are: SWdown, Tair, Qair, Rainf, Wind (or Wind_N and Wind_E); and
@@ -327,6 +335,7 @@ CABLE’s time step size is calculated from the first two values of the *time* v
     not present) and CO2air (assumes a fixed value, determined in the *cable.nml* namelist file). Note
     that for PSurf to be estimated, a variable "elevation", dependent on x and y dimensions or the
     single ‘land’ dimension (as appropriate), must be present.
+
  e. Site-specific parameters recorded in the met file will overwrite the default values obtained during
     initialization. For example, the default value of za (reference height or measurement height) is 40
     m; it will be overwritten by the value read from the restart file, if present, and then overwritten by
@@ -482,12 +491,15 @@ turned on (i.e. *icycle* =2 or 3).
  1. The example file *CABLE-AUX/offline/gridinfo_CSIRO_1x1.nc* as specified by *filename%type* contains
     datasets needed for CASA-CNP, namely grid area, soil order, soil textures and nutrients. They have
     been described in Section [[5.1.4|CableUserGuide_Configuration]].
+
  2. Another file specified by the CABLE namelist variable *casafile%cnpipool* is needed to initialize the
     nutrient pool sizes within CASA-CNP. An example file is provided for the single-site standard test
     (*CABLE-AUX/core/biogeochem/poolcnpInTumbarumba.csv)*. For regional or global offline simulations,
     a file of pool sizes for all the land points/patches simulated by CABLE is required.
+
  3. The file specified by the CABLE namelist variable *casafile%cnpbiome* is a collection of lookup tables
     used by CASA-CNP. The example file is *CABLE-AUX/core/biogeochem/pftlookup_csiro_v16_17tiles.csv*.
+
  4. The file specified by the CABLE namelist variable *casafile%phen* is a latitudinal listing of phenology
     dates for various vegetation types. The example file is *CABLE-AUX/core/biogeochem/modis_phenology_csiro.txt*.
 
