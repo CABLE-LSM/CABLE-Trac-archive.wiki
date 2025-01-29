@@ -165,9 +165,8 @@ following variables are required:
 
  a. **Vegetation distribution**. Each grid-cell is allocated one or multiple vegetation types.
     
-
-    **For offline simulations**, two variables are required iveg(longitude, latitude, patch), containing
-    integer vegetation types and patchfrac(longitude, latitude, patch), containing the fraction of the
+**For offline simulations**, two variables are required `iveg(longitude, latitude, patch),` containing
+    integer vegetation types and `patchfrac(longitude, latitude, patch)`, containing the fraction of the
     grid-cell with that type. The patch dimension is the maximum number of different vegetation types
     defined for each grid-cell. The size of the patch dimension is read from the input file. An example
     file is *CABLE-AUX/offline/gridinfo_CSIRO_1x1.nc* based on the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
@@ -181,7 +180,7 @@ following variables are required:
     file (Section [[5.1.5|CableUserGuide_Configuration]]).
     
 
-    **For ACCESS atmosphere only simulations,**the vegetation distribution is set through the UM
+**For ACCESS atmosphere only simulations,** the vegetation distribution is set through the UM
     ‘fractions of surface types’ ancillary file. The file is specified through the UMUI using
     ''Atmosphere/Ancillary and input data files/ Climatologies &amp; potential climatologies / Vegetation
     distribution: Area and structure.'' The ancillary file gives the spatial distribution of every vegetation
@@ -203,24 +202,19 @@ following variables are required:
     CABLE-2.0 has yet to be tested in ACCESS coupled model simulations but in that case the initial
     vegetation distribution is read from the start dump.
     
-
- 
-    The example files for both offline and ACCESS simulations use the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
+The example files for both offline and ACCESS simulations use the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
  b. **Leaf Area Index (LAI).**A time-varying field, usually derived from satellite data. When CASA-CNP
     is fully functional, LAI can be simulated rather than prescribed.
     
- 
-    **For offline simulations,**LAI is specified in the LAI(longitude, latitude, patch, time) array in the
+**For offline simulations,** LAI is specified in the LAI(longitude, latitude, patch, time) array in the
     same input file as the vegetation distribution. In the example file, the LAI data are monthly and are
     taken from MODIS collection 5 (Gau et al., 2008; Ganguly et al., 2008) averaged over August 2002
     to March 2009.
     
-
-    For single-site simulations, site-specific LAI can be included in the meteorological forcing file and
+For single-site simulations, site-specific LAI can be included in the meteorological forcing file and
     will overwrite the default values taken from this input file.
     
-
-    **For ACCESS atmosphere-only simulations**, LAI is prescribed in the ‘plant functional types’
+**For ACCESS atmosphere-only simulations**, LAI is prescribed in the ‘plant functional types’
     ancillary file which is specified through the UMUI using *Atmosphere/Ancillary and input data files/*
     *Climatologies &amp; potential climatologies / Vegetation distribution: Area and structure.* LAI is defined
     separately for each vegetated type. For non-vegetated types, LAI is explicitly set to zero within the
@@ -231,17 +225,15 @@ following variables are required:
     simulations this was interpolated to a 5 day frequency.
  c. **Canopy height.**Not applicable to offline cases. Can include temporal variation.
     
-
-    **For ACCESS atmosphere-only simulations,**canopy height is prescribed in the same ‘plant
+**For ACCESS atmosphere-only simulations,** canopy height is prescribed in the same ‘plant
     functional types’ file as the LAI. In the example file, the canopy height is fixed for each vegetation
     type, at the same values as in the example vegetation parameter file. The vegetation parameter file
     values are overwritten by those in this ancillary file. Note that the ancillary file also includes a
     canopy conductance field but this is not used by CABLE-2.0.
- d. **Soil type and soil properties.**Soil properties are either determined based on soil type (offline
+ d. **Soil type and soil properties.** Soil properties are either determined based on soil type (offline
     only) or each soil property field is set separately (offline and online).
     
-
-    **For offline simulations,**the method for setting soil properties is determined by the CABLE
+**For offline simulations,** the method for setting soil properties is determined by the CABLE
     namelist variable *soilparmnew*. If *soilparmnew*=.false., the variable isoil(longitude, latitude) is read
     from the surface data input file to define the soil type. The soil type is used with the parameters in
     the soil parameter file (Section [[5.1.3|CableUserGuide_Configuration]]) to set soil properties. For single-site simulations, the default soil
@@ -250,8 +242,7 @@ following variables are required:
     soil type is based on Zobler (1998). Snow-free surface albedo split by radiation band (variable
     name, Albedo) is also read.
     
-
-    If *soilparmnew=.true.,* spatially varying soil texture (clay, silt and sand percentages), soil properties
+If *soilparmnew=.true.,* spatially varying soil texture (clay, silt and sand percentages), soil properties
     (swilt, sfc, ssat, bch, hyds, sucs, rhosoil, cnsd, css – see [[Appendix C|CableUserGuide_Appendices]]) and snow-free ground albedo
     (albedo2, not split by radiation band) will be read from the surface data input file. In the example
     file, the soil properties are generated from the same data sources as used in the UM (IGBP-DIS;
@@ -260,8 +251,7 @@ following variables are required:
     file but care needs to be taken to ensure the properties are self-consistent, especially when a
     mixture of default and user selected values are used.
     
-
-    **For online simulations,** most soil properties are provided through an ancillary file, such as
+**For online simulations,** most soil properties are provided through an ancillary file, such as
     */data/projects/access/ancil/access_v2/qrparm.soil_ch* for all soil types except permanent ice
     (which uses values from the soil parameter file)**.** The ancillary file contains two fields that are not
     used: soil carbon content and the field labeled ‘Stash code = 8’ (believed to be soil density). Soil
@@ -269,26 +259,22 @@ following variables are required:
     the values for soil type 2 everywhere except for permanent ice, which uses the soil type 9 values. 
  e. **CASA-CNP inputs.** Nitrogen and phosphorus inputs, soil order and grid area
     
-
-    **For offline simulations** Ndep, Nfix, Pwea, Pdust, soil order and grid area are read from the surface
+**For offline simulations** Ndep, Nfix, Pwea, Pdust, soil order and grid area are read from the surface
     data input file. The example file is provided at 1° resolution. Note that it is not possible to set these
     variables in the met forcing file to overwrite the input file values. This capability may be added
     with future CASA-CNP developments.
     
-
-    **For online simulations,**input will be through a UM ancillary file. This has not been set up for the
+**For online simulations,** input will be through a UM ancillary file. This has not been set up for the
     CABLE-2.0 release.
  f. **Soil moisture, temperature and snow depth** – initialization values
     
-
-    **For offline simulations,**initial soil moisture (SoilMoist), soil temperature (SoilTemp) and snow
+**For offline simulations,** initial soil moisture (SoilMoist), soil temperature (SoilTemp) and snow
     depth (SnowDepth) can be read from the surface data input file. These would be used if a spin-up
     is not performed and if there is no restart file. In general, it is recommended that spin-ups are
     performed especially after changes in vegetation or soil types or parameter values or algorithms
     within CABLE.
     
-
-    **For online simulations,**initialization values are taken from the start dump. The start dump needs
+**For online simulations,** initialization values are taken from the start dump. The start dump needs
     to come from an ACCESS run with the correct number of soil levels for CABLE (six) and a land-sea
     mask consistent with the other ancillary files being used for the simulation. An example is
     available on *vayu*, */data/projects/access/ACCESS_initial/atm/hg3_cable_PD.astart*. Note that this
@@ -308,19 +294,16 @@ CABLE's 'met' arrays with the correct units. The filename is set using the CABLE
     each time step since the starting time value. The starting time value is obtained from the "units"
     field for the *time* variable, and is of the form: "seconds since 2001-02-22 00:00:00".
     
-
-    It is not essential that this "start time" be the start time of the simulation, e.g. the first value of the
+It is not essential that this "start time" be the start time of the simulation, e.g. the first value of the
     "time" variable may be 86400, in which case the actual start time might be 2001-02-22 00:00:00 +
     86400 seconds; i.e. 2001-02-23 00:00:00.
     
-
-    The "time" value for regional or global simulations is assumed to be GMT, while the value for single
+The "time" value for regional or global simulations is assumed to be GMT, while the value for single
     site/grid cell simulations is assumed to be local. Single site simulation "time" values will be read as
     GMT if and only if a "coordinate" field is present for the "time" variable and set to be "GMT". This
     time coordinate system will be reported in the log file.
     
-
-    CABLE’s time step size is calculated from the first two values of the *time* variable, and the run
+CABLE’s time step size is calculated from the first two values of the *time* variable, and the run
     length of the simulation is decided by the length of this same variable.
  b. Multiple site/regional/global simulations can use either an x-y grid input file or a land only
     compressed grid-type input file. For the x-y grid, an "x" and a "y" dimension must be present, even
