@@ -203,7 +203,7 @@ following variables are required:
     vegetation distribution is read from the start dump.
     
 The example files for both offline and ACCESS simulations use the vegetation types listed in [[Appendix A|CableUserGuide_Appendices]].
- b. **Leaf Area Index (LAI).**A time-varying field, usually derived from satellite data. When CASA-CNP
+ b. **Leaf Area Index (LAI).** A time-varying field, usually derived from satellite data. When CASA-CNP
     is fully functional, LAI can be simulated rather than prescribed.
     
 **For offline simulations,** LAI is specified in the LAI(longitude, latitude, patch, time) array in the
