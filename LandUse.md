@@ -14,4 +14,4 @@ This page aims to summarise any applications that are underway or proposed with 
 |*Multiple applications*. *Not strictly land-use but related*. | |*DGVM*. *Based on POP?* | | |
 # Attachments
 
-- [LeafAreaIndex_standard_and_perPFT.pdf](../../blob/main/attachments/wiki/LandUse/LeafAreaIndex_standard_and_perPFT.pdf)
+- [LeafAreaIndex_standard_and_perPFT.pdf](../blob/main/attachments/wiki/LandUse/LeafAreaIndex_standard_and_perPFT.pdf)
