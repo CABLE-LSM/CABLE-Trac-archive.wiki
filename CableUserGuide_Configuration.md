@@ -225,7 +225,7 @@ For single-site simulations, site-specific LAI can be included in the meteorolog
     vegetation type. In the example file LAI has monthly temporal resolution and in ACCESS1.3
     simulations this was interpolated to a 5 day frequency.
 
- c. **Canopy height.**Not applicable to offline cases. Can include temporal variation.
+ c. **Canopy height.** Not applicable to offline cases. Can include temporal variation.
     
 **For ACCESS atmosphere-only simulations,** canopy height is prescribed in the same ‘plant
     functional types’ file as the LAI. In the example file, the canopy height is fixed for each vegetation
